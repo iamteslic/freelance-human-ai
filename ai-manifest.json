@@ -77,12 +77,12 @@
     {
       "id": "00-existing-landing",
       "title": "Лендинг генерация ИИ",
-      "status": "активен",
+      "status": "active",
       "price": "от 500 ₽ / от 400 ₽ нетто",
       "term": "2 дня",
       "kwork_url": "https://kwork.ru/website-development/55678746/lending-generatsiya-ii",
       "portfolio": "portfolio/00-existing-landing/",
-      "runbook": null,
+      "runbook": "portfolio/00-existing-landing/runbook.md",
       "automation": null,
       "tags": [
         "лендинг",
@@ -95,7 +95,7 @@
     {
       "id": "01-website-audit",
       "title": "Технический аудит сайта",
-      "status": "активен",
+      "status": "active",
       "price": "1 000 ₽ / 800 ₽ нетто",
       "term": "1–2 дня",
       "kwork_url": "https://kwork.ru/audit/55708685/tekhnicheskiy-audit-sayta-seo-ai-vidimost-skorost-bezopasnost",
@@ -114,7 +114,7 @@
     {
       "id": "02-email-deliverability",
       "title": "Настройка почты домена",
-      "status": "активен",
+      "status": "active",
       "price": "1 000 ₽ / 800 ₽ нетто",
       "term": "1 день",
       "kwork_url": "https://kwork.ru/server-administration/55708734/nastroyu-spf-dkim-i-dmarc-dlya-domena-i-pochty",
@@ -133,7 +133,7 @@
     {
       "id": "03-accessibility-audit",
       "title": "Аудит доступности сайта",
-      "status": "активен",
+      "status": "active",
       "price": "1 500 ₽ / 1 200 ₽ нетто",
       "term": "2 дня",
       "kwork_url": "https://kwork.ru/usability-testing/55708762/audit-dostupnosti-sayta-po-wcag-2-2-i-zayavlenie",
@@ -151,7 +151,7 @@
     {
       "id": "05-ai-visibility",
       "title": "Видимость в ИИ",
-      "status": "активен",
+      "status": "active",
       "price": "1 500 ₽ / 1 200 ₽ нетто",
       "term": "2 дня",
       "kwork_url": "https://kwork.ru/audit/55709098/podgotovlyu-sayt-k-poisku-v-ii-llms-txt-i-chatgpt",
@@ -169,7 +169,7 @@
     {
       "id": "06-security-headers",
       "title": "Заголовки безопасности",
-      "status": "активен",
+      "status": "active",
       "price": "1 500 ₽ / 1 200 ₽ нетто",
       "term": "1 день",
       "kwork_url": "https://kwork.ru/audit/55709215/audit-zagolovkov-bezopasnosti-sayta-csp-i-hsts",
@@ -187,7 +187,7 @@
     {
       "id": "07-accessibility-statement",
       "title": "Заявление о доступности",
-      "status": "активен",
+      "status": "active",
       "price": "1 000 ₽ / 800 ₽ нетто",
       "term": "1 день",
       "kwork_url": "https://kwork.ru/usability-testing/55709140/sostavlyu-zayavlenie-o-dostupnosti-sayta-po-wcag-2-2",
@@ -205,7 +205,7 @@
     {
       "id": "08-hreflang",
       "title": "Hreflang для мультиязычного сайта",
-      "status": "активен",
+      "status": "active",
       "price": "1 500 ₽ / 1 200 ₽ нетто",
       "term": "2 дня",
       "kwork_url": "https://kwork.ru/audit/55709154/nastroyu-hreflang-dlya-multiyazychnogo-sayta",
@@ -223,7 +223,7 @@
     {
       "id": "09-iot-robotics",
       "title": "IoT и робототехника",
-      "status": "готовится к публикации",
+      "status": "active",
       "price": "1 500 ₽ / 1 200 ₽ нетто",
       "term": "2 дня",
       "kwork_url": "https://kwork.ru/script-programming/55709698/programmiruyu-esp32-i-arduino-dlya-iot-i-robotov",

@@ -16,11 +16,11 @@
       "AI",
       "безопасность"
     ],
-    "cover": "images/case-audit.png",
+    "cover": "portfolio/01-website-audit/images/case-audit.png",
     "examples": [
-      "demo-audit.pdf"
+      "portfolio/01-website-audit/demo-audit.pdf"
     ],
-    "demo": "demo-audit.pdf"
+    "demo": "portfolio/01-website-audit/demo-audit.pdf"
   },
   {
     "id": "02-email-deliverability",
@@ -39,11 +39,11 @@
       "DMARC",
       "DNS"
     ],
-    "cover": "images/case-mail.png",
+    "cover": "portfolio/02-email-deliverability/images/case-mail.png",
     "examples": [
-      "demo-mail.pdf"
+      "portfolio/02-email-deliverability/demo-mail.pdf"
     ],
-    "demo": "demo-mail.pdf"
+    "demo": "portfolio/02-email-deliverability/demo-mail.pdf"
   },
   {
     "id": "03-accessibility-audit",
@@ -61,11 +61,11 @@
       "доступность",
       "EAA"
     ],
-    "cover": "images/case-access.png",
+    "cover": "portfolio/03-accessibility-audit/images/case-access.png",
     "examples": [
-      "demo-access.pdf"
+      "portfolio/03-accessibility-audit/demo-access.pdf"
     ],
-    "demo": "demo-access.pdf"
+    "demo": "portfolio/03-accessibility-audit/demo-access.pdf"
   },
   {
     "id": "04-python-data",
@@ -83,11 +83,11 @@
       "CSV",
       "Excel"
     ],
-    "cover": "images/case-python.png",
+    "cover": "portfolio/04-python-data/images/case-python.png",
     "examples": [
-      "demo-python.pdf"
+      "portfolio/04-python-data/demo-python.pdf"
     ],
-    "demo": "demo-python.pdf"
+    "demo": "portfolio/04-python-data/demo-python.pdf"
   },
   {
     "id": "05-ai-visibility",
@@ -105,11 +105,11 @@
       "llms.txt",
       "ChatGPT"
     ],
-    "cover": "images/case-ai.png",
+    "cover": "portfolio/05-ai-visibility/images/case-ai.png",
     "examples": [
-      "demo-ai.pdf"
+      "portfolio/05-ai-visibility/demo-ai.pdf"
     ],
-    "demo": "demo-ai.pdf"
+    "demo": "portfolio/05-ai-visibility/demo-ai.pdf"
   },
   {
     "id": "06-security-headers",
@@ -127,11 +127,11 @@
       "HSTS",
       "безопасность"
     ],
-    "cover": "images/case-security.png",
+    "cover": "portfolio/06-security-headers/images/case-security.png",
     "examples": [
-      "demo-security.pdf"
+      "portfolio/06-security-headers/demo-security.pdf"
     ],
-    "demo": "demo-security.pdf"
+    "demo": "portfolio/06-security-headers/demo-security.pdf"
   },
   {
     "id": "07-accessibility-statement",
@@ -149,11 +149,11 @@
       "EAA",
       "заявление"
     ],
-    "cover": "images/case-statement.png",
+    "cover": "portfolio/07-accessibility-statement/images/case-statement.png",
     "examples": [
-      "demo-statement.pdf"
+      "portfolio/07-accessibility-statement/demo-statement.pdf"
     ],
-    "demo": "demo-statement.pdf"
+    "demo": "portfolio/07-accessibility-statement/demo-statement.pdf"
   },
   {
     "id": "08-hreflang",
@@ -171,11 +171,11 @@
       "SEO",
       "canonical"
     ],
-    "cover": "images/case-hreflang.png",
+    "cover": "portfolio/08-hreflang/images/case-hreflang.png",
     "examples": [
-      "demo-hreflang.pdf"
+      "portfolio/08-hreflang/demo-hreflang.pdf"
     ],
-    "demo": "demo-hreflang.pdf"
+    "demo": "portfolio/08-hreflang/demo-hreflang.pdf"
   },
   {
     "id": "09-iot-robotics",
@@ -194,11 +194,11 @@
       "MQTT",
       "роботы"
     ],
-    "cover": "images/case-iot.png",
+    "cover": "portfolio/09-iot-robotics/images/case-iot.png",
     "examples": [
-      "demo-iot.pdf"
+      "portfolio/09-iot-robotics/demo-iot.pdf"
     ],
-    "demo": "demo-iot.pdf"
+    "demo": "portfolio/09-iot-robotics/demo-iot.pdf"
   },
   {
     "id": "10-android-app",
@@ -216,11 +216,11 @@
       "Kotlin",
       "APK"
     ],
-    "cover": "images/case-android.png",
+    "cover": "portfolio/10-android-app/images/case-android.png",
     "examples": [
-      "demo-android.pdf"
+      "portfolio/10-android-app/demo-android.pdf"
     ],
-    "demo": "demo-android.pdf"
+    "demo": "portfolio/10-android-app/demo-android.pdf"
   },
   {
     "id": "11-linux-automation",
@@ -238,11 +238,11 @@
       "bash",
       "systemd"
     ],
-    "cover": "images/case-linux.png",
+    "cover": "portfolio/11-linux-automation/images/case-linux.png",
     "examples": [
-      "demo-linux.pdf"
+      "portfolio/11-linux-automation/demo-linux.pdf"
     ],
-    "demo": "demo-linux.pdf"
+    "demo": "portfolio/11-linux-automation/demo-linux.pdf"
   },
   {
     "id": "12-kompas3d",

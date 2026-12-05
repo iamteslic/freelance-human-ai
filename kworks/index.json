@@ -7,7 +7,7 @@
     "term": "2 дня",
     "kwork_url": "https://kwork.ru/website-development/55678746/lending-generatsiya-ii",
     "portfolio": "portfolio/00-existing-landing/",
-    "runbook": null,
+    "runbook": "portfolio/00-existing-landing/runbook.md",
     "automation": null,
     "tags": [
       "лендинг",
