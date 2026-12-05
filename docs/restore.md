@@ -31,15 +31,15 @@ bash scripts/smoke-test.sh
 
 ## 4. Что читать
 
-0. `START-HERE.md`
-0.1. `AGENT_PROMPT.md`
-1. `README.md`
-2. `kworks/README.md`
-3. `portfolio/README.md`
-4. `automation/README.md`
-5. `docs/automation.md`
-6. `WORKSPACE.md` — где репозиторий лежит локально
-7. `projects/README.md` — полные движки продуктов
+1. `START-HERE.md`
+2. `AGENT_PROMPT.md`
+3. `README.md`
+4. `kworks/README.md`
+5. `portfolio/README.md`
+6. `automation/README.md`
+7. `docs/automation.md`
+8. `WORKSPACE.md` — как устроена рабочая папка
+9. `projects/README.md` — полные движки продуктов
 
 ## 5. Продукты
 
