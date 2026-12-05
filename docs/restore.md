@@ -36,15 +36,21 @@ bash scripts/smoke-test.sh
 3. `portfolio/README.md`
 4. `automation/README.md`
 5. `docs/automation.md`
+6. `WORKSPACE.md` — где репозиторий лежит локально
+7. `products/README.md` — полные движки продуктов
 
-## 5. Если чего-то не хватает
+## 5. Продукты
+
+В `products/` лежат исходники AuditLift, MailHealth, AccessCheck, UptimeWatch, LeadForge и sales-сайта. Бинарники, сборки, демо-базы и отчёты исключены. Если нужен конкретный sample, добавьте его вручную после проверки на персональные данные.
+
+## 6. Если чего-то не хватает
 
 - Изображения и PDF лежат в `portfolio/*/`.
 - Генераторы изображений — `automation/image-tools/`.
 - Генераторы PDF — `automation/pdf-tools/`; часть требует локальный AuditLift.
 - Если PDF-скрипт не работает, используйте готовый PDF из портфолио.
 
-## 6. Перенос на другую ОС
+## 7. Перенос на другую ОС
 
 - Python 3.10+.
 - Для PIL-скриптов: `pillow`.
@@ -52,7 +58,7 @@ bash scripts/smoke-test.sh
 - Для Android: Android Studio и JDK.
 - Для КОМПАС-3D: Windows + КОМПАС-3D; шаблоны в `kworks/drafts/kompas3d/`.
 
-## 7. После восстановления
+## 8. После восстановления
 
 - Проверьте `reports/account-state.md` — это снимок, а не живые данные.
 - Не коммитьте новые пароли и cookies.

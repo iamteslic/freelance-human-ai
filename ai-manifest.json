@@ -16,7 +16,9 @@
     "automation_docs": "docs/automation.md",
     "platform_rules": "docs/platform-rules.md",
     "restore": "docs/restore.md",
-    "security": "docs/security-and-privacy.md"
+    "security": "docs/security-and-privacy.md",
+    "workspace": "WORKSPACE.md",
+    "products_index": "products/README.md"
   },
   "projects": [
     {
@@ -468,5 +470,43 @@
     "Демонстрационные примеры помечать как демонстрационные.",
     "Не обещать гарантий: «топ-1», «100% защита», «полная сертификация».",
     "Не обходить авторизацию, капчу и ограничения сайтов."
+  ],
+  "products": [
+    {
+      "id": "auditlift",
+      "title": "AuditLift",
+      "path": "products/auditlift/",
+      "description": "Технический аудит сайта: SEO, AI-видимость, скорость, безопасность, отчёты."
+    },
+    {
+      "id": "mailhealth",
+      "title": "MailHealth",
+      "path": "products/mailhealth/",
+      "description": "Почтовая гигиена домена: SPF, DKIM, DMARC, чёрные списки."
+    },
+    {
+      "id": "accesscheck",
+      "title": "AccessCheck",
+      "path": "products/accesscheck/",
+      "description": "Доступность по WCAG/EAA и заявление о доступности."
+    },
+    {
+      "id": "uptimewatch",
+      "title": "UptimeWatch",
+      "path": "products/uptimewatch/",
+      "description": "Мониторинг uptime, SSL и изменений контента."
+    },
+    {
+      "id": "leadforge",
+      "title": "LeadForge",
+      "path": "products/leadforge/",
+      "description": "Подбор и скоринг локальных prospects."
+    },
+    {
+      "id": "site",
+      "title": "Sales site",
+      "path": "products/site/",
+      "description": "Одностраничный sales-сайт."
+    }
   ]
 }

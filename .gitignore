@@ -17,3 +17,14 @@ __pycache__/
 
 # Logs
 *.log
+
+# Product artifacts (not source)
+products/*/bin/
+products/*/dist/
+products/*/.cache/
+products/*/reports/
+products/*/samples/
+products/*/__pycache__/
+products/*/*.db
+products/*/*.sqlite
+products/*/*.pyc
