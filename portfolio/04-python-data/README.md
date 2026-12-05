@@ -51,5 +51,5 @@
 
 - `images/case-python.png` — обложка.
 - `images/python_ru.png` — дополнительный макет.
-- `images/example-python.png` — пример результата.
 - `demo-python.pdf` — демо-отчёт/пример процесса.
+- На Kwork пример доступен в демо-отчёте или в блоке «Файлы» связанного кворка.

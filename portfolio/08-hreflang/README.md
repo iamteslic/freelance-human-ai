@@ -36,7 +36,6 @@
 Изображения:
 - `images/case-hreflang.png`
 - `images/hreflang_ru.png`
-- `images/pcover-hreflang.png`
 
 Демо-отчёты:
 - `demo-hreflang.pdf`
@@ -52,5 +51,5 @@
 
 - `images/case-hreflang.png` — обложка.
 - `images/hreflang_ru.png` — дополнительный макет.
-- `images/example-hreflang.png` — пример результата.
 - `demo-hreflang.pdf` — демо-отчёт/пример процесса.
+- На Kwork пример доступен в демо-отчёте или в блоке «Файлы» связанного кворка.

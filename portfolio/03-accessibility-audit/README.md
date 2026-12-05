@@ -52,5 +52,5 @@
 
 - `images/case-access.png` — обложка.
 - `images/access_ru.png` — дополнительный макет.
-- `images/example-access.png` — пример результата.
 - `demo-access.pdf` — демо-отчёт/пример процесса.
+- На Kwork пример доступен в демо-отчёте или в блоке «Файлы» связанного кворка.

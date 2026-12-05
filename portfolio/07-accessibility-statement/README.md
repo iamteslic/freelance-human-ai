@@ -36,7 +36,6 @@
 
 Изображения:
 - `images/case-statement.png`
-- `images/pcover-statement.png`
 - `images/statement_ru.png`
 
 Демо-отчёты:
@@ -53,5 +52,5 @@
 
 - `images/case-statement.png` — обложка.
 - `images/statement_ru.png` — дополнительный макет.
-- `images/example-statement.png` — пример результата.
 - `demo-statement.pdf` — демо-отчёт/пример процесса.
+- На Kwork пример доступен в демо-отчёте или в блоке «Файлы» связанного кворка.

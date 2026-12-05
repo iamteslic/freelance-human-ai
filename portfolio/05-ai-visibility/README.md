@@ -37,7 +37,6 @@
 Изображения:
 - `images/ai_ru.png`
 - `images/case-ai.png`
-- `images/pcover-ai.png`
 
 Демо-отчёты:
 - `demo-ai.pdf`
@@ -53,5 +52,5 @@
 
 - `images/case-ai.png` — обложка.
 - `images/ai_ru.png` — дополнительный макет.
-- `images/example-ai.png` — пример результата.
 - `demo-ai.pdf` — демо-отчёт/пример процесса.
+- На Kwork пример доступен в демо-отчёте или в блоке «Файлы» связанного кворка.

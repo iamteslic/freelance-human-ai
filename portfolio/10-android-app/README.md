@@ -36,7 +36,6 @@
 Изображения:
 - `images/android_ru.png`
 - `images/case-android.png`
-- `images/pcover-android.png`
 
 Демо-отчёты:
 - нет
@@ -52,5 +51,5 @@
 
 - `images/case-android.png` — обложка.
 - `images/android_ru.png` — дополнительный макет.
-- `images/example-android.png` — пример результата.
 - `demo-android.pdf` — демо-отчёт/пример процесса.
+- На Kwork пример доступен в демо-отчёте или в блоке «Файлы» связанного кворка.

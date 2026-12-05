@@ -36,7 +36,6 @@
 Изображения:
 - `images/case-iot.png`
 - `images/iot_ru.png`
-- `images/pcover-iot.png`
 
 Демо-отчёты:
 - `demo-iot.pdf`
@@ -52,5 +51,5 @@
 
 - `images/case-iot.png` — обложка.
 - `images/iot_ru.png` — дополнительный макет.
-- `images/example-iot.png` — пример результата.
 - `demo-iot.pdf` — демо-отчёт/пример процесса.
+- На Kwork пример доступен в демо-отчёте или в блоке «Файлы» связанного кворка.

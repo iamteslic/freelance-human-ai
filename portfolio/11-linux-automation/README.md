@@ -36,7 +36,6 @@
 Изображения:
 - `images/case-linux.png`
 - `images/linux_ru.png`
-- `images/pcover-linux.png`
 
 Демо-отчёты:
 - нет
@@ -52,5 +51,5 @@
 
 - `images/case-linux.png` — обложка.
 - `images/linux_ru.png` — дополнительный макет.
-- `images/example-linux.png` — пример результата.
 - `demo-linux.pdf` — демо-отчёт/пример процесса.
+- На Kwork пример доступен в демо-отчёте или в блоке «Файлы» связанного кворка.

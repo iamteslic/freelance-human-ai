@@ -18,7 +18,7 @@
     ],
     "cover": "images/case-audit.png",
     "examples": [
-      "images/example-audit.png"
+      "demo-audit.pdf"
     ],
     "demo": "demo-audit.pdf"
   },
@@ -41,7 +41,7 @@
     ],
     "cover": "images/case-mail.png",
     "examples": [
-      "images/example-mail.png"
+      "demo-mail.pdf"
     ],
     "demo": "demo-mail.pdf"
   },
@@ -63,7 +63,7 @@
     ],
     "cover": "images/case-access.png",
     "examples": [
-      "images/example-access.png"
+      "demo-access.pdf"
     ],
     "demo": "demo-access.pdf"
   },
@@ -85,7 +85,7 @@
     ],
     "cover": "images/case-python.png",
     "examples": [
-      "images/example-python.png"
+      "demo-python.pdf"
     ],
     "demo": "demo-python.pdf"
   },
@@ -107,7 +107,7 @@
     ],
     "cover": "images/case-ai.png",
     "examples": [
-      "images/example-ai.png"
+      "demo-ai.pdf"
     ],
     "demo": "demo-ai.pdf"
   },
@@ -129,7 +129,7 @@
     ],
     "cover": "images/case-security.png",
     "examples": [
-      "images/example-security.png"
+      "demo-security.pdf"
     ],
     "demo": "demo-security.pdf"
   },
@@ -151,7 +151,7 @@
     ],
     "cover": "images/case-statement.png",
     "examples": [
-      "images/example-statement.png"
+      "demo-statement.pdf"
     ],
     "demo": "demo-statement.pdf"
   },
@@ -173,7 +173,7 @@
     ],
     "cover": "images/case-hreflang.png",
     "examples": [
-      "images/example-hreflang.png"
+      "demo-hreflang.pdf"
     ],
     "demo": "demo-hreflang.pdf"
   },
@@ -196,7 +196,7 @@
     ],
     "cover": "images/case-iot.png",
     "examples": [
-      "images/example-iot.png"
+      "demo-iot.pdf"
     ],
     "demo": "demo-iot.pdf"
   },
@@ -218,7 +218,7 @@
     ],
     "cover": "images/case-android.png",
     "examples": [
-      "images/example-android.png"
+      "demo-android.pdf"
     ],
     "demo": "demo-android.pdf"
   },
@@ -240,7 +240,7 @@
     ],
     "cover": "images/case-linux.png",
     "examples": [
-      "images/example-linux.png"
+      "demo-linux.pdf"
     ],
     "demo": "demo-linux.pdf"
   },
@@ -259,6 +259,8 @@
       "КОМПАС-3D",
       "3D",
       "чертёж"
-    ]
+    ],
+    "examples": [],
+    "demo": null
   }
 ]

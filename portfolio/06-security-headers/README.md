@@ -35,7 +35,6 @@
 
 Изображения:
 - `images/case-security.png`
-- `images/pcover-security.png`
 - `images/security_ru.png`
 
 Демо-отчёты:
@@ -52,5 +51,5 @@
 
 - `images/case-security.png` — обложка.
 - `images/security_ru.png` — дополнительный макет.
-- `images/example-security.png` — пример результата.
 - `demo-security.pdf` — демо-отчёт/пример процесса.
+- На Kwork пример доступен в демо-отчёте или в блоке «Файлы» связанного кворка.
