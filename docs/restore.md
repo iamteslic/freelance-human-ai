@@ -49,7 +49,7 @@ bash scripts/smoke-test.sh
 
 - Изображения и PDF лежат в `portfolio/*/`.
 - Генераторы изображений — `automation/image-tools/`.
-- Генераторы PDF — `automation/pdf-tools/`; часть требует локальный AuditLift.
+- Генераторы PDF — `automation/pdf-tools/`; часть использует AuditLift из `projects/auditlift/`.
 - Если PDF-скрипт не работает, используйте готовый PDF из портфолио.
 
 ## 7. Перенос на другую ОС

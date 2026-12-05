@@ -26,9 +26,9 @@
 - «Безопасность» → `portfolio/06-security-headers/runbook.md`.
 - «Hreflang» → `portfolio/08-hreflang/runbook.md`.
 - «IoT/робот» → `portfolio/09-iot-robotics/runbook.md`.
-- «Android» → `portfolio/10-android-app/README.md` (черновик).
+- «Android» → `portfolio/10-android-app/runbook.md` (черновик).
 - «Linux» → `portfolio/11-linux-automation/runbook.md` (черновик).
-- «КОМПАС-3D» → `kworks/drafts/kompas3d/checklist.md` (нужны реальные примеры).
+- «КОМПАС-3D» → `portfolio/12-kompas3d/runbook.md` и `kworks/drafts/kompas3d/checklist.md` (нужны реальные примеры).
 
 ## 3. Выполнение
 

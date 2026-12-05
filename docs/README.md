@@ -11,6 +11,7 @@
 | `kwork-playbook.md` | аккаунт, кворки, портфолио, заказы, цены |
 | `kwork-publishing-walkthrough.md` | пошаговая публикация кворка |
 | `kwork-category-map.md` | рубрики, ID, конкуренция |
+| `kwork-workspace.md` | ежедневный цикл и правила работы |
 | `portfolio-playbook.md` | как пополнять портфолио |
 | `github-playbook.md` | Git/GitHub, коммиты, push |
 | `research-playbook.md` | как искать ниши |
@@ -19,6 +20,8 @@
 | `troubleshooting.md` | частые ошибки |
 | `glossary.md` | термины |
 | `quality-checklist.md` | чек-листы |
+| `delivery-checklist.md` | чек-лист сдачи заказа |
+| `index-schema.md` | поля JSON-индексов |
 | `restore.md` | восстановление |
 | `security-and-privacy.md` | безопасность |
 | `repo-map.md` | карта репозитория |

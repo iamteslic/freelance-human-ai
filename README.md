@@ -116,13 +116,23 @@ git clone https://github.com/iamteslic/freelance-human-ai.git
 
 | Файл | О чём |
 |---|---|
+| `docs/living-repo.md` | как пополнять репозиторий после каждой задачи |
+| `docs/how-to-use.md` | как пользоваться репозиторием |
+| `docs/human-ai-workflow.md` | человек + AI-агент |
+| `docs/automation.md` | установка и команды |
+| `docs/platform-rules.md` | правила площадки |
 | `docs/kwork-playbook.md` | аккаунт, кворки, портфолио, заказы, цены |
 | `docs/kwork-publishing-walkthrough.md` | пошаговая публикация кворка |
 | `docs/kwork-category-map.md` | рубрики, ID, конкуренция |
+| `docs/kwork-workspace.md` | ежедневный цикл |
 | `docs/portfolio-playbook.md` | как пополнять портфолио |
 | `docs/github-playbook.md` | Git/GitHub, коммиты, push |
 | `docs/research-playbook.md` | как искать ниши |
 | `docs/expansion-playbook.md` | как добавлять направления |
+| `docs/index-schema.md` | схема JSON-индексов |
+| `docs/quality-checklist.md` | чек-листы |
+| `docs/delivery-checklist.md` | чек-лист сдачи |
+| `docs/repo-map.md` | карта репозитория |
 | `docs/agent-handoff.md` | как передать задачу новому агенту |
 | `docs/troubleshooting.md` | частые ошибки |
 | `docs/glossary.md` | термины |
@@ -160,7 +170,7 @@ make check
 
 ## Статус
 
-Снимок: 2026-12-05. Аккаунт: 9 активных кворков, 12 работ с одной обложкой, 0 заказов.
+Снимок: 2026-12-05. Аккаунт: 9 активных кворков, 11 работ с одной обложкой + 1 черновик, 0 заказов.
 
 Проверки репозитория:
 

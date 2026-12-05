@@ -33,7 +33,8 @@
     "troubleshooting": "docs/troubleshooting.md",
     "glossary": "docs/glossary.md",
     "quality_checklist": "docs/quality-checklist.md",
-    "living_repo": "docs/living-repo.md"
+    "living_repo": "docs/living-repo.md",
+    "index_schema": "docs/index-schema.md"
   },
   "projects": [
     {

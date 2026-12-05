@@ -25,7 +25,7 @@
 
 1. Скопируйте `templates/portfolio-template.md` в `portfolio/<номер>-<slug>/README.md`.
 2. Скопируйте `templates/runbook-template.md` в `portfolio/<номер>-<slug>/runbook.md`.
-3. Добавьте текст кворка в `kworks/<номер>-<slug>/offer.md`.
+3. Добавьте текст кворка в `kworks/<номер>-<slug>/README.md`.
 4. Добавьте автоматизацию в `automation/<tool>/`.
 5. Обновите индексы и `ai-manifest.json`.
 6. Сделайте отдельный коммит.

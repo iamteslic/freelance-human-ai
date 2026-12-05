@@ -97,6 +97,7 @@
 | `kwork-playbook.md` | операционная работа с Kwork |
 | `kwork-category-map.md` | рубрики и ID |
 | `kwork-publishing-walkthrough.md` | пошаговая публикация |
+| `kwork-workspace.md` | ежедневный цикл |
 | `portfolio-playbook.md` | портфолио |
 | `github-playbook.md` | Git/GitHub |
 | `research-playbook.md` | поиск ниш |
@@ -105,5 +106,7 @@
 | `troubleshooting.md` | ошибки |
 | `glossary.md` | термины |
 | `quality-checklist.md` | проверки |
+| `delivery-checklist.md` | сдача заказа |
+| `index-schema.md` | схема JSON-индексов |
 | `restore.md` | восстановление |
 | `security-and-privacy.md` | безопасность |

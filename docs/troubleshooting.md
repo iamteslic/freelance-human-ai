@@ -32,7 +32,7 @@ pip install pillow
 
 ## PDF-инструменты
 
-`automation/pdf-tools/` может требовать локальный AuditLift. Если скрипт не запускается — используйте готовый PDF из `portfolio/`.
+`automation/pdf-tools/` использует AuditLift из `projects/auditlift/`. Если скрипт не запускается — используйте готовый PDF из `portfolio/`.
 
 ## Kwork: 70% русского
 
