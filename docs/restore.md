@@ -31,6 +31,8 @@ bash scripts/smoke-test.sh
 
 ## 4. Что читать
 
+0. `START-HERE.md`
+0.1. `AGENT_PROMPT.md`
 1. `README.md`
 2. `kworks/README.md`
 3. `portfolio/README.md`
@@ -58,7 +60,21 @@ bash scripts/smoke-test.sh
 - Для Android: Android Studio и JDK.
 - Для КОМПАС-3D: Windows + КОМПАС-3D; шаблоны в `kworks/drafts/kompas3d/`.
 
-## 8. После восстановления
+## 8. Проверка
+
+```bash
+make check
+```
+
+Или:
+
+```bash
+bash scripts/smoke-test.sh
+python3 scripts/check-links.py
+python3 scripts/check-sensitive.py
+```
+
+## 9. После восстановления
 
 - Проверьте `reports/account-state.md` — это снимок, а не живые данные.
 - Не коммитьте новые пароли и cookies.

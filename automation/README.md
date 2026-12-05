@@ -29,3 +29,21 @@ pip install -r requirements.txt
 - Не обходите авторизацию, капчу и ограничения.
 - Не запускайте агрессивный парсинг.
 - Демо-примеры не являются реальными клиентскими данными.
+
+
+## Как добавить инструмент
+
+1. Создайте `automation/<tool>/`.
+2. Добавьте `README.md` с командой запуска.
+3. Добавьте скрипт и пример вывода в `out/`.
+4. Обновите `automation/index.json` и `automation/README.md`.
+5. Обновите `ai-manifest.json`.
+6. Сделайте отдельный коммит.
+
+## Проверки
+
+```bash
+bash scripts/smoke-test.sh
+python3 scripts/check-links.py
+python3 scripts/check-sensitive.py
+```
