@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Local env
+.env
+.env.*
+*.local
+
+# Editors
+.idea/
+.vscode/
+.DS_Store
+
+# Logs
+*.log

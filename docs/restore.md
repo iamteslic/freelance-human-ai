@@ -1,0 +1,59 @@
+# Восстановление рабочего места
+
+## 1. Клонировать
+
+```bash
+git clone git@github.com:iamteslic/freelance-human-ai.git
+cd freelance-human-ai
+```
+
+Если SSH недоступен:
+
+```bash
+git clone https://github.com/iamteslic/freelance-human-ai.git
+```
+
+## 2. Окружение
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+## 3. Проверка
+
+```bash
+bash scripts/smoke-test.sh
+```
+
+Скрипт запускает базовые проверки на `example.com` и проверяет, что инструменты отвечают.
+
+## 4. Что читать
+
+1. `README.md`
+2. `kworks/README.md`
+3. `portfolio/README.md`
+4. `automation/README.md`
+5. `docs/automation.md`
+
+## 5. Если чего-то не хватает
+
+- Изображения и PDF лежат в `portfolio/*/`.
+- Генераторы изображений — `automation/image-tools/`.
+- Генераторы PDF — `automation/pdf-tools/`; часть требует локальный AuditLift.
+- Если PDF-скрипт не работает, используйте готовый PDF из портфолио.
+
+## 6. Перенос на другую ОС
+
+- Python 3.10+.
+- Для PIL-скриптов: `pillow`.
+- Для IoT: Arduino IDE или PlatformIO.
+- Для Android: Android Studio и JDK.
+- Для КОМПАС-3D: Windows + КОМПАС-3D; шаблоны в `kworks/drafts/kompas3d/`.
+
+## 7. После восстановления
+
+- Проверьте `reports/account-state.md` — это снимок, а не живые данные.
+- Не коммитьте новые пароли и cookies.
+- Обновляйте `reports/journal.md`.
