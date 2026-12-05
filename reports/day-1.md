@@ -42,8 +42,8 @@
 
 ### 5. Мониторинг
 
-- Пульт: `kwork/monitor/dashboard.html`.
-- Чек-лист: `kwork/monitor/README.md`.
+- Пульт: `automation/monitor/dashboard.html`.
+- Чек-лист: `automation/monitor/README.md`.
 - Автоматизация: `локальное расписание (ID не публикуется)`.
 - Расписание: каждые 2 часа с 09:00 до 21:00 МСК.
 - Проверяет `/inbox`, `/manage_orders`, `/projects`.

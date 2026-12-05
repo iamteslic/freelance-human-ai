@@ -69,26 +69,26 @@ Android, Linux-скрипты, десктоп и 3D-графика на Kwork к
 | IoT/робототехника | `automation/iot-robotics/` | шаблон прошивки ESP32: Wi-Fi, MQTT, DHT22, реле |
 | Linux-автоматизация | `automation/linux-automation/` | backup.sh, deploy.sh, systemd-юнит |
 | Android | `automation/android-app/` | MainActivity.kt, activity_main.xml, README |
-| КОМПАС-3D | `kwork/drafts/kompas3d/` | шаблон кворка, портфолио, чек-лист, заглушка обложки |
+| КОМПАС-3D | `kworks/drafts/kompas3d/` | шаблон кворка, портфолио, чек-лист, заглушка обложки |
 
 ## 4. Черновики
 
-- `kwork/drafts/android-app.md` — Android-приложение, рубрика «Очень высокая».
-- `kwork/drafts/linux-automation.md` — Linux-скрипты, рубрика «Очень высокая».
-- `kwork/drafts/desktop-app.md` — десктопное приложение, рубрика «Очень высокая».
-- `kwork/drafts/kompas3d/` — КОМПАС-3D, ждёт реальных чертежей с другой ОС.
+- `kworks/drafts/android-app.md` — Android-приложение, рубрика «Очень высокая».
+- `kworks/drafts/linux-automation.md` — Linux-скрипты, рубрика «Очень высокая».
+- `kworks/drafts/desktop-app.md` — десктопное приложение, рубрика «Очень высокая».
+- `kworks/drafts/kompas3d/` — КОМПАС-3D, ждёт реальных чертежей с другой ОС.
 
 ## 5. Что сделать с КОМПАС-3D
 
 1. На другой ОС сделать 2–3 реальных примера: 3D-модель + чертёж.
 2. Сделать скриншоты без контактов и чужих логотипов.
 3. Заменить `kompas_placeholder.png` на реальную обложку.
-4. Проверить `kwork/drafts/kompas3d/checklist.md`.
+4. Проверить `kworks/drafts/kompas3d/checklist.md`.
 5. После этого можно публиковать кворк (рубрика конкурентная, нужен сильный пример).
 
 ## 6. Текущее состояние
 
-- Кворков: 9 (8 активны + 1 готовится к публикации).
+- Кворков: 9 (все активны).
 - Портфолио: 11 новых работ + 5 старых.
 - Заказы: 0.
 - Сообщения: 0 непрочитанных.

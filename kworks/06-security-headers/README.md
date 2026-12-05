@@ -27,7 +27,7 @@
 - Цена нетто: 1 200 ₽
 - Срок: 1 день
 - Объём: 1 сайт
-- Статус: готовится к публикации
+- Статус: активен
 - Обложка: `portfolio/06-security-headers/images/security_ru.png`
 - Демо-отчёт: `portfolio/06-security-headers/demo-security.pdf`
 - Портфолио: «Безопасность сайта: CSP и HSTS»

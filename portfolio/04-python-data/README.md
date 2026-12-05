@@ -37,8 +37,8 @@
 - `images/case-python.png`
 - `images/python_ru.png`
 
-Демо-отчёты:
-- нет
+Демо-отчёт:
+- `demo-python.pdf`
 
 ## Важно
 
@@ -50,6 +50,6 @@
 ## Примеры работы
 
 - `images/case-python.png` — обложка.
-- `images/python_ru.png` — дополнительный макет.
+- `images/python_ru.png` — обложка кворка.
 - `demo-python.pdf` — демо-отчёт/пример процесса.
 - На Kwork пример доступен в демо-отчёте или в блоке «Файлы» связанного кворка.

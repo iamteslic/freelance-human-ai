@@ -51,6 +51,6 @@
 ## Примеры работы
 
 - `images/case-statement.png` — обложка.
-- `images/statement_ru.png` — дополнительный макет.
+- `images/statement_ru.png` — обложка кворка.
 - `demo-statement.pdf` — демо-отчёт/пример процесса.
 - На Kwork пример доступен в демо-отчёте или в блоке «Файлы» связанного кворка.

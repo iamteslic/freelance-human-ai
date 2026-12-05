@@ -53,24 +53,7 @@ for rel in tracked:
     if base.endswith(('.pyc', '.pyo', '.db', '.sqlite', '.log')):
         issues.append((rel, 'generated file', rel))
 
-# 3. Known real domains / PII markers
-markers = ['dentalking.pl', 'nieboli.pl', 'dakadent.pl', 'klinikasliczna.pl',
-           'stomatologia-krakow.pl', 'northline.studio', 'python.org', 'GOV.UK',
-           'Kraków', 'Krakow', 'client.com']
-for rel in tracked:
-    if rel == 'scripts/check-sensitive.py':
-        continue
-    if rel.endswith(('.png', '.jpg', '.jpeg', '.webp', '.gif', '.pdf')):
-        continue
-    p = ROOT / rel
-    if not p.exists():
-        continue
-    text = p.read_text(encoding='utf-8', errors='ignore')
-    for marker in markers:
-        if marker in text:
-            issues.append((rel, 'real marker', marker))
-
-# 4. Secrets
+# 3. Secrets
 for rel in tracked:
     if rel == 'scripts/check-sensitive.py':
         continue

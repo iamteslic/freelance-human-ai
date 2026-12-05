@@ -1,5 +1,25 @@
 [
   {
+    "id": "00-existing-landing",
+    "title": "Лендинг генерация ИИ",
+    "status": "опубликовано",
+    "price": "от 500 ₽ / от 400 ₽ нетто",
+    "term": "2 дня",
+    "kwork_url": "https://kwork.ru/website-development/55678746/lending-generatsiya-ii",
+    "path": "portfolio/00-existing-landing/",
+    "card": "portfolio/00-existing-landing/README.md",
+    "runbook": "portfolio/00-existing-landing/runbook.md",
+    "automation": null,
+    "tags": [
+      "лендинг",
+      "ИИ",
+      "сайт"
+    ],
+    "cover": null,
+    "examples": [],
+    "demo": null
+  },
+  {
     "id": "01-website-audit",
     "title": "Технический аудит сайта",
     "status": "опубликовано",
@@ -180,7 +200,7 @@
   {
     "id": "09-iot-robotics",
     "title": "IoT и робототехника",
-    "status": "опубликовано в портфолио, кворк на публикации",
+    "status": "опубликовано",
     "price": "1 500 ₽ / 1 200 ₽ нетто",
     "term": "2 дня",
     "kwork_url": "https://kwork.ru/script-programming/55709698/programmiruyu-esp32-i-arduino-dlya-iot-i-robotov",
@@ -247,20 +267,21 @@
   {
     "id": "12-kompas3d",
     "title": "КОМПАС-3D",
-    "status": "черновик, ждёт реальных примеров",
+    "status": "черновик",
     "price": "1 500–3 000 ₽ (план)",
     "term": "2–3 дня",
     "kwork_url": "",
     "path": "portfolio/12-kompas3d/",
     "card": "portfolio/12-kompas3d/README.md",
     "runbook": "portfolio/12-kompas3d/runbook.md",
-    "automation": "kworks/drafts/kompas3d",
+    "automation": null,
     "tags": [
       "КОМПАС-3D",
       "3D",
       "чертёж"
     ],
     "examples": [],
-    "demo": null
+    "demo": null,
+    "cover": null
   }
 ]

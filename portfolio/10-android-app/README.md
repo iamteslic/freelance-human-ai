@@ -37,8 +37,8 @@
 - `images/android_ru.png`
 - `images/case-android.png`
 
-Демо-отчёты:
-- нет
+Демо-отчёт:
+- `demo-android.pdf`
 
 ## Важно
 
@@ -50,6 +50,6 @@
 ## Примеры работы
 
 - `images/case-android.png` — обложка.
-- `images/android_ru.png` — дополнительный макет.
+- `images/android_ru.png` — обложка кворка.
 - `demo-android.pdf` — демо-отчёт/пример процесса.
 - На Kwork пример доступен в демо-отчёте или в блоке «Файлы» связанного кворка.

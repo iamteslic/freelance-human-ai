@@ -37,8 +37,8 @@
 - `images/case-linux.png`
 - `images/linux_ru.png`
 
-Демо-отчёты:
-- нет
+Демо-отчёт:
+- `demo-linux.pdf`
 
 ## Важно
 
@@ -50,6 +50,6 @@
 ## Примеры работы
 
 - `images/case-linux.png` — обложка.
-- `images/linux_ru.png` — дополнительный макет.
+- `images/linux_ru.png` — обложка кворка.
 - `demo-linux.pdf` — демо-отчёт/пример процесса.
 - На Kwork пример доступен в демо-отчёте или в блоке «Файлы» связанного кворка.
