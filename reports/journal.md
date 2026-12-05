@@ -29,10 +29,10 @@
 - Найдены ниши с низкой конкуренцией: заявление о доступности (4), защита домена от подделки (16), когортный анализ (21), краулинговый бюджет (23), аудит GA4 (30), HSTS (34), мультиязычный SEO (36), WCAG (37), hreflang (43), аудит email-рассылки (44), CSP (54), аудит AI-видимости (56), llms.txt (117), заголовки безопасности (253).
 - Отчёт: `kwork/research/niche-audit.md`.
 - Созданы 4 пилотных решения:
-  - `kwork/pilots/ai_visibility/check.py` — AI-видимость, robots.txt, llms.txt, schema.
-  - `kwork/pilots/security_headers/check.py` — 9 заголовков безопасности + конфиги.
-  - `kwork/pilots/access_statement/generate.py` — генератор заявления о доступности.
-  - `kwork/pilots/hreflang/check.py` — проверка hreflang и взаимных ссылок.
+  - `automation/ai-visibility/check.py` — AI-видимость, robots.txt, llms.txt, schema.
+  - `automation/security-headers/check.py` — 9 заголовков безопасности + конфиги.
+  - `automation/access-statement/generate.py` — генератор заявления о доступности.
+  - `automation/hreflang/check.py` — проверка hreflang и взаимных ссылок.
 - Опубликованы 4 новых портфолио: «Видимость в ИИ», «Безопасность сайта», «Заявление о доступности», «Мультиязычный сайт: hreflang».
 - Опубликованы 3 новых кворка:
   - «Подготовлю сайт к поиску в ИИ: llms.txt и ChatGPT» — 1 500 ₽ / 1 200 ₽.
@@ -51,8 +51,8 @@
   - «Сервера и хостинг» — очень высокая.
   - «Дизайн → 3D-графика → 3D объект» — очень высокая.
   - **«Интернет вещей (IoT) → Программирование и прошивка» — средняя.**
-- Создан пилот `kwork/pilots/iot_robotics/` (ESP32 + MQTT + датчик + реле).
-- Созданы пилоты-шаблоны: `kwork/pilots/linux_automation/`, `kwork/pilots/android_app/`.
+- Создан пилот `automation/iot-robotics/` (ESP32 + MQTT + датчик + реле).
+- Созданы пилоты-шаблоны: `automation/linux-automation/`, `automation/android-app/`.
 - Опубликованы 3 новых портфолио: «IoT на ESP32», «Android-приложение», «Linux-автоматизация».
 - Опубликован кворк «Программирую ESP32 и Arduino для IoT и роботов» — 1 500 ₽ / 1 200 ₽, рубрика с средней конкуренцией.
 - Подготовлены черновики: Android-приложение, Linux-скрипты, десктопное приложение, КОМПАС-3D.

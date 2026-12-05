@@ -66,9 +66,9 @@ Android, Linux-скрипты, десктоп и 3D-графика на Kwork к
 
 | Пилот | Файлы | Что делает |
 |---|---|---|
-| IoT/робототехника | `kwork/pilots/iot_robotics/` | шаблон прошивки ESP32: Wi-Fi, MQTT, DHT22, реле |
-| Linux-автоматизация | `kwork/pilots/linux_automation/` | backup.sh, deploy.sh, systemd-юнит |
-| Android | `kwork/pilots/android_app/` | MainActivity.kt, activity_main.xml, README |
+| IoT/робототехника | `automation/iot-robotics/` | шаблон прошивки ESP32: Wi-Fi, MQTT, DHT22, реле |
+| Linux-автоматизация | `automation/linux-automation/` | backup.sh, deploy.sh, systemd-юнит |
+| Android | `automation/android-app/` | MainActivity.kt, activity_main.xml, README |
 | КОМПАС-3D | `kwork/drafts/kompas3d/` | шаблон кворка, портфолио, чек-лист, заглушка обложки |
 
 ## 4. Черновики

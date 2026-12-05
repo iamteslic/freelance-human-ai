@@ -87,7 +87,9 @@
         "лендинг",
         "ИИ",
         "сайт"
-      ]
+      ],
+      "example": "portfolio/00-existing-landing/images/example-landing.png",
+      "demo": null
     },
     {
       "id": "01-website-audit",
@@ -104,7 +106,9 @@
         "аудит",
         "AI",
         "безопасность"
-      ]
+      ],
+      "example": "portfolio/01-website-audit/images/example-audit.png",
+      "demo": "portfolio/01-website-audit/demo-audit.pdf"
     },
     {
       "id": "02-email-deliverability",
@@ -121,7 +125,9 @@
         "DKIM",
         "DMARC",
         "DNS"
-      ]
+      ],
+      "example": "portfolio/02-email-deliverability/images/example-mail.png",
+      "demo": "portfolio/02-email-deliverability/demo-mail.pdf"
     },
     {
       "id": "03-accessibility-audit",
@@ -137,7 +143,9 @@
         "WCAG",
         "доступность",
         "EAA"
-      ]
+      ],
+      "example": "portfolio/03-accessibility-audit/images/example-access.png",
+      "demo": "portfolio/03-accessibility-audit/demo-access.pdf"
     },
     {
       "id": "05-ai-visibility",
@@ -153,7 +161,9 @@
         "AI",
         "llms.txt",
         "ChatGPT"
-      ]
+      ],
+      "example": "portfolio/05-ai-visibility/images/example-ai.png",
+      "demo": "portfolio/05-ai-visibility/demo-ai.pdf"
     },
     {
       "id": "06-security-headers",
@@ -169,7 +179,9 @@
         "CSP",
         "HSTS",
         "безопасность"
-      ]
+      ],
+      "example": "portfolio/06-security-headers/images/example-security.png",
+      "demo": "portfolio/06-security-headers/demo-security.pdf"
     },
     {
       "id": "07-accessibility-statement",
@@ -185,7 +197,9 @@
         "WCAG",
         "EAA",
         "заявление"
-      ]
+      ],
+      "example": "portfolio/07-accessibility-statement/images/example-statement.png",
+      "demo": "portfolio/07-accessibility-statement/demo-statement.pdf"
     },
     {
       "id": "08-hreflang",
@@ -201,7 +215,9 @@
         "hreflang",
         "SEO",
         "canonical"
-      ]
+      ],
+      "example": "portfolio/08-hreflang/images/example-hreflang.png",
+      "demo": "portfolio/08-hreflang/demo-hreflang.pdf"
     },
     {
       "id": "09-iot-robotics",
@@ -218,7 +234,9 @@
         "Arduino",
         "MQTT",
         "роботы"
-      ]
+      ],
+      "example": "portfolio/09-iot-robotics/images/example-iot.png",
+      "demo": "portfolio/09-iot-robotics/demo-iot.pdf"
     }
   ],
   "automation": [

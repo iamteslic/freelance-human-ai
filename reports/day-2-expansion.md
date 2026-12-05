@@ -44,7 +44,7 @@
 
 - Конкуренция: 56–117.
 - Почему: новинка, мало предложений, понятная техническая база.
-- Автоматизация: `kwork/pilots/ai_visibility/check.py`.
+- Автоматизация: `automation/ai-visibility/check.py`.
 - Портфолио: «Видимость в ИИ: llms.txt и ChatGPT» — опубликовано.
 - Кворк: «Подготовлю сайт к поиску в ИИ: llms.txt и ChatGPT» — 1 500 ₽ / 1 200 ₽ нетто.
 
@@ -52,7 +52,7 @@
 
 - Конкуренция: 4–37.
 - Почему: почти пустая ниша, документ генерируется по шаблону.
-- Автоматизация: `kwork/pilots/access_statement/generate.py`.
+- Автоматизация: `automation/access-statement/generate.py`.
 - Портфолио: «Заявление о доступности по WCAG 2.2» — опубликовано.
 - Кворк: «Составлю заявление о доступности сайта по WCAG 2.2» — 1 000 ₽ / 800 ₽ нетто.
 
@@ -60,7 +60,7 @@
 
 - Конкуренция: 36–43.
 - Почему: узкая техническая задача, мало кто делает.
-- Автоматизация: `kwork/pilots/hreflang/check.py`.
+- Автоматизация: `automation/hreflang/check.py`.
 - Портфолио: «Мультиязычный сайт: проверка hreflang» — опубликовано.
 - Кворк: «Настрою hreflang для мультиязычного сайта» — 1 500 ₽ / 1 200 ₽ нетто.
 
@@ -68,7 +68,7 @@
 
 - Конкуренция: 34–253.
 - Почему: понятный результат, автоматизируется.
-- Автоматизация: `kwork/pilots/security_headers/check.py`.
+- Автоматизация: `automation/security-headers/check.py`.
 - Портфолио: «Безопасность сайта: CSP и HSTS» — опубликовано.
 - Кворк: «Аудит заголовков безопасности сайта: CSP и HSTS» — 1 500 ₽ / 1 200 ₽ нетто, отправлен на публикацию.
 
@@ -91,18 +91,18 @@
 
 | Пилот | Файл | Что делает |
 |---|---|---|
-| AI-видимость | `kwork/pilots/ai_visibility/check.py` | проверяет robots.txt, AI-краулеров, llms.txt, schema.org, FAQ; выдаёт HTML/JSON и черновик llms.txt |
-| Заголовки безопасности | `kwork/pilots/security_headers/check.py` | проверяет 9 заголовков, считает оценку, выдаёт конфиги Nginx/Apache |
-| Заявление о доступности | `kwork/pilots/access_statement/generate.py` | генерирует русское HTML-заявление по WCAG 2.2/EAA |
-| Hreflang | `kwork/pilots/hreflang/check.py` | проверяет языковые версии, взаимные ссылки, x-default, canonical |
+| AI-видимость | `automation/ai-visibility/check.py` | проверяет robots.txt, AI-краулеров, llms.txt, schema.org, FAQ; выдаёт HTML/JSON и черновик llms.txt |
+| Заголовки безопасности | `automation/security-headers/check.py` | проверяет 9 заголовков, считает оценку, выдаёт конфиги Nginx/Apache |
+| Заявление о доступности | `automation/access-statement/generate.py` | генерирует русское HTML-заявление по WCAG 2.2/EAA |
+| Hreflang | `automation/hreflang/check.py` | проверяет языковые версии, взаимные ссылки, x-default, canonical |
 
 Запуск примеров:
 
 ```bash
-python3 kwork/pilots/ai_visibility/check.py https://example.com kwork/pilots/ai_visibility/out/example.json
-python3 kwork/pilots/security_headers/check.py https://example.com kwork/pilots/security_headers/out/example.json
-python3 kwork/pilots/access_statement/generate.py --out kwork/pilots/access_statement/out/statement.html
-python3 kwork/pilots/hreflang/check.py fixture:example.com kwork/pilots/hreflang/out/fixture.json
+python3 automation/ai-visibility/check.py https://example.com automation/ai-visibility/out/example.json
+python3 automation/security-headers/check.py https://example.com automation/security-headers/out/example.json
+python3 automation/access-statement/generate.py --out automation/access-statement/out/statement.html
+python3 automation/hreflang/check.py fixture:example.com automation/hreflang/out/fixture.json
 ```
 
 ## 6. Что осталось
