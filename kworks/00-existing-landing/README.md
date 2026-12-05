@@ -10,6 +10,10 @@
 
 [`portfolio/00-existing-landing/`](../../portfolio/00-existing-landing/)
 
+## Инструкция
+
+- Runbook: [`portfolio/00-existing-landing/runbook.md`](../../portfolio/00-existing-landing/runbook.md)
+
 ## Полный текст
 
 Кворк уже был в аккаунте до текущей сессии. Обложка заменена на чистый русский макет без телефона и чужих контактов.
