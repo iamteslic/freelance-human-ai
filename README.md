@@ -1,110 +1,127 @@
 # Freelance Human + AI
 
-Личная открытая база знаний по фриланс-задачам: портфолио, тексты кворков, пилотные решения, инструкции и правила. Репозиторий нужен, чтобы быстро восстановить работу на любой машине и чтобы человек или AI-агент мог понять, что уже сделано и как это повторить.
+Переносимая база знаний по фриланс-работе: портфолио, кворки, автоматизация, продукты, правила и инструкции. Репозиторий не привязан к конкретному компьютеру: его можно клонировать на любую машину и открыть человеку или AI-агенту.
 
-## Зачем это
+## Начните здесь
 
-- Сохранить портфолио, тексты услуг и инструкции в одном месте.
-- Не начинать с нуля при переносе на другую ОС или компьютер.
-- Дать AI-агенту точку входа: что за задача, какие файлы, как проверить результат.
-- Отделить «витрину» от «рабочей кухни»: на площадках публикуются только услуги, а не ссылка на этот репозиторий.
+- Человеку: [`START-HERE.md`](START-HERE.md)
+- AI-агенту: [`AGENT_PROMPT.md`](AGENT_PROMPT.md) и [`AGENTS.md`](AGENTS.md)
+- Машинная карта: [`ai-manifest.json`](ai-manifest.json)
+- Карта репозитория: [`docs/repo-map.md`](docs/repo-map.md)
+
+Короткий промпт для нового чата:
+
+```text
+Прочитай START-HERE.md и AGENT_PROMPT.md в
+https://github.com/iamteslic/freelance-human-ai
+и работай как агент, описанный там. Не добавляй ссылку на репозиторий
+в карточки услуг и кворки на фриланс-площадках.
+```
 
 ## Быстрый старт
 
 ```bash
 git clone git@github.com:iamteslic/freelance-human-ai.git
 cd freelance-human-ai
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-bash scripts/smoke-test.sh
+bash scripts/bootstrap.sh
 ```
 
-Дальше:
+Если SSH недоступен:
 
-1. `kworks/README.md` — какие услуги опубликованы и что с ними делать.
-2. `portfolio/README.md` — карточки проектов и примеры.
-3. `automation/README.md` — скрипты и команды.
-4. `docs/human-ai-workflow.md` — как работать человеку и AI-агенту вместе.
-5. `ai-manifest.json` — машинная карта репозитория.
-6. `WORKSPACE.md` — где репозиторий лежит локально и как он связан с рабочей папкой.
+```bash
+git clone https://github.com/iamteslic/freelance-human-ai.git
+```
 
 ## Структура
 
 ```text
 .
-├── README.md
-├── AGENTS.md                 # инструкции для AI-агентов
-├── ai-manifest.json          # машинная карта проектов
-├── WORKSPACE.md              # связь локальной папки и GitHub
-├── docs/                     # правила, workflow, автоматизация, восстановление
-├── portfolio/                # карточки проектов и примеры
-├── kworks/                   # опубликованные кворки и черновики
-├── automation/               # пилоты, монитор, генераторы изображений
-├── projects/                 # исходники полных движков
-├── research/                 # аудит ниш и рынка
-├── reports/                  # снимки состояния и отчёты
-├── templates/                # шаблоны для новых задач
-└── scripts/                  # bootstrap и smoke-test
+├── START-HERE.md             # точка входа
+├── AGENT_PROMPT.md           # готовые промпты для AI
+├── AGENTS.md                 # правила для AI-агентов
+├── ai-manifest.json          # машинная карта
+├── WORKSPACE.md              # локальная папка и GitHub
+├── docs/                     # playbook и правила
+├── portfolio/                # карточки работ
+├── kworks/                   # кворки и черновики
+├── automation/               # проверялки и шаблоны
+├── projects/                 # исходники продуктов
+├── research/                 # исследование ниш
+├── reports/                  # снимки аккаунта и журнал
+├── templates/                # шаблоны
+└── scripts/                  # bootstrap, smoke-test, проверки
 ```
-
-## Как найти работу
-
-### Человеку
-
-1. Откройте `kworks/README.md`.
-2. Выберите услугу.
-3. Перейдите в `portfolio/<номер>/README.md` и `runbook.md`.
-4. Запустите автоматизацию из `automation/`.
-5. Проверьте результат по чек-листу и отдайте заказчику на площадке.
-
-### AI-агенту
-
-1. Прочитайте `AGENTS.md`.
-2. Прочитайте `ai-manifest.json`.
-3. Возьмите задачу из `kworks/index.json`.
-4. Откройте `portfolio/<slug>/README.md` и `runbook.md`.
-5. Используйте `automation/<tool>/`.
-6. Проверьте результат и не добавляйте ссылку на репозиторий в карточки на площадках.
-
-## Важное ограничение
-
-Этот репозиторий — личная библиотека решений и шаблонов. Он открыт для изучения и использования, но не предназначен для продвижения на фриланс-площадках.
-
-Пожалуйста, не размещайте ссылку на этот репозиторий в карточках услуг, кворках, портфолио и описаниях на фриланс-биржах. Площадки — это место, где заказчик покупает работу исполнителя, а не готовый шаблон. Когда готовые решения подаются как реклама, это обесценивает труд специалистов и уменьшает пространство для тех, кто хочет разобраться сам. Репозиторий остаётся доступным для тех, кто ищет знания и хочет учиться.
 
 ## Что внутри
 
 | Раздел | Что там |
 |---|---|
 | `portfolio/` | 12 карточек: аудит, почта, доступность, данные, ИИ, безопасность, заявление, hreflang, IoT, Android, Linux, КОМПАС-3D |
-| `kworks/` | 9 опубликованных кворков и черновики |
-| `automation/` | 8 рабочих проверялок, шаблоны прошивок, bash-скрипты, Android-каркас, монитор |
+| `kworks/` | 9 кворков и черновики |
+| `automation/` | 8 проверялок, шаблоны прошивок, bash-скрипты, Android-каркас, монитор |
 | `projects/` | исходники AuditLift, MailHealth, AccessCheck, UptimeWatch, LeadForge и sales-сайта |
-| `research/` | аудит ~140 запросов Kwork и рынка |
+| `research/` | аудит запросов Kwork и рынка |
 | `reports/` | снимки аккаунта, журнал, отчёты по дням |
+| `docs/` | Kwork, GitHub, портфолио, исследования, расширение, troubleshooting |
 
-## Автоматизация
+## Как найти работу
+
+### Человеку
+
+1. `kworks/README.md` — какие услуги опубликованы.
+2. `portfolio/README.md` — примеры работ.
+3. `portfolio/<slug>/README.md` и `runbook.md` — что входит и как выполнять.
+4. `automation/<tool>/` — команды.
+5. Проверить результат и отдать заказчику.
+
+### AI-агенту
+
+1. `AGENT_PROMPT.md`
+2. `AGENTS.md`
+3. `ai-manifest.json`
+4. `kworks/index.json`
+5. `portfolio/index.json`
+6. `automation/index.json`
+
+## Docs
+
+| Файл | О чём |
+|---|---|
+| `docs/kwork-playbook.md` | аккаунт, кворки, портфолио, заказы, цены |
+| `docs/kwork-publishing-walkthrough.md` | пошаговая публикация кворка |
+| `docs/kwork-category-map.md` | рубрики, ID, конкуренция |
+| `docs/portfolio-playbook.md` | как пополнять портфолио |
+| `docs/github-playbook.md` | Git/GitHub, коммиты, push |
+| `docs/research-playbook.md` | как искать ниши |
+| `docs/expansion-playbook.md` | как добавлять направления |
+| `docs/agent-handoff.md` | как передать задачу новому агенту |
+| `docs/troubleshooting.md` | частые ошибки |
+| `docs/glossary.md` | термины |
+| `docs/quality-checklist.md` | чек-листы |
+| `docs/restore.md` | восстановление |
+| `docs/security-and-privacy.md` | безопасность |
+
+## Проверки
 
 ```bash
-python3 automation/website-audit/check.py https://example.com out/audit.json
-python3 automation/email-deliverability/check.py example.com out/mail.json
-python3 automation/accessibility-audit/check.py https://example.com out/a11y.json
-python3 automation/ai-visibility/check.py https://example.com out/ai.json
-python3 automation/security-headers/check.py https://example.com out/headers.json
-python3 automation/hreflang/check.py https://example.com out/hreflang.json
-python3 automation/access-statement/generate.py --out out/statement.html
-python3 automation/python-data/clean_csv.py automation/python-data/sample.csv out/clean.csv
+bash scripts/smoke-test.sh
+python3 scripts/check-links.py
+python3 scripts/check-sensitive.py
 ```
 
-Подробнее: `docs/automation.md`.
+Или:
 
-## Восстановление
+```bash
+make check
+```
 
-- `docs/restore.md` — как поднять рабочее место с нуля.
-- `docs/human-ai-workflow.md` — как работать человеку и AI-агенту.
-- `docs/platform-rules.md` — правила площадки в сжатом виде.
-- `docs/security-and-privacy.md` — что нельзя коммитить.
+`check-sensitive.py` ищет абсолютные пути, реальные контакты, секреты и артефакты.
+
+## Важное ограничение
+
+Этот репозиторий — личная библиотека решений и шаблонов. Он открыт для изучения и использования, но не предназначен для продвижения на фриланс-площадках.
+
+Пожалуйста, не размещайте ссылку на этот репозиторий в карточках услуг, кворках, портфолио и описаниях на фриланс-биржах. Площадки — это место, где заказчик покупает работу исполнителя, а не готовый шаблон. Когда готовые решения подаются как реклама, это обесценивает труд специалистов и уменьшает пространство для тех, кто хочет разобраться сам. Репозиторий остаётся доступным для тех, кто ищет знания и хочет учиться.
 
 ## Лицензии
 
@@ -114,4 +131,4 @@ python3 automation/python-data/clean_csv.py automation/python-data/sample.csv ou
 
 ## Статус
 
-Снимок: 2026-12-05. Аккаунт: 9 кворков, 11 новых портфолио, 0 заказов. В репозитории также лежат исходники продуктов и sales-сайта. Это не гарантия заработка, а база для быстрого старта и восстановления.
+Снимок: 2026-12-05. Аккаунт: 9 кворков, 11 новых портфолио, 0 заказов. Это не гарантия заработка, а база для быстрого старта и восстановления.

@@ -18,7 +18,21 @@
     "restore": "docs/restore.md",
     "security": "docs/security-and-privacy.md",
     "workspace": "WORKSPACE.md",
-    "projects_index": "projects/README.md"
+    "projects_index": "projects/README.md",
+    "start_here": "START-HERE.md",
+    "agent_prompt": "AGENT_PROMPT.md",
+    "repo_map": "docs/repo-map.md",
+    "kwork_playbook": "docs/kwork-playbook.md",
+    "kwork_publishing": "docs/kwork-publishing-walkthrough.md",
+    "kwork_categories": "docs/kwork-category-map.md",
+    "portfolio_playbook": "docs/portfolio-playbook.md",
+    "github_playbook": "docs/github-playbook.md",
+    "research_playbook": "docs/research-playbook.md",
+    "expansion_playbook": "docs/expansion-playbook.md",
+    "agent_handoff": "docs/agent-handoff.md",
+    "troubleshooting": "docs/troubleshooting.md",
+    "glossary": "docs/glossary.md",
+    "quality_checklist": "docs/quality-checklist.md"
   },
   "projects": [
     {
@@ -299,5 +313,12 @@
     "Демонстрационные примеры помечать как демонстрационные.",
     "Не обещать гарантий: «топ-1», «100% защита», «полная сертификация».",
     "Не обходить авторизацию, капчу и ограничения сайтов."
+  ],
+  "conventions": [
+    "Все пути в документации относительные; абсолютные пути запрещены.",
+    "Один коммит = одна логическая часть.",
+    "Демо-данные с чужими контактами не коммитить.",
+    "Ссылку на репозиторий не размещать в карточках услуг и портфолио на площадках.",
+    "Индексы portfolio/index.json, kworks/index.json, automation/index.json и ai-manifest.json обновлять при добавлении задач."
   ]
 }

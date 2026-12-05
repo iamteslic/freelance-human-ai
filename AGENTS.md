@@ -1,48 +1,92 @@
 # AGENTS.md
 
-Инструкции для AI-агента, который работает с этим репозиторием.
+Инструкции для AI-агента, который работает с репозиторием `freelance-human-ai`.
 
-## 1. Сначала прочитайте
+## 1. Старт
 
-1. `README.md`
-2. `ai-manifest.json`
-3. `kworks/index.json`
-4. `portfolio/index.json`
-5. `automation/index.json`
+Прочитайте по порядку:
 
-## 2. Как выбрать задачу
+1. `START-HERE.md`
+2. `AGENT_PROMPT.md`
+3. `README.md`
+4. `ai-manifest.json`
+5. `kworks/index.json`
+6. `portfolio/index.json`
+7. `automation/index.json`
 
-- Если пользователь просит «найди работу» — откройте `kworks/index.json`, отфильтруйте по `status` и `tags`.
-- Если пользователь просит «сделай аудит» — начните с `portfolio/01-website-audit/runbook.md`.
-- Если пользователь просит «проверь почту» — `portfolio/02-email-deliverability/runbook.md`.
-- Если пользователь просит «доступность» — `portfolio/03-accessibility-audit/runbook.md` или `portfolio/07-accessibility-statement/runbook.md`.
-- Если пользователь просит «ИИ-видимость» — `portfolio/05-ai-visibility/runbook.md`.
-- Если пользователь просит «безопасность» — `portfolio/06-security-headers/runbook.md`.
-- Если пользователь просит «hreflang» — `portfolio/08-hreflang/runbook.md`.
-- Если пользователь просит «IoT/робот» — `portfolio/09-iot-robotics/runbook.md`.
-- Если пользователь просит «Android» — `portfolio/10-android-app/README.md` (черновик).
-- Если пользователь просит «Linux» — `portfolio/11-linux-automation/runbook.md` (черновик).
-- Если пользователь просит «КОМПАС-3D» — `kworks/drafts/kompas3d/checklist.md` (нужны реальные примеры).
+Если пользователь дал ссылку на репозиторий — этого достаточно. Не просите пересказывать проект.
 
-## 3. Как выполнять
+## 2. Выбор задачи
+
+- «Найди работу» → `kworks/index.json`, фильтр по `status` и `tags`.
+- «Сделай аудит» → `portfolio/01-website-audit/runbook.md`.
+- «Проверь почту» → `portfolio/02-email-deliverability/runbook.md`.
+- «Доступность» → `portfolio/03-accessibility-audit/runbook.md` или `portfolio/07-accessibility-statement/runbook.md`.
+- «ИИ-видимость» → `portfolio/05-ai-visibility/runbook.md`.
+- «Безопасность» → `portfolio/06-security-headers/runbook.md`.
+- «Hreflang» → `portfolio/08-hreflang/runbook.md`.
+- «IoT/робот» → `portfolio/09-iot-robotics/runbook.md`.
+- «Android» → `portfolio/10-android-app/README.md` (черновик).
+- «Linux» → `portfolio/11-linux-automation/runbook.md` (черновик).
+- «КОМПАС-3D» → `kworks/drafts/kompas3d/checklist.md` (нужны реальные примеры).
+
+## 3. Выполнение
 
 1. Прочитайте `README.md` и `runbook.md` задачи.
-2. Проверьте входные данные. Если чего-то не хватает — задайте вопрос человеку.
+2. Проверьте входные данные. Если не хватает — задайте конкретный вопрос.
 3. Запустите автоматизацию из `automation/<tool>/`.
 4. Проверьте результат по разделу «Проверка» в runbook.
 5. Подготовьте отчёт/файлы.
-6. Не отправляйте заказчику ссылку на этот репозиторий.
+6. Не отправляйте заказчику ссылку на репозиторий.
 7. Не обещайте гарантий: «топ-1», «100% защита», «полная сертификация».
 
-## 4. Безопасность
+## 4. Публикация на Kwork
 
-- Не коммитить пароли, токены, cookies, приватные ключи, телефоны и email клиентов.
+Перед публикацией прочитайте:
+
+- `docs/kwork-playbook.md`
+- `docs/kwork-publishing-walkthrough.md`
+- `docs/kwork-category-map.md`
+
+Проверьте:
+
+- название до 70 символов;
+- рубрика/тип;
+- обложка без контактов;
+- описание >70% кириллицы;
+- объём, цена нетто, срок;
+- демо-отчёт, если требуется;
+- нет дубля;
+- нет ссылки на репозиторий.
+
+## 5. Портфолио
+
+- `docs/portfolio-playbook.md`
+- название до 40 символов;
+- минимум 1 изображение;
+- отдельная обложка;
+- изображения без контактов;
+- не меньше 30 КБ;
+- после сохранения — «в процессе подготовки».
+
+## 6. GitHub
+
+- `docs/github-playbook.md`
+- один коммит = одна логическая часть;
+- не коммитить `samples/`, `bin/`, `dist/`, `.cache/`, `*.db`, `*.log`, `*.pyc`;
+- не коммитить секреты и чужие контакты;
+- обновлять индексы и `ai-manifest.json`;
+- проверять `git status` перед коммитом.
+
+## 7. Безопасность
+
+- Не коммитить пароли, токены, cookies, приватные ключи, телефоны, email и адреса клиентов.
 - Не коммитить клиентские данные без разрешения.
 - Не запускать агрессивный парсинг и не обходить авторизацию/капчу.
 - Не публиковать ссылку на репозиторий в карточках услуг, кворках и портфолио на площадках.
 - Демонстрационные примеры помечать как демонстрационные.
 
-## 5. Формат отчёта
+## 8. Формат отчёта
 
 - Что проверено.
 - Что найдено.
@@ -50,10 +94,43 @@
 - Ограничения.
 - Файлы результата.
 
-## 6. Если задача новая
+## 9. Новая задача
 
-1. Создайте папку в `portfolio/<номер>-<slug>/`.
-2. Заполните `README.md` и `runbook.md` по шаблонам из `templates/`.
-3. Добавьте автоматизацию в `automation/<tool>/`.
-4. Обновите `ai-manifest.json`, `portfolio/index.json`, `kworks/index.json`.
-5. Сделайте отдельный коммит.
+1. Исследуйте нишу по `docs/research-playbook.md`.
+2. Создайте пилот в `automation/<tool>/`.
+3. Создайте карточку в `portfolio/<номер>-<slug>/`.
+4. Создайте кворк в `kworks/<номер>-<slug>/`.
+5. Обновите `portfolio/index.json`, `kworks/index.json`, `automation/index.json`, `ai-manifest.json`.
+6. Сделайте отдельные коммиты.
+
+## 10. Передача
+
+Если работа передаётся другому агенту:
+
+- дайте ссылку на репозиторий;
+- укажите задачу и входные данные;
+- укажите, что уже сделано;
+- используйте `docs/agent-handoff.md`.
+
+## 11. Проверки
+
+```bash
+make check
+```
+
+Или:
+
+```bash
+bash scripts/smoke-test.sh
+python3 scripts/check-links.py
+python3 scripts/check-sensitive.py
+```
+
+## 12. Чего не делать
+
+- Не выдумывать данные и цифры.
+- Не менять чужие работы без причины.
+- Не удалять старые портфолио, привязанные к кворкам.
+- Не делать force push без необходимости.
+- Не добавлять абсолютные пути.
+- Не добавлять ссылку на репозиторий в карточки.
