@@ -66,6 +66,5 @@
 
 ## Пример работы
 
-- Пример результата: `portfolio/02-email-deliverability/images/example-mail.png`
 - Демо-отчёт: `portfolio/02-email-deliverability/demo-mail.pdf`
 - На Kwork PDF прикреплён в блоке «Файлы» описания, потому что рубрика не поддерживает демо-отчёт.

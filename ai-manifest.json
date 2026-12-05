@@ -88,7 +88,7 @@
         "ИИ",
         "сайт"
       ],
-      "example": "portfolio/00-existing-landing/images/example-landing.png",
+      "example": null,
       "demo": null
     },
     {
@@ -107,7 +107,7 @@
         "AI",
         "безопасность"
       ],
-      "example": "portfolio/01-website-audit/images/example-audit.png",
+      "example": "portfolio/01-website-audit/demo-audit.pdf",
       "demo": "portfolio/01-website-audit/demo-audit.pdf"
     },
     {
@@ -126,7 +126,7 @@
         "DMARC",
         "DNS"
       ],
-      "example": "portfolio/02-email-deliverability/images/example-mail.png",
+      "example": "portfolio/02-email-deliverability/demo-mail.pdf",
       "demo": "portfolio/02-email-deliverability/demo-mail.pdf"
     },
     {
@@ -144,7 +144,7 @@
         "доступность",
         "EAA"
       ],
-      "example": "portfolio/03-accessibility-audit/images/example-access.png",
+      "example": "portfolio/03-accessibility-audit/demo-access.pdf",
       "demo": "portfolio/03-accessibility-audit/demo-access.pdf"
     },
     {
@@ -162,7 +162,7 @@
         "llms.txt",
         "ChatGPT"
       ],
-      "example": "portfolio/05-ai-visibility/images/example-ai.png",
+      "example": "portfolio/05-ai-visibility/demo-ai.pdf",
       "demo": "portfolio/05-ai-visibility/demo-ai.pdf"
     },
     {
@@ -180,7 +180,7 @@
         "HSTS",
         "безопасность"
       ],
-      "example": "portfolio/06-security-headers/images/example-security.png",
+      "example": "portfolio/06-security-headers/demo-security.pdf",
       "demo": "portfolio/06-security-headers/demo-security.pdf"
     },
     {
@@ -198,7 +198,7 @@
         "EAA",
         "заявление"
       ],
-      "example": "portfolio/07-accessibility-statement/images/example-statement.png",
+      "example": "portfolio/07-accessibility-statement/demo-statement.pdf",
       "demo": "portfolio/07-accessibility-statement/demo-statement.pdf"
     },
     {
@@ -216,7 +216,7 @@
         "SEO",
         "canonical"
       ],
-      "example": "portfolio/08-hreflang/images/example-hreflang.png",
+      "example": "portfolio/08-hreflang/demo-hreflang.pdf",
       "demo": "portfolio/08-hreflang/demo-hreflang.pdf"
     },
     {
@@ -235,7 +235,7 @@
         "MQTT",
         "роботы"
       ],
-      "example": "portfolio/09-iot-robotics/images/example-iot.png",
+      "example": "portfolio/09-iot-robotics/demo-iot.pdf",
       "demo": "portfolio/09-iot-robotics/demo-iot.pdf"
     }
   ],

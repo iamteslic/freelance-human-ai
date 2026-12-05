@@ -67,5 +67,4 @@
 
 ## Пример работы
 
-- Пример результата: `portfolio/08-hreflang/images/example-hreflang.png`
 - Демо-отчёт: `portfolio/08-hreflang/demo-hreflang.pdf`

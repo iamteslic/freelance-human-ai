@@ -73,5 +73,4 @@
 
 ## Пример работы
 
-- Пример результата: `portfolio/05-ai-visibility/images/example-ai.png`
 - Демо-отчёт: `portfolio/05-ai-visibility/demo-ai.pdf`

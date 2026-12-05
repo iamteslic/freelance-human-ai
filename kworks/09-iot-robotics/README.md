@@ -69,6 +69,5 @@
 
 ## Пример работы
 
-- Пример результата: `portfolio/09-iot-robotics/images/example-iot.png`
 - Демо-отчёт: `portfolio/09-iot-robotics/demo-iot.pdf`
 - На Kwork PDF прикреплён в блоке «Файлы» описания, потому что рубрика не поддерживает демо-отчёт.

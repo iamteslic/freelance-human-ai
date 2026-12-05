@@ -75,5 +75,4 @@
 
 ## Пример работы
 
-- Пример результата: `portfolio/01-website-audit/images/example-audit.png`
 - Демо-отчёт: `portfolio/01-website-audit/demo-audit.pdf`

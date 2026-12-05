@@ -75,5 +75,4 @@
 
 ## Пример работы
 
-- Пример результата: `portfolio/06-security-headers/images/example-security.png`
 - Демо-отчёт: `portfolio/06-security-headers/demo-security.pdf`

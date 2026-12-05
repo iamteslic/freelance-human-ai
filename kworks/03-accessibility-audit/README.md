@@ -81,5 +81,4 @@
 
 ## Пример работы
 
-- Пример результата: `portfolio/03-accessibility-audit/images/example-access.png`
 - Демо-отчёт: `portfolio/03-accessibility-audit/demo-access.pdf`

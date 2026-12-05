@@ -67,5 +67,4 @@
 
 ## Пример работы
 
-- Пример результата: `portfolio/07-accessibility-statement/images/example-statement.png`
 - Демо-отчёт: `portfolio/07-accessibility-statement/demo-statement.pdf`
