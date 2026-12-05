@@ -17,7 +17,7 @@ from leadforge.engine import Prospect, digital_score, draft_text, grade_for, sna
 
 def sample() -> Prospect:
     return Prospect(name="Acme Dental", website="https://acme.example", domain="acme.example",
-                    category="dentist", city="Leeds", phone="+44 113 000 0000", email="hi@acme.example",
+                    category="dentist", city="Leeds", phone="+00 000 000 0000", email="hi@acme.example",
                     website_score=54.0, ai_score=22.0, email_score=57.0, access_score=63.0,
                     digital_score=58.0, grade="E",
                     website_top=["No H1 to communicate the value proposition."],

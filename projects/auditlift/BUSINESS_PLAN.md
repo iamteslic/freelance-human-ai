@@ -144,7 +144,7 @@ diagnosis instrument**.
 
 ## 4.4 Original field data
 
-We audited dental practices in Kraków found through OpenStreetMap (one page per site, same
+We audited dental practices in Demo City found through OpenStreetMap (one page per site, same
 thresholds as paid reports); 25 were analysed. Full data: `RESEARCH.md`.
 
 | Finding | Share of sites |

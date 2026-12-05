@@ -369,7 +369,7 @@ def _schema_snippet(site) -> str:
         f'  "url": "https://{host}/",\n'
         f'  "logo": "https://{host}/logo.png",\n'
         '  "description": "What you do, for whom, and the outcome you deliver.",\n'
-        '  "telephone": "+1-555-000-0000",\n'
+        '  "telephone": "+00 000 000 0000",\n'
         '  "address": {"@type": "PostalAddress", "streetAddress": "…", "addressLocality": "…", '
         '"addressRegion": "…", "postalCode": "…", "addressCountry": "US"},\n'
         '  "sameAs": ["https://www.linkedin.com/company/…", "https://www.google.com/maps/place/…"]\n'

@@ -11,7 +11,7 @@
 - [x] Quick one-page report
 - [x] CLI + doctor
 - [x] 3 tests with a local fixture
-- [x] 3 samples (minimal, local business, GOV.UK)
+- [x] 3 samples (minimal, local business, public-sector demo)
 - [x] Sales kit
 
 ## Next

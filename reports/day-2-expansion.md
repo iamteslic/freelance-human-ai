@@ -102,7 +102,7 @@
 python3 kwork/pilots/ai_visibility/check.py https://example.com kwork/pilots/ai_visibility/out/example.json
 python3 kwork/pilots/security_headers/check.py https://example.com kwork/pilots/security_headers/out/example.json
 python3 kwork/pilots/access_statement/generate.py --out kwork/pilots/access_statement/out/statement.html
-python3 kwork/pilots/hreflang/check.py fixture:demo-company.ru kwork/pilots/hreflang/out/fixture.json
+python3 kwork/pilots/hreflang/check.py fixture:example.com kwork/pilots/hreflang/out/fixture.json
 ```
 
 ## 6. Что осталось

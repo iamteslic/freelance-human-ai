@@ -1,66 +1,66 @@
 {
-  "original": "fixture:demo-company.ru",
+  "original": "fixture:example.com",
   "checked_at": "2026-12-05T13:29:03",
   "pages": {
-    "https://demo-company.ru/": {
+    "https://example.com/": {
       "hreflang": [
         {
           "hreflang": "ru",
-          "href": "https://demo-company.ru/"
+          "href": "https://example.com/"
         },
         {
           "hreflang": "en",
-          "href": "https://demo-company.ru/en/"
+          "href": "https://example.com/en/"
         }
       ],
-      "canonical": "https://demo-company.ru/"
+      "canonical": "https://example.com/"
     },
-    "https://demo-company.ru/en/": {
+    "https://example.com/en/": {
       "hreflang": [
         {
           "hreflang": "ru",
-          "href": "https://demo-company.ru/"
+          "href": "https://example.com/"
         },
         {
           "hreflang": "en",
-          "href": "https://demo-company.ru/en/"
+          "href": "https://example.com/en/"
         }
       ],
-      "canonical": "https://demo-company.ru/en/"
+      "canonical": "https://example.com/en/"
     },
-    "https://demo-company.ru/de/": {
+    "https://example.com/de/": {
       "hreflang": [
         {
           "hreflang": "de",
-          "href": "https://demo-company.ru/de/"
+          "href": "https://example.com/de/"
         }
       ],
-      "canonical": "https://demo-company.ru/"
+      "canonical": "https://example.com/"
     }
   },
   "findings": [
     {
-      "page": "https://demo-company.ru/",
+      "page": "https://example.com/",
       "type": "нет x-default",
       "detail": "Не указана версия по умолчанию.",
       "fix": "Добавить hreflang=\"x-default\" на универсальную версию."
     },
     {
-      "page": "https://demo-company.ru/en/",
+      "page": "https://example.com/en/",
       "type": "нет x-default",
       "detail": "Не указана версия по умолчанию.",
       "fix": "Добавить hreflang=\"x-default\" на универсальную версию."
     },
     {
-      "page": "https://demo-company.ru/de/",
+      "page": "https://example.com/de/",
       "type": "нет x-default",
       "detail": "Не указана версия по умолчанию.",
       "fix": "Добавить hreflang=\"x-default\" на универсальную версию."
     },
     {
-      "page": "https://demo-company.ru/de/",
+      "page": "https://example.com/de/",
       "type": "canonical конфликтует",
-      "detail": "canonical=https://demo-company.ru/",
+      "detail": "canonical=https://example.com/",
       "fix": "Canonical должен указывать на саму языковую версию."
     }
   ],

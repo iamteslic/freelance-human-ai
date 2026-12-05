@@ -61,7 +61,7 @@ footer{border-top:1px solid var(--line);padding:22px 0 44px;color:var(--muted);f
 @media(max-width:900px){.grid,.cards{grid-template-columns:1fr}form{grid-template-columns:1fr}h1{font-size:34px}.cta{flex-direction:column;align-items:flex-start}}
 </style></head><body><div class="wrap">
 <nav><a class="brand" href="/"><span class="mark">LF</span>LeadForge</a><div class="links">
-<a href="#what">How it works</a><a href="/files/samples/prospects-demo/prospects.html" target="_blank">Sample pack</a>
+<a href="#what">How it works</a>
 <a class="btn primary" href="mailto:hello@leadforge.example">Order a pack</a></div></nav>
 <header class="hero"><div class="grid"><div><div class="eyebrow">Local prospect engine</div>
 <h1>Find your next 20 clients — already scored.</h1>
@@ -79,12 +79,12 @@ sorted worst-first, with a one-page snapshot and the first email for each.</p>
 <label class="check"><input id="access" type="checkbox"> Include accessibility crawl (slower, adds the third score)</label></form>
 <div class="note">Public data only · OSM attribution · reports stay on this instance · scans take 1–3 minutes for 10 leads</div>
 <div class="job" id="job"><b>Scanning…</b><div class="prog" id="p">Starting</div><div id="r" style="margin-top:8px"></div></div></div>
-<div class="panel"><div class="t"><span>Sample pack</span><span>Digital Trust</span></div><h3>Kraków dentists</h3>
+<div class="panel"><div class="t"><span>Demo pack</span><span>Digital Trust</span></div><h3>Demo City dentists</h3>
 <div class="big">58<small style="font-size:16px;color:#9DB5E8">/100</small></div>
 <div class="rows"><div class="row"><div><div class="track"><i style="width:55%;background:#6FA8FF"></i></div>Website</div><b>55</b></div>
 <div class="row"><div><div class="track"><i style="width:57%;background:#3DDC97"></i></div>Email</div><b>57</b></div>
 <div class="row"><div><div class="track"><i style="width:63%;background:#B9A8FF"></i></div>Accessibility</div><b>63</b></div></div>
-<div style="margin-top:12px;font-size:11.5px;color:#9DB5E8">20 prospects · snapshots · first emails</div></div></div></header>
+<div style="margin-top:12px;font-size:11.5px;color:#9DB5E8">Demo data removed from the public build</div></div></div></header>
 <section id="what"><div class="eyebrow">How it works</div><h2>One scan, three audits</h2>
 <p class="sub">Every prospect is checked with the same engines used in paid reports.</p>
 <div class="cards"><div class="card"><div class="ic">1</div><h3>Website & AI</h3><p>104 checks: technical SEO, AI readiness, speed, security, content.</p></div>

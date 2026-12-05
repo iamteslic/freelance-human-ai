@@ -91,11 +91,11 @@ if __name__ == "__main__":
     if original.startswith("fixture:"):
         # synthetic demo with a deliberate missing return link and missing x-default
         pages = {
-            "https://demo-company.ru/": '<link rel="alternate" hreflang="ru" href="https://demo-company.ru/"><link rel="alternate" hreflang="en" href="https://demo-company.ru/en/"><link rel="canonical" href="https://demo-company.ru/">',
-            "https://demo-company.ru/en/": '<link rel="alternate" hreflang="ru" href="https://demo-company.ru/"><link rel="alternate" hreflang="en" href="https://demo-company.ru/en/"><link rel="canonical" href="https://demo-company.ru/en/">',
-            "https://demo-company.ru/de/": '<link rel="alternate" hreflang="de" href="https://demo-company.ru/de/"><link rel="canonical" href="https://demo-company.ru/">',
+            "https://example.com/": '<link rel="alternate" hreflang="ru" href="https://example.com/"><link rel="alternate" hreflang="en" href="https://example.com/en/"><link rel="canonical" href="https://example.com/">',
+            "https://example.com/en/": '<link rel="alternate" hreflang="ru" href="https://example.com/"><link rel="alternate" hreflang="en" href="https://example.com/en/"><link rel="canonical" href="https://example.com/en/">',
+            "https://example.com/de/": '<link rel="alternate" hreflang="de" href="https://example.com/de/"><link rel="canonical" href="https://example.com/">',
         }
-        data = check_pages(pages, "fixture:demo-company.ru")
+        data = check_pages(pages, "fixture:example.com")
     else:
         data = check_pages(fetch_pages(original), original)
     with open(out, "w", encoding="utf-8") as f: json.dump(data, f, ensure_ascii=False, indent=2)

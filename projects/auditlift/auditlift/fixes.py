@@ -124,7 +124,7 @@ def build_fixpack(result: AuditResult, brand) -> Dict[str, str]:
         "logo": base + "/logo.png",
         "image": base + "/og-image.jpg",
         "description": _offer(home),
-        "telephone": (home.phones[0] if home and home.phones else "+1-555-000-0000"),
+        "telephone": (home.phones[0] if home and home.phones else "+00 000 000 0000"),
         "email": (home.emails[0] if home and home.emails else "hello@example.com"),
         "address": {
             "@type": "PostalAddress",

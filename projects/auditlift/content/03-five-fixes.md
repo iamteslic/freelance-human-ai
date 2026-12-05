@@ -54,7 +54,7 @@ JSON-LD block to the homepage:
   "name": "FastPipe",
   "url": "https://fastpipe.example/",
   "logo": "https://fastpipe.example/logo.png",
-  "telephone": "+44 113 000 0000",
+  "telephone": "+00 000 000 0000",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "12 Kirkstall Road",

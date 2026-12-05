@@ -34,7 +34,7 @@ HOME = """<!doctype html>
 <meta property="og:description" content="24/7 emergency plumbing in Leeds.">
 <meta property="og:image" content="http://127.0.0.1:{port}/og.png">
 <script type="application/ld+json">
-{{"@context":"https://schema.org","@type":"Plumber","name":"FastPipe","url":"http://127.0.0.1:{port}/","logo":"http://127.0.0.1:{port}/logo.png","sameAs":["https://example.com/fastpipe"],"telephone":"+44 113 000 0000"}}
+{{"@context":"https://schema.org","@type":"Plumber","name":"FastPipe","url":"http://127.0.0.1:{port}/","logo":"http://127.0.0.1:{port}/logo.png","sameAs":["https://example.com/fastpipe"],"telephone":"+00 000 000 0000"}}
 </script>
 </head><body>
 <header><nav><a href="/">Home</a><a href="/pricing">Pricing</a><a href="/about">About</a><a href="/contact">Contact</a></nav></header>
@@ -48,7 +48,7 @@ HOME = """<!doctype html>
 <h3>How much does it cost?</h3><p>Call-out starts at £79 and we confirm the price before starting work.</p>
 <img src="/photo.jpg" alt="Plumber fixing a boiler" width="800" height="600">
 <form action="/contact" method="post"><label for="email">Email</label><input id="email" type="email" name="email" autocomplete="email"><button>Send</button></form>
-<p>Call <a href="tel:+441130000000">+44 113 000 0000</a> or email <a href="mailto:help@fastpipe.example">help@fastpipe.example</a>.</p>
+<p>Call <a href="tel:+000000000000">+00 000 000 0000</a> or email <a href="mailto:help@fastpipe.example">help@fastpipe.example</a>.</p>
 <div>Testimonials: 4.9/5 from 213 reviews. 18 years of experience. Guarantee included.</div>
 </main>
 <footer><a href="/privacy">Privacy Policy</a> <a href="/terms">Terms</a> <a href="/cookies">Cookie Policy</a></footer>
@@ -65,8 +65,8 @@ PRICING = """<!doctype html><html lang="en"><head><title>Pricing | FastPipe Leed
 <h2>Do you charge for a quote?</h2><p>No. Quotes are free and confirmed before work starts.</p></main></body></html>"""
 
 CONTACT = """<!doctype html><html lang="en"><head><title>Contact FastPipe | Leeds</title>
-<meta name="description" content="Call FastPipe 24/7 on +44 113 000 0000 or email help@fastpipe.example."></head>
-<body><main><h1>Contact us</h1><p>Phone +44 113 000 0000. Email help@fastpipe.example. 12 Kirkstall Road, Leeds.</p></main></body></html>"""
+<meta name="description" content="Call FastPipe 24/7 on +00 000 000 0000 or email help@fastpipe.example."></head>
+<body><main><h1>Contact us</h1><p>Phone +00 000 000 0000. Email help@fastpipe.example. 1 Demo Street, Demo City.</p></main></body></html>"""
 
 ROBOTS = """User-agent: *
 Allow: /

@@ -1,10 +1,10 @@
-# We audited 25 dental websites in Kraków for AI readiness. Here is what we found.
+# We audited 25 dental websites in Demo City for AI readiness. Here is what we found.
 
 *Field notes from a small, directional study — and what any local business can copy.*
 
 ---
 
-When someone asks ChatGPT, Claude or Perplexity “best dentist in Kraków”, the assistant does
+When someone asks ChatGPT, Claude or Perplexity “best dentist in Demo City”, the assistant does
 not browse ten blue links. It answers from a handful of pages it can read, trust and quote.
 
 We wanted to know how prepared local dental practices actually are for that channel. So we
@@ -86,6 +86,6 @@ the audit engine is available as a white-label kit.
 
 ---
 
-*Sample: 25 dental practices in Kraków with a website, found via OpenStreetMap (ODbL).
+*Sample: 25 dental practices in Demo City with a website, found via OpenStreetMap (ODbL).
 One page per site, audits run in December 2026. This is a convenience sample, not a
 statistically representative study. Scores reflect the public site at the time of the audit.*

@@ -130,9 +130,9 @@ python3 -m auditlift landing --endpoint https://audit.example.com/api/audit --ou
   "tagline": "Websites that get found",
   "color": "#1F5EFF",
   "ink": "#0B1B33",
-  "website": "https://your.studio",
-  "email": "hello@your.studio",
-  "phone": "+1 555 000 0000",
+  "website": "https://example.com",
+  "email": "hello@example.com",
+  "phone": "+00 000 000 0000",
   "address": "Street 1, City",
   "cta_title": "Want us to fix everything in this report?",
   "cta_text": "Book a 15-minute call and we'll implement the top five items this week.",
@@ -194,8 +194,8 @@ email and a fresh fix list.
 
    ```csv
    url,company,email
-   https://client-one.com,Client One,hello@client-one.com
-   https://client-two.com,Client Two,office@client-two.com
+   https://client-one.example,Client One,hello@client-one.example
+   https://client-two.example,Client Two,office@client-two.example
    ```
 
 2. Run it manually:

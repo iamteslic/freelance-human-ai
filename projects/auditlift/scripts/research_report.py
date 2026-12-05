@@ -79,7 +79,7 @@ def main(path: str, out: str = "RESEARCH.md") -> None:
 
 **A field study of AI-search readiness and technical health among small local businesses.**
 
-- **Sample:** {n} dental practices with a website, found via OpenStreetMap (ODbL) in Kraków, Poland.
+- **Sample:** {n} dental practices with a website, found via OpenStreetMap (ODbL) in Demo City, Poland.
 - **Excluded:** {excluded} sites did not respond to the crawler (offline, timeout or bot protection).
 - **Method:** one-page audit per site, same engine and thresholds used in paid reports.
 - **Date:** {date.today().isoformat()}.
@@ -141,7 +141,7 @@ local businesses have usable websites but almost no machine-readable facts for A
 ## Reproduce
 
 ```bash
-python3 -m auditlift leads "Kraków, Poland" --category dentist --limit 20 --out leads
+python3 -m auditlift leads "Demo City, Poland" --category dentist --limit 20 --out leads
 # then audit each URL with --json-only --pages 1 and aggregate
 ```
 

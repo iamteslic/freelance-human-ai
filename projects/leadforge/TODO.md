@@ -11,7 +11,7 @@
 - [x] Personalised email draft per prospect
 - [x] CLI: scan, doctor
 - [x] 5 tests
-- [x] Sample pack of 5 Kraków dentists
+- [x] Sample pack of 5 Demo City dentists
 - [x] Sales kit (pricing, cold email, objections)
 
 ## Next

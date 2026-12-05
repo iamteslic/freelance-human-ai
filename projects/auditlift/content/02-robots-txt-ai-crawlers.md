@@ -101,7 +101,7 @@ for an index to update; the audit measures readiness, not instant rankings.
 ```
 # Acme Dental
 
-> Family and cosmetic dentistry in Kraków, open Mon–Sat, with same-day emergency slots.
+> Family and cosmetic dentistry in Demo City, open Mon–Sat, with same-day emergency slots.
 
 ## Key pages
 - [Services](https://acme.example/services): implants, orthodontics, whitening

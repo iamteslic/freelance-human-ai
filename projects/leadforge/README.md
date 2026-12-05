@@ -13,7 +13,7 @@ sorts prospects **worst-first**, writes a one-page snapshot per business and a p
 email draft.
 
 ```
-$ python3 -m leadforge scan "Krakow, Poland" --category dentist --limit 5
+$ python3 -m leadforge scan "Demo City, Poland" --category dentist --limit 5
   5 prospects with websites
     #  Digital   Web  Email  Access  BUSINESS
     1       58  54.8   56.7    62.6  Dentalking
@@ -45,7 +45,7 @@ leads/prospects-<city>-<category>-<date>/
 ```bash
 cd projects/leadforge
 python3 -m leadforge doctor
-python3 -m leadforge scan "Krakow, Poland" --category dentist --limit 5
+python3 -m leadforge scan "Demo City, Poland" --category dentist --limit 5
 # faster: --no-access   (skip the accessibility crawl)
 # fuller: --blacklists  (add DNSBL checks to the email score)
 # parallel: --workers 3 (default 2; 4 max)

@@ -7,9 +7,9 @@ dashboard with uptime %, response time, SSL days remaining and recent incidents.
 goes down or a certificate is about to expire, it writes a ready-to-send alert email.
 
 ```
-$ python3 -m uptimewatch add https://client.com --name "Client" --email ops@client.com
+$ python3 -m uptimewatch add https://example.com --name "Client" --email ops@example.com
 $ python3 -m uptimewatch check
-  UP   https://client.com   200  64 ms  SSL 79d
+  UP   https://example.com   200  64 ms  SSL 79d
 $ python3 -m uptimewatch report
   Dashboard: /.../reports/uptime.html
 ```

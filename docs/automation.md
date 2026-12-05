@@ -72,8 +72,8 @@ python3 automation/security-headers/check.py https://example.com out/headers.jso
 ```bash
 python3 automation/access-statement/generate.py \
   --company "ООО Пример" \
-  --site https://demo-company.ru \
-  --email accessibility@demo-company.ru \
+  --site https://example.com \
+  --email accessibility@example.com \
   --out out/statement.html
 ```
 

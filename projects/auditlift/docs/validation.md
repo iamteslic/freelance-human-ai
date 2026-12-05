@@ -21,8 +21,8 @@ and what remains approximate.
 
 ## Field runs
 
-- 25 dental practices in Kraków (see `RESEARCH.md`), one page per site.
-- Repeated runs on python.org, example.com and a local clinic to test full reports, PDF,
+- 25 dental practices in Demo City (see `RESEARCH.md`), one page per site.
+- Repeated runs on example.com, example.com and a local clinic to test full reports, PDF,
   re-audits and diffs.
 - 20+ other local sites during lead-finder development.
 

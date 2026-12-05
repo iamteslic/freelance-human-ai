@@ -1,6 +1,6 @@
 from PIL import Image, ImageDraw, ImageFont
 import os
-OUT=os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),"portfolio")
+OUT=os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))),"portfolio")
 BOLD="/usr/share/fonts/truetype/lato/Lato-Bold.ttf"; BLACK="/usr/share/fonts/truetype/lato/Lato-Black.ttf"; REG="/usr/share/fonts/truetype/lato/Lato-Regular.ttf"; MONO="/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf"
 def f(p,s):
     try:return ImageFont.truetype(p,s)

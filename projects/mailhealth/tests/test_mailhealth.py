@@ -62,7 +62,7 @@ class TestParsers(unittest.TestCase):
         self.assertTrue(any("10" in e for e in info.errors))
 
     def test_dmarc(self):
-        info = parse_dmarc(["v=DMARC1; p=reject; pct=50; rua=mailto:a@b.com"])
+        info = parse_dmarc(["v=DMARC1; p=reject; pct=50; rua=mailto:a@example.com"])
         self.assertEqual(info.policy, "reject")
         self.assertEqual(info.pct, 50)
         self.assertTrue(info.rua)

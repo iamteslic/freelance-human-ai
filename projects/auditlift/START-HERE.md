@@ -33,10 +33,10 @@ You now have a branded PDF, an interactive HTML report and a folder of deployabl
 
 ```bash
 # 20 local businesses with websites, emails and phones
-python3 -m auditlift leads "Krakow, Poland" --category dentist --limit 20 --enrich 20
+python3 -m auditlift leads "Demo City, Poland" --category dentist --limit 20 --enrich 20
 
 # One-page outreach PDF + a ready-to-send email draft for the first 3
-python3 -m auditlift leads "Krakow, Poland" --category dentist --limit 20 \
+python3 -m auditlift leads "Demo City, Poland" --category dentist --limit 20 \
   --enrich 20 --quick 3 --out leads
 ```
 
@@ -72,7 +72,7 @@ Ready-to-publish copy:
 ```bash
 python3 -m auditlift init
 # edit brand.json: name, colour, email, phone, website, CTA
-python3 -m auditlift audit https://client.com --brand brand.json --company "Client Ltd"
+python3 -m auditlift audit https://example.com --brand brand.json --company "Client Ltd"
 ```
 
 Set `"show_powered_by": false` for a fully unbranded agency report.

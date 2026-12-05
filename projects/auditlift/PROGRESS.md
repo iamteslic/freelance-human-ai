@@ -15,8 +15,8 @@ Append-only. Most recent at the bottom.
 - Built the CLI: audit, batch, leads, serve, init, landing, badge, compare.
 - Wrote the business plan, pricing, 12 sales documents, deployment assets and a test suite.
 - Generated three sample reports and three marketplace gig images.
-- Validated the PDF pipeline on real sites (example.com, python.org, a local dental clinic).
-- Started original research: a field study of local dental websites in Kraków (25 sites
+- Validated the PDF pipeline on real sites (example.com, example.com, a local dental clinic).
+- Started original research: a field study of local dental websites in Demo City (25 sites
   analysed), used for the sales narrative and content marketing.
 
 ## 2026-12-05 — session 2 (polish, research, sales assets)

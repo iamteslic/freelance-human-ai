@@ -3,7 +3,7 @@
 help:
 	@echo "make audit URL=https://example.com   # audit one site"
 	@echo "make serve                           # local web app on :8080"
-	@echo "make leads CITY='Krakow, Poland'     # lead finder"
+	@echo "make leads CITY='Demo City'     # lead finder"
 	@echo "make test                            # run test suite"
 	@echo "make samples                         # regenerate the three sample reports"
 	@echo "make release                         # build a distributable zip"
@@ -23,8 +23,8 @@ test:
 	python3 tests/run_tests.py
 
 samples:
-	python3 -m auditlift audit https://www.python.org --pages 10 --out samples --company "Sample: Python.org" --brand brand.json
-	python3 -m auditlift audit https://www.dentalking.pl --pages 12 --out samples --company "Sample: local dental clinic" --brand brand.json
+	python3 -m auditlift audit https://example.com --pages 10 --out samples --company "Sample: Example" --brand brand.json
+	python3 -m auditlift audit https://example.com --pages 12 --out samples --company "Sample: Demo" --brand brand.json
 	python3 -m auditlift audit https://example.com --pages 1 --out samples --company "Sample: minimal site" --brand brand.json
 
 release:

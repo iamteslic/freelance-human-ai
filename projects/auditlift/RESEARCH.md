@@ -2,7 +2,7 @@
 
 **A field study of AI-search readiness and technical health among small local businesses.**
 
-- **Sample:** 25 dental practices with a website, found via OpenStreetMap (ODbL) in Kraków, Poland.
+- **Sample:** 25 dental practices with a website, found via OpenStreetMap (ODbL) in Demo City, Poland.
 - **Excluded:** 0 sites did not respond to the crawler (offline, timeout or bot protection).
 - **Method:** one-page audit per site, same engine and thresholds used in paid reports.
 - **Date:** 2026-12-05.
@@ -92,9 +92,9 @@ local businesses have usable websites but almost no machine-readable facts for A
 ## Reproduce
 
 ```bash
-python3 -m auditlift leads "Kraków, Poland" --category dentist --limit 20 --out leads
+python3 -m auditlift leads "Demo City, Poland" --category dentist --limit 20 --out leads
 # then audit each URL with --json-only --pages 1 and aggregate
 ```
 
-The raw per-site results are kept in `research/summary.json` (not published by default).
+The raw per-site results were removed from the public repository because they contain business names and URLs.
 Attribution: business locations © OpenStreetMap contributors, ODbL 1.0.

@@ -54,8 +54,8 @@ ul{{padding-left:22px}} code{{background:#f1f4f9;padding:1px 5px;border-radius:4
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
     p.add_argument("--company", default="ООО «Пример»")
-    p.add_argument("--site", default="https://demo-company.ru")
-    p.add_argument("--email", default="accessibility@demo-company.ru")
+    p.add_argument("--site", default="https://example.com")
+    p.add_argument("--email", default="accessibility@example.com")
     p.add_argument("--phone", default="")
     p.add_argument("--out", default="out/statement.html")
     p.add_argument("--limitation", action="append", default=[])

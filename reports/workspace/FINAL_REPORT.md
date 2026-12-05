@@ -41,9 +41,9 @@
 | MailHealth, слабый домен | `projects/mailhealth/samples/02-local-business/report.pdf` |
 | MailHealth, сильный домен | `projects/mailhealth/samples/01-example-com/report.pdf` |
 | AccessCheck, локальный бизнес | `projects/accesscheck/samples/02-local-business/report.pdf` |
-| AccessCheck, сильный пример GOV.UK | `projects/accesscheck/samples/03-public-sector/report.pdf` |
+| AccessCheck, сильный пример public-sector demo | `projects/accesscheck/samples/03-public-sector/report.pdf` |
 | UptimeWatch, дашборд | `projects/uptimewatch/samples/uptime-demo.html` |
-| LeadForge, пак из 5 компаний | `projects/leadforge/samples/prospects-demo/prospects.html` |
+| LeadForge, демо-пак | демо-данные удалены из публичной сборки |
 | Продающий сайт | `site/index.html` |
 
 Оригинальное исследование: **25 стоматологий Кракова**, средний балл **63/100**,
@@ -67,9 +67,9 @@ AI-готовность **37/100**, у **88%** нет `llms.txt`, у **84%** н�
 Проверено вживую:
 
 - PDF-генерация через LibreOffice на реальных сайтах.
-- AuditLift: example.com, python.org, локальная стоматология.
-- MailHealth: example.com, dentalking.pl, google.com.
-- AccessCheck: example.com, dentalking.pl, GOV.UK (96/100, statement найден).
+- AuditLift: example.com, example.com, локальная стоматология.
+- MailHealth: example.com, example.com, google.com.
+- AccessCheck: example.com, example.com, public-sector demo (96/100, statement найден).
 - UptimeWatch: реальный сайт + недоступный домен, дашборд и алерты.
 - LeadForge: 5 стоматологий Кракова, три оценки, PDF-снапшоты, письма.
 - Веб-приложения всех продуктов запускались и отдавали отчёты.
@@ -238,25 +238,25 @@ python3 -m leadforge scan "Ваш город" --category dentist --limit 20 --wo
 ```bash
 # AuditLift
 cd projects/auditlift
-python3 -m auditlift audit https://client.com --pages 15 --company "Client"
-python3 -m auditlift quick https://client.com
+python3 -m auditlift audit https://example.com --pages 15 --company "Client"
+python3 -m auditlift quick https://example.com
 python3 -m auditlift leads "City" --category dentist --limit 20 --enrich 20
 python3 -m auditlift serve --port 8100
 
 # MailHealth
 cd projects/mailhealth
-python3 -m mailhealth check client.com
-python3 -m mailhealth quick client.com
+python3 -m mailhealth check example.com
+python3 -m mailhealth quick example.com
 python3 -m mailhealth serve --port 8090
 
 # AccessCheck
 cd projects/accesscheck
-python3 -m accesscheck check https://client.com
+python3 -m accesscheck check https://example.com
 python3 -m accesscheck serve --port 8092
 
 # UptimeWatch
 cd projects/uptimewatch
-python3 -m uptimewatch add https://client.com --name "Client" --email ops@client.com
+python3 -m uptimewatch add https://example.com --name "Client" --email ops@example.com
 python3 -m uptimewatch check
 python3 -m uptimewatch serve --port 8091
 

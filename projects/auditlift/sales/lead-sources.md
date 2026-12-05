@@ -5,7 +5,7 @@ The built-in lead finder is the fastest source. The rest are supplements.
 ## 1. OpenStreetMap + built-in finder (primary)
 
 ```bash
-python3 -m auditlift leads "Krakow, Poland" --category dentist --limit 80 --enrich 40
+python3 -m auditlift leads "Demo City, Poland" --category dentist --limit 80 --enrich 40
 python3 -m auditlift leads "Austin, TX" --category plumber --limit 80 --enrich 40
 python3 -m auditlift leads "Berlin, Germany" --category restaurant --limit 80 --enrich 40
 ```
@@ -21,7 +21,7 @@ cosmetic/beauty, private schools.
 
 Use a browser and look for businesses with weak sites. Examples:
 
-- `site:.pl "stomatolog" "Kraków"` (or your city + category)
+- `site:.pl "stomatolog" "Demo City"` (or your city + category)
 - `"dentist in [city]" -site:facebook.com -site:yelp.com`
 - `intitle:"index of" ...` — no, don't; that's for finding exposed files, not prospects.
 

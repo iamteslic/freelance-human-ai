@@ -4,7 +4,7 @@ Three ready-to-publish articles built from the field study and the product metho
 
 | File | Use |
 |---|---|
-| `01-ai-readiness-dental-krakow.md` | Original research. Post as a blog article, LinkedIn carousel or Reddit post (value-first). |
+| `01-ai-readiness-demo-study.md` | Original research. Post as a blog article, LinkedIn carousel or Reddit post (value-first). |
 | `02-robots-txt-ai-crawlers.md` | How-to. Strong for SEO communities, LinkedIn and email newsletters. |
 | `03-five-fixes.md` | Evergreen lead magnet. Offer the checklist in exchange for an email. |
 

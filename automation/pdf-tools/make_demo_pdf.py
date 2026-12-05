@@ -20,7 +20,7 @@ class B:
     tagline = "Технический аудит сайта"
 
 doc = Doc(B(), title="Пример технического аудита сайта", header_footer=True)
-doc.cover_band([("ПРИМЕР ОТЧЁТА", "CoverSub"), ("Технический аудит", "CoverTitle"), ("сайта", "CoverTitle"), ("demo-site.ru", "CoverSub"), ("Демонстрационный пример", "CoverSmall")])
+doc.cover_band([("ПРИМЕР ОТЧЁТА", "CoverSub"), ("Технический аудит", "CoverTitle"), ("сайта", "CoverTitle"), ("example.com", "CoverSub"), ("Демонстрационный пример", "CoverSmall")])
 doc.spacer(0.4)
 doc.p("Пример структуры отчёта: оценка, категории, находки и план исправлений.", "LeadText")
 doc.kpi_row([("54", "Оценка", "bad"), ("E", "Грейд", "bad"), ("31", "Критичных", "bad"), ("21", "Предупреждений", "warn")])

@@ -23,7 +23,7 @@ HOME = """<!doctype html><html lang="en"><head><title>Acme Dental</title>
 <main><h1>Dental care in Leeds</h1>
 <img src="/team.jpg">
 <form action="/contact" method="post"><input id="email" type="email"></form>
-<p>Call us on <a href="tel:+441130000000">+44 113 000 0000</a>.</p></main>
+<p>Call us on <a href="tel:+000000000000">+00 000 000 0000</a>.</p></main>
 <footer><a href="/accessibility">Accessibility statement</a></footer></body></html>"""
 
 STATEMENT = """<!doctype html><html lang="en"><head><title>Accessibility statement</title></head>

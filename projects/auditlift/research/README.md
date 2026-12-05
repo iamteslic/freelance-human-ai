@@ -1,8 +1,7 @@
 # Research data
 
-`summary.json` contains the per-site results of the 20-site field study summarised in
-`../RESEARCH.md`. It includes business names and public URLs, so treat it as business data:
-do not publish the raw file, only aggregates.
+The raw per-site results have been removed from the public repository because they contain
+business names and public URLs. The aggregate article is in `../RESEARCH.md`.
 
 Regenerate the report:
 

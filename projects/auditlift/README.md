@@ -14,8 +14,8 @@ demo audits, and a complete **sales kit** so the first paid audit can happen tod
 
 ```
 ┌──────────────────────────────────────────────────────────────────┐
-│  auditlift audit client.com --company "Client Name"              │
-│  → reports/client.com-.../report.pdf                             │
+│  auditlift audit example.com --company "Client Name"              │
+│  → reports/example.com-.../report.pdf                             │
 └──────────────────────────────────────────────────────────────────┘
 ```
 
@@ -52,7 +52,7 @@ python3 -m auditlift audit https://example.com --company "Example Inc" --pages 1
 xdg-open reports/example.com-*/report.html
 
 # 3. Find 80 local businesses with emails, then audit the first 10
-python3 -m auditlift leads "Krakow, Poland" --category dentist --limit 80 --enrich 30 --audit 10
+python3 -m auditlift leads "Demo City, Poland" --category dentist --limit 80 --enrich 30 --audit 10
 ```
 
 Every audit creates:
@@ -154,7 +154,7 @@ travel, furniture, clothing, school, kindergarten, or `key=value` for a custom O
 ```bash
 python3 -m auditlift init
 # edit brand.json: name, colour, email, phone, CTA
-python3 -m auditlift audit client.com --brand brand.json --company "Client Ltd"
+python3 -m auditlift audit example.com --brand brand.json --company "Client Ltd"
 ```
 
 `brand.json` controls the report cover, colours, CTA page and the landing page.
@@ -164,13 +164,13 @@ Example:
 
 ```json
 {
-  "name": "Northline Studio",
+  "name": "Example Studio",
   "tagline": "Websites that get found",
   "color": "#0E7C66",
   "ink": "#0B1B33",
-  "email": "hello@northline.studio",
-  "phone": "+44 20 0000 0000",
-  "website": "https://northline.studio",
+  "email": "hello@example.com",
+  "phone": "+00 000 000 0000",
+  "website": "https://example.com",
   "cta_title": "Want us to implement this?",
   "cta_text": "Book a 15-minute call and we'll fix the top five items this week.",
   "show_powered_by": false

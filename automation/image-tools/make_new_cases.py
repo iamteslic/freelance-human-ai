@@ -1,6 +1,6 @@
 from PIL import Image, ImageDraw, ImageFont
 import os
-OUT=os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),"portfolio")
+OUT=os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))),"portfolio")
 BOLD="/usr/share/fonts/truetype/lato/Lato-Bold.ttf"; BLACK="/usr/share/fonts/truetype/lato/Lato-Black.ttf"; REG="/usr/share/fonts/truetype/lato/Lato-Regular.ttf"; MONO="/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf"
 def f(p,s):
     try:return ImageFont.truetype(p,s)
@@ -56,8 +56,8 @@ def case_statement():
     # paper
     d.rounded_rectangle([70,230,760,720],radius=14,fill="#FFFFFF")
     d.text((100,255),"Заявление о доступности",font=f(BLACK,26),fill="#171438")
-    d.text((100,295),"Сайт: demo-company.ru  •  Дата: 05.12.2026",font=f(REG,13),fill="#6B6B8A")
-    sections=[("Статус соответствия","Сайт частично соответствует WCAG 2.2 AA."),("Что уже сделано","Доступность включена в чек-лист дизайна и приёмки."),("Известные ограничения","Часть изображений без alt-текста; не все формы подписаны."),("Обратная связь","accessibility@demo-company.ru • ответ за 5 рабочих дней."),("Порядок обжалования","Уполномоченный орган и порядок подачи жалобы.")]
+    d.text((100,295),"Сайт: example.com  •  Дата: 05.12.2026",font=f(REG,13),fill="#6B6B8A")
+    sections=[("Статус соответствия","Сайт частично соответствует WCAG 2.2 AA."),("Что уже сделано","Доступность включена в чек-лист дизайна и приёмки."),("Известные ограничения","Часть изображений без alt-текста; не все формы подписаны."),("Обратная связь","accessibility@example.com • ответ за 5 рабочих дней."),("Порядок обжалования","Уполномоченный орган и порядок подачи жалобы.")]
     y=330
     for h,b in sections:
         d.text((100,y),h,font=f(BOLD,15),fill="#171438"); d.text((100,y+20),b,font=f(REG,12),fill="#4A4A66"); y+=68

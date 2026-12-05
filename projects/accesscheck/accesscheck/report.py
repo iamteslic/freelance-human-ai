@@ -78,7 +78,7 @@ small{{color:#63748C}}
 <div class="box"><ul>{gap_items}</ul></div>
 
 <h2>Feedback and contact</h2>
-<p>If you encounter an accessibility barrier, or need information in an alternative format, contact us at <strong>[accessibility@company.com]</strong> or <strong>[+00 000 000 000]</strong>. We aim to respond within <strong>[5] working days</strong>.</p>
+<p>If you encounter an accessibility barrier, or need information in an alternative format, contact us at <strong>[accessibility@example.com]</strong> or <strong>[+00 000 000 000]</strong>. We aim to respond within <strong>[5] working days</strong>.</p>
 
 <h2>Enforcement procedure</h2>
 <p>If you are not satisfied with our response, you can contact the national enforcement body responsible for the European Accessibility Act in [country]. [Add the name, website and contact details of the supervisory authority, and the applicable redress procedure.]</p>

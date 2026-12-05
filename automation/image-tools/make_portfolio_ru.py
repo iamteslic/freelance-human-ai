@@ -3,7 +3,7 @@
 from PIL import Image, ImageDraw, ImageFont
 import os
 
-OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "portfolio")
+OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "portfolio")
 os.makedirs(OUT, exist_ok=True)
 BOLD = "/usr/share/fonts/truetype/lato/Lato-Bold.ttf"
 BLACK = "/usr/share/fonts/truetype/lato/Lato-Black.ttf"
@@ -196,7 +196,7 @@ def case_audit():
     d = ImageDraw.Draw(im)
     browser_frame(d, W, H, "пример-отчёта.рф/аудит", "#1F5EFF", "Демонстрационный отчёт")
     d.text((80, 130), "Отчёт об аудите сайта", font=font(BLACK, 34), fill="#FFFFFF")
-    d.text((80, 180), "Сайт: demo-company.ru  •  15 страниц  •  дата: 05.12.2026", font=font(REG, 17), fill="#9DB2D4")
+    d.text((80, 180), "Сайт: example.com  •  15 страниц  •  дата: 05.12.2026", font=font(REG, 17), fill="#9DB2D4")
     d.rounded_rectangle([80, 220, 300, 400], radius=16, fill="#132544", outline="#2A3F63")
     d.text((104, 238), "Оценка", font=font(BOLD, 18), fill="#9DB2D4")
     d.text((104, 270), "54", font=font(BLACK, 76), fill="#FFC65C")
@@ -234,7 +234,7 @@ def case_mail():
     d = ImageDraw.Draw(im)
     browser_frame(d, W, H, "пример-отчёта.рф/почта", "#3DDC97", "Демонстрационная проверка")
     d.text((80, 130), "Проверка почты домена", font=font(BLACK, 34), fill="#FFFFFF")
-    d.text((80, 180), "Домен: demo-company.ru  •  сервис: Яндекс 360", font=font(REG, 17), fill="#9ED8D0")
+    d.text((80, 180), "Домен: example.com  •  сервис: Яндекс 360", font=font(REG, 17), fill="#9ED8D0")
     d.rounded_rectangle([80, 220, 1120, 720], radius=16, fill="#0A2426", outline="#1E5B57")
     headers = [("Запись", 110), ("Статус", 430), ("Что значит", 650)]
     for name, x in headers:

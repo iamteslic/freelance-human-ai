@@ -9,7 +9,7 @@ python3 automation/email-deliverability/check.py example.com "$OUT/mail.json"
 python3 automation/accessibility-audit/check.py https://example.com "$OUT/a11y.json"
 python3 automation/ai-visibility/check.py https://example.com "$OUT/ai.json"
 python3 automation/security-headers/check.py https://example.com "$OUT/headers.json"
-python3 automation/hreflang/check.py fixture:demo-company.ru "$OUT/hreflang.json"
+python3 automation/hreflang/check.py fixture:example.com "$OUT/hreflang.json"
 python3 automation/access-statement/generate.py --out "$OUT/statement.html"
 python3 automation/python-data/clean_csv.py automation/python-data/sample.csv "$OUT/clean.csv"
 
