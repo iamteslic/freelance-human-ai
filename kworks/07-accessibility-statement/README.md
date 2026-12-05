@@ -28,8 +28,8 @@
 - Срок: 1 день
 - Объём: 1 сайт
 - Статус: активен
-- Обложка: `kwork/portfolio/statement_ru.png`
-- Демо-отчёт: `kwork/portfolio/demo-statement.pdf`
+- Обложка: `portfolio/07-accessibility-statement/images/statement_ru.png`
+- Демо-отчёт: `portfolio/07-accessibility-statement/demo-statement.pdf`
 - Портфолио: «Заявление о доступности по WCAG 2.2»
 
 ## Название
@@ -63,3 +63,9 @@
 - [ ] Нет контактов, watermark и чужих логотипов.
 - [ ] Нет дублей и обещаний гарантий.
 - [ ] Ссылка на репозиторий не добавлена в карточку.
+
+
+## Пример работы
+
+- Пример результата: `portfolio/07-accessibility-statement/images/example-statement.png`
+- Демо-отчёт: `portfolio/07-accessibility-statement/demo-statement.pdf`

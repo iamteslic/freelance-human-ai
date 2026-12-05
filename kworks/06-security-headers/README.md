@@ -28,8 +28,8 @@
 - Срок: 1 день
 - Объём: 1 сайт
 - Статус: готовится к публикации
-- Обложка: `kwork/portfolio/security_ru.png`
-- Демо-отчёт: `kwork/portfolio/demo-security.pdf`
+- Обложка: `portfolio/06-security-headers/images/security_ru.png`
+- Демо-отчёт: `portfolio/06-security-headers/demo-security.pdf`
 - Портфолио: «Безопасность сайта: CSP и HSTS»
 
 ## Название
@@ -71,3 +71,9 @@
 - [ ] Нет контактов, watermark и чужих логотипов.
 - [ ] Нет дублей и обещаний гарантий.
 - [ ] Ссылка на репозиторий не добавлена в карточку.
+
+
+## Пример работы
+
+- Пример результата: `portfolio/06-security-headers/images/example-security.png`
+- Демо-отчёт: `portfolio/06-security-headers/demo-security.pdf`

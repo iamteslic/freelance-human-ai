@@ -28,8 +28,8 @@
 - Срок: 2 дня
 - Объём: 1 сайт до 10 языковых версий
 - Статус: активен
-- Обложка: `kwork/portfolio/hreflang_ru.png`
-- Демо-отчёт: `kwork/portfolio/demo-hreflang.pdf`
+- Обложка: `portfolio/08-hreflang/images/hreflang_ru.png`
+- Демо-отчёт: `portfolio/08-hreflang/demo-hreflang.pdf`
 - Портфолио: «Мультиязычный сайт: проверка hreflang»
 
 ## Название
@@ -63,3 +63,9 @@
 - [ ] Нет контактов, watermark и чужих логотипов.
 - [ ] Нет дублей и обещаний гарантий.
 - [ ] Ссылка на репозиторий не добавлена в карточку.
+
+
+## Пример работы
+
+- Пример результата: `portfolio/08-hreflang/images/example-hreflang.png`
+- Демо-отчёт: `portfolio/08-hreflang/demo-hreflang.pdf`

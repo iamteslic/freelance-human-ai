@@ -28,7 +28,7 @@
 - Срок: 2 дня
 - Объём: 1 сайт до 15 страниц
 - Статус: активен
-- Обложка: `kwork/portfolio/audit_ru.png`
+- Обложка: `portfolio/01-website-audit/images/audit_ru.png`
 
 ## Название
 
@@ -61,7 +61,7 @@
 
 ## Демо-отчёт
 
-`kwork/portfolio/demo-audit.pdf` — 3 страницы, русский язык, без реальных данных клиента.
+`portfolio/01-website-audit/demo-audit.pdf` — 3 страницы, русский язык, без реальных данных клиента.
 
 
 ## Чек-лист
@@ -71,3 +71,9 @@
 - [ ] Нет контактов, watermark и чужих логотипов.
 - [ ] Нет дублей и обещаний гарантий.
 - [ ] Ссылка на репозиторий не добавлена в карточку.
+
+
+## Пример работы
+
+- Пример результата: `portfolio/01-website-audit/images/example-audit.png`
+- Демо-отчёт: `portfolio/01-website-audit/demo-audit.pdf`

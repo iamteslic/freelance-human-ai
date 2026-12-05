@@ -15,7 +15,7 @@
 | [Заявление о доступности](07-accessibility-statement/README.md) | 1 000 ₽ / 800 ₽ | активен | [портфолио](../portfolio/07-accessibility-statement/README.md) |
 | [Hreflang](08-hreflang/README.md) | 1 500 ₽ / 1 200 ₽ | активен | [портфолио](../portfolio/08-hreflang/README.md) |
 | [Заголовки безопасности](06-security-headers/README.md) | 1 500 ₽ / 1 200 ₽ | активен | [портфолио](../portfolio/06-security-headers/README.md) |
-| [IoT и роботы](09-iot-robotics/README.md) | 1 500 ₽ / 1 200 ₽ | готовится к публикации | [портфолио](../portfolio/09-iot-robotics/README.md) |
+| [IoT и роботы](09-iot-robotics/README.md) | 1 500 ₽ / 1 200 ₽ | активен | [портфолио](../portfolio/09-iot-robotics/README.md) |
 | [Лендинг генерация ИИ](00-existing-landing/README.md) | от 500 ₽ / от 400 ₽ | активен | [портфолио](../portfolio/00-existing-landing/README.md) |
 
 ## Черновики
@@ -33,6 +33,8 @@
 - Без контактов, watermark и чужих логотипов.
 - Не дублировать чужие и свои кворки.
 - Не обещать гарантий.
+- У каждого кворка должен быть видимый пример: демо-отчёт, PDF в «Файлах» или портфолио.
+- Если рубрика не поддерживает демо-отчёт — прикрепите PDF в «Описание и файлы».
 - Ссылку на этот репозиторий не размещать в карточках на площадках.
 
 

@@ -28,7 +28,7 @@
 - Срок: 1 день
 - Объём: 1 домен
 - Статус: активен
-- Обложка: `kwork/portfolio/mail_ru.png`
+- Обложка: `portfolio/02-email-deliverability/images/mail_ru.png`
 
 ## Название
 
@@ -62,3 +62,10 @@
 - [ ] Нет контактов, watermark и чужих логотипов.
 - [ ] Нет дублей и обещаний гарантий.
 - [ ] Ссылка на репозиторий не добавлена в карточку.
+
+
+## Пример работы
+
+- Пример результата: `portfolio/02-email-deliverability/images/example-mail.png`
+- Демо-отчёт: `portfolio/02-email-deliverability/demo-mail.pdf`
+- На Kwork PDF прикреплён в блоке «Файлы» описания, потому что рубрика не поддерживает демо-отчёт.

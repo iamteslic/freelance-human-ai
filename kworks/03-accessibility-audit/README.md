@@ -28,7 +28,7 @@
 - Срок: 2 дня
 - Объём: 1 сайт до 10 страниц
 - Статус: активен
-- Обложка: `kwork/portfolio/access_ru.png`
+- Обложка: `portfolio/03-accessibility-audit/images/access_ru.png`
 
 ## Название
 
@@ -67,7 +67,7 @@
 
 ## Демо-отчёт
 
-`kwork/portfolio/demo-access.pdf` — 3 страницы, русский язык, без реальных данных клиента.
+`portfolio/03-accessibility-audit/demo-access.pdf` — 3 страницы, русский язык, без реальных данных клиента.
 
 
 ## Чек-лист
@@ -77,3 +77,9 @@
 - [ ] Нет контактов, watermark и чужих логотипов.
 - [ ] Нет дублей и обещаний гарантий.
 - [ ] Ссылка на репозиторий не добавлена в карточку.
+
+
+## Пример работы
+
+- Пример результата: `portfolio/03-accessibility-audit/images/example-access.png`
+- Демо-отчёт: `portfolio/03-accessibility-audit/demo-access.pdf`

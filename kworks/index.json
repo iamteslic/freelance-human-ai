@@ -2,7 +2,7 @@
   {
     "id": "00-existing-landing",
     "title": "Лендинг генерация ИИ",
-    "status": "активен",
+    "status": "active",
     "price": "от 500 ₽ / от 400 ₽ нетто",
     "term": "2 дня",
     "kwork_url": "https://kwork.ru/website-development/55678746/lending-generatsiya-ii",
@@ -13,12 +13,14 @@
       "лендинг",
       "ИИ",
       "сайт"
-    ]
+    ],
+    "example": "portfolio/00-existing-landing/images/example-landing.png",
+    "demo": null
   },
   {
     "id": "01-website-audit",
     "title": "Технический аудит сайта",
-    "status": "активен",
+    "status": "active",
     "price": "1 000 ₽ / 800 ₽ нетто",
     "term": "1–2 дня",
     "kwork_url": "https://kwork.ru/audit/55708685/tekhnicheskiy-audit-sayta-seo-ai-vidimost-skorost-bezopasnost",
@@ -30,12 +32,14 @@
       "аудит",
       "AI",
       "безопасность"
-    ]
+    ],
+    "example": "portfolio/01-website-audit/images/example-audit.png",
+    "demo": "portfolio/01-website-audit/demo-audit.pdf"
   },
   {
     "id": "02-email-deliverability",
     "title": "Настройка почты домена",
-    "status": "активен",
+    "status": "active",
     "price": "1 000 ₽ / 800 ₽ нетто",
     "term": "1 день",
     "kwork_url": "https://kwork.ru/server-administration/55708734/nastroyu-spf-dkim-i-dmarc-dlya-domena-i-pochty",
@@ -47,12 +51,14 @@
       "DKIM",
       "DMARC",
       "DNS"
-    ]
+    ],
+    "example": "portfolio/02-email-deliverability/images/example-mail.png",
+    "demo": "portfolio/02-email-deliverability/demo-mail.pdf"
   },
   {
     "id": "03-accessibility-audit",
     "title": "Аудит доступности сайта",
-    "status": "активен",
+    "status": "active",
     "price": "1 500 ₽ / 1 200 ₽ нетто",
     "term": "2 дня",
     "kwork_url": "https://kwork.ru/usability-testing/55708762/audit-dostupnosti-sayta-po-wcag-2-2-i-zayavlenie",
@@ -63,12 +69,14 @@
       "WCAG",
       "доступность",
       "EAA"
-    ]
+    ],
+    "example": "portfolio/03-accessibility-audit/images/example-access.png",
+    "demo": "portfolio/03-accessibility-audit/demo-access.pdf"
   },
   {
     "id": "05-ai-visibility",
     "title": "Видимость в ИИ",
-    "status": "активен",
+    "status": "active",
     "price": "1 500 ₽ / 1 200 ₽ нетто",
     "term": "2 дня",
     "kwork_url": "https://kwork.ru/audit/55709098/podgotovlyu-sayt-k-poisku-v-ii-llms-txt-i-chatgpt",
@@ -79,12 +87,14 @@
       "AI",
       "llms.txt",
       "ChatGPT"
-    ]
+    ],
+    "example": "portfolio/05-ai-visibility/images/example-ai.png",
+    "demo": "portfolio/05-ai-visibility/demo-ai.pdf"
   },
   {
     "id": "06-security-headers",
     "title": "Заголовки безопасности",
-    "status": "активен",
+    "status": "active",
     "price": "1 500 ₽ / 1 200 ₽ нетто",
     "term": "1 день",
     "kwork_url": "https://kwork.ru/audit/55709215/audit-zagolovkov-bezopasnosti-sayta-csp-i-hsts",
@@ -95,12 +105,14 @@
       "CSP",
       "HSTS",
       "безопасность"
-    ]
+    ],
+    "example": "portfolio/06-security-headers/images/example-security.png",
+    "demo": "portfolio/06-security-headers/demo-security.pdf"
   },
   {
     "id": "07-accessibility-statement",
     "title": "Заявление о доступности",
-    "status": "активен",
+    "status": "active",
     "price": "1 000 ₽ / 800 ₽ нетто",
     "term": "1 день",
     "kwork_url": "https://kwork.ru/usability-testing/55709140/sostavlyu-zayavlenie-o-dostupnosti-sayta-po-wcag-2-2",
@@ -111,12 +123,14 @@
       "WCAG",
       "EAA",
       "заявление"
-    ]
+    ],
+    "example": "portfolio/07-accessibility-statement/images/example-statement.png",
+    "demo": "portfolio/07-accessibility-statement/demo-statement.pdf"
   },
   {
     "id": "08-hreflang",
     "title": "Hreflang для мультиязычного сайта",
-    "status": "активен",
+    "status": "active",
     "price": "1 500 ₽ / 1 200 ₽ нетто",
     "term": "2 дня",
     "kwork_url": "https://kwork.ru/audit/55709154/nastroyu-hreflang-dlya-multiyazychnogo-sayta",
@@ -127,12 +141,14 @@
       "hreflang",
       "SEO",
       "canonical"
-    ]
+    ],
+    "example": "portfolio/08-hreflang/images/example-hreflang.png",
+    "demo": "portfolio/08-hreflang/demo-hreflang.pdf"
   },
   {
     "id": "09-iot-robotics",
     "title": "IoT и робототехника",
-    "status": "готовится к публикации",
+    "status": "active",
     "price": "1 500 ₽ / 1 200 ₽ нетто",
     "term": "2 дня",
     "kwork_url": "https://kwork.ru/script-programming/55709698/programmiruyu-esp32-i-arduino-dlya-iot-i-robotov",
@@ -144,6 +160,8 @@
       "Arduino",
       "MQTT",
       "роботы"
-    ]
+    ],
+    "example": "portfolio/09-iot-robotics/images/example-iot.png",
+    "demo": "portfolio/09-iot-robotics/demo-iot.pdf"
   }
 ]

@@ -28,8 +28,8 @@
 - Срок: 2 дня
 - Объём: 1 сайт до 20 страниц
 - Статус: активен
-- Обложка: `kwork/portfolio/ai_ru.png`
-- Демо-отчёт: `kwork/portfolio/demo-ai.pdf`
+- Обложка: `portfolio/05-ai-visibility/images/ai_ru.png`
+- Демо-отчёт: `portfolio/05-ai-visibility/demo-ai.pdf`
 - Портфолио: «Видимость в ИИ: llms.txt и ChatGPT»
 
 ## Название
@@ -69,3 +69,9 @@
 - [ ] Нет контактов, watermark и чужих логотипов.
 - [ ] Нет дублей и обещаний гарантий.
 - [ ] Ссылка на репозиторий не добавлена в карточку.
+
+
+## Пример работы
+
+- Пример результата: `portfolio/05-ai-visibility/images/example-ai.png`
+- Демо-отчёт: `portfolio/05-ai-visibility/demo-ai.pdf`
