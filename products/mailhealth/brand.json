@@ -1,0 +1,13 @@
+{
+  "name": "MailHealth",
+  "tagline": "Email deliverability & domain trust",
+  "color": "#0F766E",
+  "email": "hello@mailhealth.example",
+  "website": "https://mailhealth.example",
+  "phone": "",
+  "address": "",
+  "cta_title": "Want these records deployed for you?",
+  "cta_text": "We publish the SPF, DKIM, DMARC, MTA-STS and TLS-RPT records, verify propagation, and re-run the audit to prove the result.",
+  "footer_note": "Prepared by MailHealth. Confidential — for the addressee only.",
+  "show_powered_by": true
+}

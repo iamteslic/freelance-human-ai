@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital Trust Studio — websites, email and accessibility audits</title>
+<meta name="description" content="Five audits for local businesses: website health and AI readiness, email deliverability, accessibility (EAA), uptime monitoring and scored prospect lists. Fixed price, 24-hour delivery.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Digital Trust Studio — audits that find the leaks">
+<meta property="og:description" content="Website, email, accessibility, uptime and prospect audits. One operator, fixed prices, no subscriptions required.">
+<style>
+:root{--ink:#0B1B33;--accent:#1F5EFF;--teal:#0F766E;--indigo:#4338CA;--green:#0FA36B;--amber:#E9A23B;--red:#E5484D;--line:#E1E6F0;--muted:#63748C;--bg:#F5F7FC}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.brand{display:flex;gap:10px;align-items:center;font-weight:800;font-size:17px;letter-spacing:-.02em}
+.mark{width:32px;height:32px;border-radius:9px;background:linear-gradient(135deg,var(--accent),var(--indigo));color:#fff;display:grid;place-items:center;font-weight:800;font-size:13px}
+.links{display:flex;gap:22px;align-items:center;font-size:14px;color:var(--muted)}
+.btn{display:inline-block;border:1px solid var(--line);background:#fff;color:var(--ink);padding:11px 17px;border-radius:9px;font-weight:700;font-size:14px;cursor:pointer}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.dark{background:var(--ink);border-color:var(--ink);color:#fff}
+.hero{padding:64px 0 44px}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:44px;align-items:center}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:54px;line-height:1.04;letter-spacing:-.04em;margin:14px 0 16px}
+.lede{font-size:18px;color:#40536D;max-width:590px}
+.actions{display:flex;gap:10px;margin-top:24px;flex-wrap:wrap}
+.fine{font-size:12.5px;color:var(--muted);margin-top:12px}
+.panel{background:linear-gradient(160deg,var(--ink),#17325C 60%,var(--accent));border-radius:20px;padding:26px;color:#fff;box-shadow:0 34px 70px -34px rgba(11,27,51,.55)}
+.panel .top{display:flex;justify-content:space-between;font-size:11px;color:#9DB5E8;text-transform:uppercase;letter-spacing:.08em}
+.score{font-size:66px;font-weight:800;letter-spacing:-.05em;line-height:1;margin-top:8px}
+.score small{font-size:18px;color:#9DB5E8;margin-left:8px;vertical-align:12px}
+.rows{margin-top:16px;display:flex;flex-direction:column;gap:9px}
+.row{display:grid;grid-template-columns:1fr 40px;gap:10px;font-size:12.5px;align-items:center}
+.track{height:8px;background:#223C66;border-radius:99px;overflow:hidden;margin-bottom:3px}
+.track i{display:block;height:8px;border-radius:99px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:34px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px}
+.stat b{display:block;font-size:23px;letter-spacing:-.03em}
+.stat span{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;font-weight:700}
+section{padding:52px 0}
+h2{font-size:34px;letter-spacing:-.035em;margin:0 0 8px}
+.sub{color:var(--muted);max-width:660px;margin-bottom:24px}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.product{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column}
+.product .tag{font-size:10.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.product h3{font-size:19px;margin:6px 0 4px;letter-spacing:-.02em}
+.product p{font-size:13.5px;color:#4A5D76;margin:0 0 12px;flex:1}
+.product .price{font-size:26px;font-weight:800;letter-spacing:-.03em}
+.product .price small{font-size:12px;color:var(--muted);font-weight:600}
+.product .go{font-size:12.5px;font-weight:700;color:var(--accent);margin-top:8px}
+.bundles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.bundle{background:linear-gradient(160deg,#fff,#F2F5FF);border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column}
+.bundle.hot{border-color:var(--accent);box-shadow:0 22px 44px -30px rgba(31,94,255,.55)}
+.bundle h3{font-size:20px;margin:4px 0 6px}
+.bundle .price{font-size:34px;font-weight:800;letter-spacing:-.04em}
+.bundle ul{list-style:none;padding:0;margin:12px 0 18px;font-size:13.5px;color:#42556E;display:flex;flex-direction:column;gap:7px;flex:1}
+.bundle li::before{content:"✓";color:var(--accent);font-weight:800;margin-right:7px}
+.proof{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center}
+.proof-card{background:var(--ink);color:#fff;border-radius:18px;padding:28px}
+.proof-card h3{font-size:22px;margin:0 0 8px}
+.proof-card p{color:#C9D7F2;font-size:14px}
+.proof-card b{color:#fff}
+.links-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.links-grid a{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:8px;padding:9px 11px;font-size:12px;color:#DCE6FA}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.step{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px}
+.step b{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:8px;background:var(--accent);color:#fff;font-size:13px;margin-bottom:10px}
+.step h3{font-size:16px;margin:0 0 5px}
+.step p{font-size:13.5px;color:#4A5D76;margin:0}
+.faq{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.faq div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:17px}
+.faq b{display:block;margin-bottom:4px}
+.faq p{margin:0;font-size:13.3px;color:#4A5D76}
+.cta{background:linear-gradient(135deg,var(--ink),var(--accent));color:#fff;border-radius:20px;padding:40px;display:flex;justify-content:space-between;gap:24px;align-items:center}
+.cta h2{color:#fff}
+.cta p{color:#DCE6FA;margin:0;max-width:620px}
+footer{border-top:1px solid var(--line);padding:28px 0 52px;color:var(--muted);font-size:12.5px}
+@media(max-width:920px){.hero-grid,.products,.bundles,.proof,.steps,.faq{grid-template-columns:1fr}h1{font-size:38px}.cta{flex-direction:column;align-items:flex-start}.stats{grid-template-columns:1fr 1fr}}
+@media print{nav,.actions,.cta .btn{display:none}.hero{padding:20px 0}.panel{box-shadow:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+  <a class="brand" href="#top"><span class="mark">DT</span>Digital Trust Studio</a>
+  <div class="links">
+    <a href="#products">Products</a><a href="#bundles">Bundles</a><a href="#proof">Proof</a>
+    <a class="btn primary" href="mailto:hello@digitaltrust.example?subject=Audit%20enquiry">Book a call</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="hero-grid">
+    <div>
+      <div class="eyebrow">Website · email · accessibility · uptime</div>
+      <h1>Your business is leaking trust in five places.</h1>
+      <p class="lede">I audit the website, the domain that sends your invoices, the accessibility
+      statement buyers ask for, the uptime customers notice, and the local market you compete in.
+      Fixed price, evidence, exact fixes — delivered in 24–48 hours.</p>
+      <div class="actions">
+        <a class="btn primary" href="mailto:hello@digitaltrust.example?subject=Free%20check">Get a free check</a>
+        <a class="btn" href="#bundles">See bundles</a>
+      </div>
+      <div class="fine">No signup · public data only · no paid APIs · reports you can forward</div>
+      <div class="stats">
+        <div class="stat"><b>5</b><span>products</span></div>
+        <div class="stat"><b>43</b><span>automated tests</span></div>
+        <div class="stat"><b>25</b><span>local sites studied</span></div>
+        <div class="stat"><b>24h</b><span>typical delivery</span></div>
+      </div>
+    </div>
+    <div class="panel">
+      <div class="top"><span>Example: a local clinic</span><span>Digital Trust</span></div>
+      <h3 style="margin:10px 0 2px;font-size:20px">acme-dental.com</h3>
+      <div class="score">58<small>/100</small></div>
+      <div class="rows">
+        <div class="row"><div><div class="track"><i style="width:55%;background:#6FA8FF"></i></div>Website / AI</div><b>55</b></div>
+        <div class="row"><div><div class="track"><i style="width:57%;background:#3DDC97"></i></div>Email trust</div><b>57</b></div>
+        <div class="row"><div><div class="track"><i style="width:63%;background:#B9A8FF"></i></div>Accessibility</div><b>63</b></div>
+        <div class="row"><div><div class="track"><i style="width:64%;background:#FFC65C"></i></div>Uptime</div><b>64</b></div>
+      </div>
+      <div style="margin-top:14px;font-size:12px;color:#9DB5E8">No H1 · no DMARC · no accessibility statement</div>
+    </div>
+  </div>
+</header>
+
+<section id="products">
+  <div class="eyebrow">Products</div>
+  <h2>Five audits, one operator</h2>
+  <p class="sub">Each one is a standalone deliverable. Together they form a Digital Trust bundle that is hard to ignore.</p>
+  <div class="products">
+    <a class="product" href="samples/auditlift/report.html" target="_blank" rel="noopener">
+      <div class="tag">Website & AI</div><h3>AuditLift</h3>
+      <p>104 checks across search, AI readiness, speed, security, accessibility, content and privacy. PDF + fix pack.</p>
+      <div class="price">$99 <small>one-off</small></div><div class="go">Sample report →</div>
+    </a>
+    <a class="product" href="samples/mailhealth/report.html" target="_blank" rel="noopener">
+      <div class="tag">Email trust</div><h3>MailHealth</h3>
+      <p>SPF, DKIM, DMARC, MTA-STS, TLS-RPT, BIMI, DNSSEC and blacklists. Can your domain be spoofed?</p>
+      <div class="price">$49 <small>one-off</small></div><div class="go">Sample report →</div>
+    </a>
+    <a class="product" href="samples/accesscheck/report.html" target="_blank" rel="noopener">
+      <div class="tag">EAA / WCAG</div><h3>AccessCheck</h3>
+      <p>WCAG 2.2 readiness review, a pre-filled accessibility statement and a developer roadmap.</p>
+      <div class="price">$199 <small>one-off</small></div><div class="go">Sample report →</div>
+    </a>
+    <a class="product" href="samples/uptime.html" target="_blank" rel="noopener">
+      <div class="tag">Uptime & SSL</div><h3>UptimeWatch</h3>
+      <p>5-minute checks, SSL expiry alerts, content changes and a clean monthly dashboard.</p>
+      <div class="price">$29 <small>/month</small></div><div class="go">Monitoring →</div>
+    </a>
+    <a class="product" href="samples/leadforge/prospects.html" target="_blank" rel="noopener">
+      <div class="tag">Prospect data</div><h3>LeadForge</h3>
+      <p>20 local businesses scored on website, email and accessibility, with snapshots and first emails.</p>
+      <div class="price">$99 <small>per pack</small></div><div class="go">See sample pack →</div>
+    </a>
+    <a class="product" href="mailto:hello@digitaltrust.example?subject=Implementation">
+      <div class="tag">Done for you</div><h3>Implementation</h3>
+      <p>We publish the DNS records, fix the priority WCAG issues, ship the schema and re-run the audit.</p>
+      <div class="price">$499+ <small>project</small></div><div class="go">Book a call →</div>
+    </a>
+  </div>
+</section>
+
+<section id="bundles">
+  <div class="eyebrow">Bundles</div>
+  <h2>Buy the outcome, not another dashboard</h2>
+  <p class="sub">Three offers built for the way small businesses and agencies actually buy.</p>
+  <div class="bundles">
+    <div class="bundle">
+      <div class="tag">For a local business</div><h3>Digital Trust Check</h3>
+      <div class="price">$199</div>
+      <ul><li>Website + AI audit</li><li>Email deliverability audit</li><li>30 days uptime monitoring</li><li>30-minute walkthrough</li></ul>
+      <a class="btn" href="mailto:hello@digitaltrust.example?subject=Digital%20Trust%20Check">Order the check</a>
+    </div>
+    <div class="bundle hot">
+      <div class="tag">Most popular</div><h3>Agency Digital Trust</h3>
+      <div class="price">$499<small style="font-size:13px">/mo</small></div>
+      <ul><li>Unlimited white-label audits</li><li>10 monitored domains</li><li>10 email audits</li><li>Priority support</li></ul>
+      <a class="btn primary" href="mailto:hello@digitaltrust.example?subject=Agency">Talk to us</a>
+    </div>
+    <div class="bundle">
+      <div class="tag">For agencies & sales</div><h3>Prospect Pack</h3>
+      <div class="price">$99</div>
+      <ul><li>20 local businesses</li><li>Three scores each</li><li>One-page snapshots</li><li>Personalised first email</li></ul>
+      <a class="btn" href="mailto:hello@digitaltrust.example?subject=Prospect%20Pack">Get a sample</a>
+    </div>
+  </div>
+</section>
+
+<section id="proof">
+  <div class="proof">
+    <div>
+      <div class="eyebrow">Proof</div>
+      <h2>Evidence, not adjectives</h2>
+      <p class="sub">We audited 25 dental practices in one city. Average score 63/100; AI readiness 37/100;
+      88% had no llms.txt; 84% had no complete Organization schema. The full study is available on request.</p>
+      <div class="steps">
+        <div class="step"><b>1</b><h3>Free check</h3><p>One page, three findings, no signup.</p></div>
+        <div class="step"><b>2</b><h3>Full report</h3><p>Evidence, priorities and the exact fixes.</p></div>
+        <div class="step"><b>3</b><h3>Fix & re-audit</h3><p>We implement, then prove the change.</p></div>
+      </div>
+    </div>
+    <div class="proof-card">
+      <h3>Sample deliverables</h3>
+      <p>Open a real report for each product (links work inside the workspace).</p>
+      <div class="links-grid">
+        <a href="samples/auditlift/report.html">AuditLift report</a>
+        <a href="samples/mailhealth/report.html">MailHealth report</a>
+        <a href="samples/accesscheck/report.html">AccessCheck report</a>
+        <a href="samples/uptime.html">Uptime dashboard</a>
+        <a href="samples/leadforge/prospects.html">LeadForge leaderboard</a>
+        <a href="RESEARCH.md">Local market study</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="eyebrow">FAQ</div>
+  <h2>Questions, answered</h2>
+  <div class="faq" style="margin-top:18px">
+    <div><b>Do you need access to my site or mailbox?</b><p>No. Public pages and public DNS only. No logins, no private data.</p></div>
+    <div><b>Can you guarantee rankings, deliverability or compliance?</b><p>No. We measure, fix and re-measure. Legal or inbox-placement guarantees require a lawyer and a sending reputation.</p></div>
+    <div><b>How fast is delivery?</b><p>Most audits are delivered in 24 hours; accessibility and implementation projects in 2–5 days.</p></div>
+    <div><b>Can an agency white-label it?</b><p>Yes. The agency tier puts your logo and contact details on every report and dashboard.</p></div>
+    <div><b>What if the report misses the mark?</b><p>Tell us within 7 days and we refund it. We would rather lose one sale than a reputation.</p></div>
+    <div><b>Is this legal?</b><p>Yes: public data, robots.txt respected, no exploitation, no spam. Outreach follows GDPR/CAN-SPAM with an opt-out.</p></div>
+  </div>
+</section>
+
+<section>
+  <div class="cta">
+    <div><h2>Find the leak before a customer does.</h2>
+    <p>Send one domain. We will reply with the three checks that matter most — free, no obligation.</p></div>
+    <a class="btn" style="background:#fff;color:#0B1B33;border:0" href="mailto:hello@digitaltrust.example?subject=Free%20check">Get a free check</a>
+  </div>
+</section>
+
+<footer>
+  <b>Digital Trust Studio</b> · hello@digitaltrust.example · [your address]<br>
+  Audits are diagnostic opinions, not legal or financial advice. OpenStreetMap data © contributors (ODbL).
+  Sample links point to local files; copy the samples with the site when deploying.
+</footer>
+</div>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Digital Trust Studio",
+"description":"Website, email, accessibility and uptime audits for small businesses and agencies.",
+"email":"hello@digitaltrust.example","areaServed":"Worldwide",
+"hasOfferCatalog":{"@type":"OfferCatalog","name":"Digital trust audits","itemListElement":[
+{"@type":"Offer","name":"AuditLift","price":"99","priceCurrency":"USD"},
+{"@type":"Offer","name":"MailHealth","price":"49","priceCurrency":"USD"},
+{"@type":"Offer","name":"AccessCheck","price":"199","priceCurrency":"USD"},
+{"@type":"Offer","name":"Digital Trust Check","price":"199","priceCurrency":"USD"},
+{"@type":"Offer","name":"Prospect Pack","price":"99","priceCurrency":"USD"}]}}
+</script>
+</body>
+</html>

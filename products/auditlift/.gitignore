@@ -1,0 +1,9 @@
+reports/
+leads/
+samples/*.pdf
+samples/*/
+.cache/
+__pycache__/
+*.pyc
+bin/cloudflared
+.env

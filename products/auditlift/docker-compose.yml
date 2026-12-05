@@ -1,0 +1,12 @@
+services:
+  auditlift:
+    build: .
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./reports:/app/reports
+      - ./samples:/app/samples
+      - ./brand.json:/app/brand.json:ro
+    environment:
+      - AUDITLIFT_TOKEN=${AUDITLIFT_TOKEN:-}
+    restart: unless-stopped

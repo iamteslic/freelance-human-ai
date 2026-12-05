@@ -1,0 +1,18 @@
+{
+  "name": "Northline Studio",
+  "tagline": "Websites that get found",
+  "color": "#0E7C66",
+  "ink": "#0B1B33",
+  "accent": "#E9A23B",
+  "website": "https://northline.studio",
+  "email": "hello@northline.studio",
+  "phone": "+44 20 0000 0000",
+  "address": "12 Market Street, London",
+  "cta_title": "Want us to implement this?",
+  "cta_text": "Book a 15-minute call and we'll fix the top five items this week, then re-run the audit to prove the improvement.",
+  "cta_url": "https://cal.com/northline/15min",
+  "footer_note": "Prepared by Northline Studio. Confidential — for the addressee only.",
+  "show_powered_by": false,
+  "locale": "en",
+  "currency": "$"
+}

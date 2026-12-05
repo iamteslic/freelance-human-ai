@@ -1,0 +1,9 @@
+{
+  "name": "LeadForge",
+  "color": "#1F5EFF",
+  "email": "hello@leadforge.example",
+  "website": "https://leadforge.example",
+  "phone": "",
+  "footer_note": "Prepared by LeadForge from public data. Scores are diagnostics, not guarantees. No private data was accessed.",
+  "show_powered_by": true
+}

@@ -1,0 +1,21 @@
+[Unit]
+Description=AuditLift website audit service
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=%i
+WorkingDirectory=/home/%i/auditlift
+Environment=PYTHONUNBUFFERED=1
+Environment=MPLCONFIGDIR=/tmp/auditlift-mpl
+ExecStart=/usr/bin/python3 -m auditlift serve --host 127.0.0.1 --port 8080 --out reports --brand brand.json
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ReadWritePaths=/home/%i/auditlift/reports /home/%i/auditlift/samples /tmp
+
+[Install]
+WantedBy=multi-user.target
