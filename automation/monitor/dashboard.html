@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kwork — пульт продавца</title>
+<style>
+:root{--bg:#0b1220;--card:#131d30;--line:#24344f;--ink:#e8eef9;--muted:#93a4bf;--green:#3ddc97;--blue:#5b9dff;--yellow:#ffc65c}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(180deg,#0b1220,#101b2e 60%,#0b1220);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh}
+.wrap{max-width:1080px;margin:0 auto;padding:40px 20px 60px}
+h1{font-size:34px;letter-spacing:-.03em;margin:0 0 6px}
+.sub{color:var(--muted);margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+a.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;text-decoration:none;color:var(--ink);transition:.15s}
+a.card:hover{border-color:var(--blue);transform:translateY(-2px)}
+.card b{display:block;font-size:18px;margin-bottom:4px}
+.card span{color:var(--muted);font-size:14px}
+.badge{display:inline-block;margin-top:10px;font-size:12px;padding:3px 8px;border-radius:99px;background:#1d2b45;color:var(--green)}
+.panel{margin-top:26px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.panel h2{font-size:20px;margin:0 0 12px}
+ol{margin:0;padding-left:22px}
+li{margin:7px 0;color:#dbe5f5}
+.note{margin-top:18px;color:var(--muted);font-size:14px}
+button{background:var(--blue);border:0;color:#06101f;font-weight:700;padding:10px 16px;border-radius:10px;cursor:pointer}
+#checked{margin-left:12px;color:var(--green);font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Kwork — пульт продавца</h1>
+  <p class="sub">Быстрые ссылки и ежедневный чек-лист. Данные аккаунта не хранятся в файле.</p>
+
+  <div class="grid">
+    <a class="card" href="https://kwork.ru/inbox" target="_blank" rel="noopener"><b>Сообщения</b><span>Ответить покупателям</span><span class="badge">каждые 30–60 мин</span></a>
+    <a class="card" href="https://kwork.ru/manage_orders" target="_blank" rel="noopener"><b>Заказы</b><span>Новые заказы и сроки</span><span class="badge">каждые 30–60 мин</span></a>
+    <a class="card" href="https://kwork.ru/projects" target="_blank" rel="noopener"><b>Биржа проектов</b><span>Отклики и новые заказы</span><span class="badge">2–3 раза в день</span></a>
+    <a class="card" href="https://kwork.ru/manage_kworks" target="_blank" rel="noopener"><b>Мои кворки</b><span>Просмотры и статусы</span><span class="badge">1 раз в день</span></a>
+    <a class="card" href="https://kwork.ru/portfolio" target="_blank" rel="noopener"><b>Портфолио</b><span>Работы и обложки</span><span class="badge">1 раз в день</span></a>
+    <a class="card" href="https://kwork.ru/balance" target="_blank" rel="noopener"><b>Баланс</b><span>Вывод и комиссии</span><span class="badge">1 раз в день</span></a>
+  </div>
+
+  <div class="panel">
+    <h2>Чек-лист на 5 минут</h2>
+    <ol id="list">
+      <li>Открыть «Сообщения» и ответить на всё новое.</li>
+      <li>Открыть «Заказы», проверить новые и сроки.</li>
+      <li>Открыть «Биржу», откликнуться на 3–5 проектов.</li>
+      <li>Проверить просмотры и статусы кворков.</li>
+      <li>Записать итоги в <code>kwork/journal.md</code>.</li>
+    </ol>
+    <p><button id="done">Отметить проверку</button><span id="checked"></span></p>
+    <p class="note">Автоматическая проверка: каждые 2 часа с 09:00 до 21:00 (МСК). Уведомление приходит только при новых сообщениях, заказах или проектах.</p>
+  </div>
+</div>
+<script>
+const key = 'kwork-last-check';
+const out = document.getElementById('checked');
+function show(){const v=localStorage.getItem(key); out.textContent = v ? 'Последняя проверка: '+v : '';}
+document.getElementById('done').addEventListener('click',()=>{
+  localStorage.setItem(key, new Date().toLocaleString('ru-RU'));
+  show();
+});
+show();
+</script>
+</body>
+</html>

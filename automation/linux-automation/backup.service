@@ -1,0 +1,11 @@
+[Unit]
+Description=Ежедневный бэкап сайта
+After=network.target
+
+[Service]
+Type=oneshot
+ExecStart=/opt/scripts/backup.sh
+User=root
+
+[Install]
+WantedBy=multi-user.target

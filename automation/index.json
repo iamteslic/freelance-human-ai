@@ -1,0 +1,86 @@
+[
+  {
+    "id": "website-audit",
+    "path": "automation/website-audit/",
+    "command": "python automation/website-audit/check.py https://example.com out/audit.json",
+    "output": "JSON + HTML"
+  },
+  {
+    "id": "email-deliverability",
+    "path": "automation/email-deliverability/",
+    "command": "python automation/email-deliverability/check.py example.com out/mail.json",
+    "output": "JSON + HTML"
+  },
+  {
+    "id": "accessibility-audit",
+    "path": "automation/accessibility-audit/",
+    "command": "python automation/accessibility-audit/check.py https://example.com out/a11y.json",
+    "output": "JSON + HTML"
+  },
+  {
+    "id": "python-data",
+    "path": "automation/python-data/",
+    "command": "python automation/python-data/clean_csv.py sample.csv out/clean.csv",
+    "output": "CSV + JSON"
+  },
+  {
+    "id": "ai-visibility",
+    "path": "automation/ai-visibility/",
+    "command": "python automation/ai-visibility/check.py https://example.com out/ai.json",
+    "output": "JSON + HTML + llms.txt"
+  },
+  {
+    "id": "security-headers",
+    "path": "automation/security-headers/",
+    "command": "python automation/security-headers/check.py https://example.com out/headers.json",
+    "output": "JSON + HTML"
+  },
+  {
+    "id": "access-statement",
+    "path": "automation/access-statement/",
+    "command": "python automation/access-statement/generate.py --out out/statement.html",
+    "output": "HTML"
+  },
+  {
+    "id": "hreflang",
+    "path": "automation/hreflang/",
+    "command": "python automation/hreflang/check.py https://example.com out/hreflang.json",
+    "output": "JSON + HTML"
+  },
+  {
+    "id": "iot-robotics",
+    "path": "automation/iot-robotics/",
+    "command": "open esp32_mqtt.ino",
+    "output": "Arduino sketch"
+  },
+  {
+    "id": "linux-automation",
+    "path": "automation/linux-automation/",
+    "command": "bash automation/linux-automation/backup.sh",
+    "output": "bash + systemd"
+  },
+  {
+    "id": "android-app",
+    "path": "automation/android-app/",
+    "command": "open in Android Studio",
+    "output": "Kotlin + XML"
+  },
+  {
+    "id": "monitor",
+    "path": "automation/monitor/",
+    "command": "open dashboard.html",
+    "output": "HTML dashboard"
+  },
+  {
+    "id": "image-tools",
+    "path": "automation/image-tools/",
+    "command": "python automation/image-tools/make_iot_cases.py",
+    "output": "PNG"
+  },
+  {
+    "id": "pdf-tools",
+    "path": "automation/pdf-tools/",
+    "command": "see README",
+    "output": "PDF"
+  }
+]

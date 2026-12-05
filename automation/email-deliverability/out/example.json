@@ -1,0 +1,61 @@
+{
+  "domain": "example.com",
+  "checked_at": "2026-12-05T14:50:24",
+  "score": 100,
+  "mx": [
+    "0 ."
+  ],
+  "spf": [
+    "v=spf1 -all"
+  ],
+  "dmarc": [
+    "v=DMARC1;p=reject;sp=reject;adkim=s;aspf=s"
+  ],
+  "dkim": {
+    "default": "v=DKIM1; p=",
+    "google": "v=DKIM1; p=",
+    "selector1": "v=DKIM1; p=",
+    "selector2": "v=DKIM1; p=",
+    "s1": "v=DKIM1; p=",
+    "mail": "v=DKIM1; p=",
+    "k1": "v=DKIM1; p="
+  },
+  "blacklisted": false,
+  "checks": [
+    {
+      "name": "MX",
+      "ok": true,
+      "weight": 15,
+      "detail": "0 .",
+      "fix": "Добавить MX-записи почтового сервиса."
+    },
+    {
+      "name": "SPF",
+      "ok": true,
+      "weight": 20,
+      "detail": "v=spf1 -all",
+      "fix": "Добавить TXT v=spf1 с разрешёнными серверами."
+    },
+    {
+      "name": "DMARC",
+      "ok": true,
+      "weight": 20,
+      "detail": "v=DMARC1;p=reject;sp=reject;adkim=s;aspf=s",
+      "fix": "Добавить _dmarc TXT v=DMARC1; p=none; rua=mailto:..."
+    },
+    {
+      "name": "DKIM",
+      "ok": true,
+      "weight": 20,
+      "detail": "default, google, selector1, selector2, s1, mail, k1",
+      "fix": "Опубликовать DKIM-селектор из почтового сервиса."
+    },
+    {
+      "name": "Чёрные списки",
+      "ok": true,
+      "weight": 15,
+      "detail": "чисто",
+      "fix": "Отправить заявку на удаление из списка."
+    }
+  ]
+}

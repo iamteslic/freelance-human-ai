@@ -1,0 +1,23 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><title>Заголовки безопасности — https://example.com/</title>
+<style>body{font:16px/1.55 system-ui,sans-serif;max-width:1150px;margin:30px auto;padding:0 20px;color:#13233d}
+h1{font-size:32px;margin:0 0 6px} .sub{color:#61748f} .score{font-size:64px;font-weight:800;color:#E5484D}
+table{width:100%;border-collapse:collapse;margin-top:24px} th,td{padding:10px;border-bottom:1px solid #e2e8f0;text-align:left;vertical-align:top}
+th{background:#f6f8fc} .ok{color:#0B7A50;font-weight:700} .bad{color:#C0353A;font-weight:700}
+pre{background:#0f1b31;color:#e8eef9;padding:16px;border-radius:12px;overflow:auto} code{font-size:13px}</style>
+<h1>Заголовки безопасности сайта</h1><p class="sub">https://example.com/ • проверено 2026-12-05T13:28:29</p>
+<div class="score">11<span style="font-size:20px;color:#61748f"> / 100</span></div>
+<h2>Проверки</h2><table><tr><th>Заголовок</th><th>Статус</th><th>Значение</th><th>Что сделать</th></tr><tr><td>Content-Security-Policy</td><td class='bad'>Нет</td><td><code>не найден</code></td><td>Включить CSP без unsafe-inline/unsafe-eval, начать с Report-Only.</td></tr><tr><td>Strict-Transport-Security</td><td class='bad'>Нет</td><td><code>не найден</code></td><td>Добавить HSTS max-age=31536000; includeSubDomains; preload.</td></tr><tr><td>Защита от встраивания</td><td class='bad'>Нет</td><td><code>не найден</code></td><td>Добавить X-Frame-Options: SAMEORIGIN или frame-ancestors 'self'.</td></tr><tr><td>X-Content-Type-Options</td><td class='bad'>Нет</td><td><code>не найден</code></td><td>Добавить X-Content-Type-Options: nosniff.</td></tr><tr><td>Referrer-Policy</td><td class='bad'>Нет</td><td><code>не найден</code></td><td>Добавить Referrer-Policy: strict-origin-when-cross-origin.</td></tr><tr><td>Permissions-Policy</td><td class='bad'>Нет</td><td><code>не найден</code></td><td>Ограничить камеру, микрофон, геолокацию через Permissions-Policy.</td></tr><tr><td>Cross-Origin-Opener-Policy</td><td class='bad'>Нет</td><td><code>не найден</code></td><td>Добавить Cross-Origin-Opener-Policy: same-origin.</td></tr><tr><td>Cross-Origin-Resource-Policy</td><td class='bad'>Нет</td><td><code>не найден</code></td><td>Добавить Cross-Origin-Resource-Policy: same-origin.</td></tr><tr><td>HTTPS</td><td class='ok'>OK</td><td><code>https://example.com/</code></td><td>Настроить HTTPS и redirect с HTTP.</td></tr></table>
+<h2>Готовый конфиг Nginx</h2><pre>add_header Strict-Transport-Security "max-age=31536000; includeSubDomains; preload" always;
+add_header X-Content-Type-Options "nosniff" always;
+add_header X-Frame-Options "SAMEORIGIN" always;
+add_header Referrer-Policy "strict-origin-when-cross-origin" always;
+add_header Permissions-Policy "camera=(), microphone=(), geolocation=()" always;
+add_header Content-Security-Policy "default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; script-src 'self'" always;</pre>
+<h2>Готовый конфиг Apache</h2><pre>Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains; preload"
+Header always set X-Content-Type-Options "nosniff"
+Header always set X-Frame-Options "SAMEORIGIN"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+Header always set Content-Security-Policy "default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; script-src 'self'"
+</pre>
+<p class="sub">Демонстрационный отчёт. Перед внедрением проверьте сайт на тестовом окружении.</p></html>

@@ -1,0 +1,68 @@
+{
+  "original": "fixture:demo-company.ru",
+  "checked_at": "2026-12-05T13:29:03",
+  "pages": {
+    "https://demo-company.ru/": {
+      "hreflang": [
+        {
+          "hreflang": "ru",
+          "href": "https://demo-company.ru/"
+        },
+        {
+          "hreflang": "en",
+          "href": "https://demo-company.ru/en/"
+        }
+      ],
+      "canonical": "https://demo-company.ru/"
+    },
+    "https://demo-company.ru/en/": {
+      "hreflang": [
+        {
+          "hreflang": "ru",
+          "href": "https://demo-company.ru/"
+        },
+        {
+          "hreflang": "en",
+          "href": "https://demo-company.ru/en/"
+        }
+      ],
+      "canonical": "https://demo-company.ru/en/"
+    },
+    "https://demo-company.ru/de/": {
+      "hreflang": [
+        {
+          "hreflang": "de",
+          "href": "https://demo-company.ru/de/"
+        }
+      ],
+      "canonical": "https://demo-company.ru/"
+    }
+  },
+  "findings": [
+    {
+      "page": "https://demo-company.ru/",
+      "type": "нет x-default",
+      "detail": "Не указана версия по умолчанию.",
+      "fix": "Добавить hreflang=\"x-default\" на универсальную версию."
+    },
+    {
+      "page": "https://demo-company.ru/en/",
+      "type": "нет x-default",
+      "detail": "Не указана версия по умолчанию.",
+      "fix": "Добавить hreflang=\"x-default\" на универсальную версию."
+    },
+    {
+      "page": "https://demo-company.ru/de/",
+      "type": "нет x-default",
+      "detail": "Не указана версия по умолчанию.",
+      "fix": "Добавить hreflang=\"x-default\" на универсальную версию."
+    },
+    {
+      "page": "https://demo-company.ru/de/",
+      "type": "canonical конфликтует",
+      "detail": "canonical=https://demo-company.ru/",
+      "fix": "Canonical должен указывать на саму языковую версию."
+    }
+  ],
+  "score": 52
+}

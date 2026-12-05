@@ -1,0 +1,87 @@
+{
+  "url": "https://example.com/",
+  "checked_at": "2026-12-05T14:50:41",
+  "score": 73,
+  "checks": [
+    {
+      "name": "Язык страницы",
+      "ok": true,
+      "weight": 8,
+      "detail": "en",
+      "fix": "Добавить lang в <html>."
+    },
+    {
+      "name": "Title",
+      "ok": true,
+      "weight": 6,
+      "detail": "Example Domain",
+      "fix": "Добавить понятный title."
+    },
+    {
+      "name": "Один H1",
+      "ok": false,
+      "weight": 10,
+      "detail": "Найдено: 0",
+      "fix": "Оставить один H1."
+    },
+    {
+      "name": "Alt у картинок",
+      "ok": true,
+      "weight": 12,
+      "detail": "Без alt: 0",
+      "fix": "Добавить alt или alt=\"\" для декоративных."
+    },
+    {
+      "name": "Подписи полей",
+      "ok": true,
+      "weight": 12,
+      "detail": "Без подписи: 0",
+      "fix": "Связать label с input."
+    },
+    {
+      "name": "Текст кнопок",
+      "ok": true,
+      "weight": 8,
+      "detail": "Пустых кнопок: 0",
+      "fix": "Добавить текст или aria-label."
+    },
+    {
+      "name": "Текст ссылок",
+      "ok": true,
+      "weight": 8,
+      "detail": "Пустых ссылок: 0",
+      "fix": "Добавить текст или aria-label."
+    },
+    {
+      "name": "Title у iframe",
+      "ok": true,
+      "weight": 6,
+      "detail": "Без title: 0",
+      "fix": "Добавить title к iframe."
+    },
+    {
+      "name": "Ориентиры",
+      "ok": false,
+      "weight": 8,
+      "detail": "нет",
+      "fix": "Добавить main и nav."
+    },
+    {
+      "name": "Ссылка «к содержимому»",
+      "ok": false,
+      "weight": 4,
+      "detail": "нет",
+      "fix": "Добавить skip-link."
+    }
+  ],
+  "lang": "en",
+  "title": "Example Domain",
+  "h1_count": 0,
+  "images": 0,
+  "no_alt": 0,
+  "empty_alt": 0,
+  "unlabeled_inputs": 0,
+  "empty_buttons": 0,
+  "empty_links": 0,
+  "iframes_without_title": 0
+}

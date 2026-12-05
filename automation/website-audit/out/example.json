@@ -1,0 +1,107 @@
+{
+  "url": "https://example.com/",
+  "status": 200,
+  "checked_at": "2026-12-05T14:50:08",
+  "score": 37,
+  "checks": [
+    {
+      "name": "HTTPS",
+      "ok": true,
+      "weight": 10,
+      "detail": "https://example.com/",
+      "fix": "Настроить HTTPS и редирект с HTTP."
+    },
+    {
+      "name": "Title",
+      "ok": true,
+      "weight": 8,
+      "detail": "14 символов: Example Domain",
+      "fix": "Сделать title 10–70 символов."
+    },
+    {
+      "name": "Meta description",
+      "ok": false,
+      "weight": 7,
+      "detail": "0 символов",
+      "fix": "Написать description 50–170 символов."
+    },
+    {
+      "name": "Один H1",
+      "ok": false,
+      "weight": 8,
+      "detail": "Найдено: 0",
+      "fix": "Оставить один H1 на страницу."
+    },
+    {
+      "name": "Canonical",
+      "ok": false,
+      "weight": 5,
+      "detail": "нет",
+      "fix": "Добавить canonical на ключевые страницы."
+    },
+    {
+      "name": "Robots meta",
+      "ok": true,
+      "weight": 5,
+      "detail": "нет",
+      "fix": "Проверить, что важные страницы не закрыты noindex."
+    },
+    {
+      "name": "Sitemap в robots.txt",
+      "ok": false,
+      "weight": 4,
+      "detail": "нет",
+      "fix": "Добавить Sitemap: в robots.txt."
+    },
+    {
+      "name": "Schema.org",
+      "ok": false,
+      "weight": 6,
+      "detail": "нет",
+      "fix": "Добавить JSON-LD Organization/WebSite."
+    },
+    {
+      "name": "Alt у картинок",
+      "ok": true,
+      "weight": 8,
+      "detail": "Без alt: 0",
+      "fix": "Добавить alt или alt=\"\" для декоративных."
+    },
+    {
+      "name": "CSP",
+      "ok": false,
+      "weight": 6,
+      "detail": "нет",
+      "fix": "Добавить Content-Security-Policy."
+    },
+    {
+      "name": "HSTS",
+      "ok": false,
+      "weight": 6,
+      "detail": "нет",
+      "fix": "Добавить HSTS."
+    },
+    {
+      "name": "X-Content-Type-Options",
+      "ok": false,
+      "weight": 4,
+      "detail": "нет",
+      "fix": "Добавить nosniff."
+    },
+    {
+      "name": "Скорость ответа",
+      "ok": false,
+      "weight": 6,
+      "detail": "3367 мс",
+      "fix": "Ускорить TTFB/хостинг."
+    }
+  ],
+  "title": "Example Domain",
+  "description": "",
+  "h1": [],
+  "canonical": "",
+  "schema_types": [],
+  "no_alt": 0,
+  "links": 0,
+  "ttfb_ms": 3367
+}

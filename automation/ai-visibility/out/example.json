@@ -1,0 +1,87 @@
+{
+  "url": "https://example.com",
+  "checked_at": "2026-12-05T13:28:12",
+  "score": 23,
+  "checks": [
+    {
+      "name": "Title страницы",
+      "ok": true,
+      "weight": 4,
+      "detail": "Example Domain",
+      "fix": "Добавить уникальный title с услугой и выгодой."
+    },
+    {
+      "name": "Meta description",
+      "ok": false,
+      "weight": 4,
+      "detail": "не найдена",
+      "fix": "Написать description 120–155 символов."
+    },
+    {
+      "name": "Один H1",
+      "ok": false,
+      "weight": 5,
+      "detail": "Найдено H1: 0",
+      "fix": "Оставить один H1 на страницу."
+    },
+    {
+      "name": "Достаточно текста",
+      "ok": false,
+      "weight": 6,
+      "detail": "171 символов",
+      "fix": "Добавить содержательный текст и ответы на вопросы."
+    },
+    {
+      "name": "FAQ на странице",
+      "ok": false,
+      "weight": 5,
+      "detail": "нет",
+      "fix": "Добавить блок «Частые вопросы» и FAQPage-разметку."
+    },
+    {
+      "name": "Schema.org",
+      "ok": false,
+      "weight": 6,
+      "detail": "нет",
+      "fix": "Добавить JSON-LD Organization, WebSite, FAQPage."
+    },
+    {
+      "name": "llms.txt",
+      "ok": false,
+      "weight": 8,
+      "detail": "нет",
+      "fix": "Создать /llms.txt с описанием сайта и ключевых страниц."
+    },
+    {
+      "name": "AI-краулеры не заблокированы",
+      "ok": true,
+      "weight": 8,
+      "detail": "доступ открыт",
+      "fix": "Разрешить GPTBot, OAI-SearchBot, PerplexityBot в robots.txt."
+    },
+    {
+      "name": "Sitemap в robots.txt",
+      "ok": false,
+      "weight": 3,
+      "detail": "нет",
+      "fix": "Добавить Sitemap: в robots.txt."
+    },
+    {
+      "name": "Внутренние ссылки",
+      "ok": false,
+      "weight": 3,
+      "detail": "0 ссылок",
+      "fix": "Добавить ссылки на ключевые страницы и услуги."
+    }
+  ],
+  "blocked_bots": [],
+  "bot_rules": {},
+  "schema_types": [],
+  "llms_found": false,
+  "llms_draft": "# Example Domain\n\n> Краткое описание сайта.\n\n## Основные страницы\n\n",
+  "title": "Example Domain",
+  "description": "",
+  "h1": [],
+  "text_length": 171,
+  "links_count": 0
+}

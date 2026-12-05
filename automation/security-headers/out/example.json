@@ -1,0 +1,87 @@
+{
+  "url": "https://example.com/",
+  "status": 200,
+  "checked_at": "2026-12-05T13:28:29",
+  "score": 11,
+  "headers": {
+    "date": "Sat, 05 Dec 2026 10:28:29 GMT",
+    "content-type": "text/html; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "cloudflare",
+    "last-modified": "Tue, 01 Dec 2026 17:44:20 GMT",
+    "allow": "GET, HEAD",
+    "age": "9565",
+    "cf-cache-status": "HIT",
+    "content-encoding": "br",
+    "cf-ray": "a6525d42ce97de7c-HEL",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "checks": [
+    {
+      "name": "Content-Security-Policy",
+      "ok": false,
+      "weight": 20,
+      "value": "не найден",
+      "fix": "Включить CSP без unsafe-inline/unsafe-eval, начать с Report-Only."
+    },
+    {
+      "name": "Strict-Transport-Security",
+      "ok": false,
+      "weight": 14,
+      "value": "не найден",
+      "fix": "Добавить HSTS max-age=31536000; includeSubDomains; preload."
+    },
+    {
+      "name": "Защита от встраивания",
+      "ok": false,
+      "weight": 10,
+      "value": "не найден",
+      "fix": "Добавить X-Frame-Options: SAMEORIGIN или frame-ancestors 'self'."
+    },
+    {
+      "name": "X-Content-Type-Options",
+      "ok": false,
+      "weight": 8,
+      "value": "не найден",
+      "fix": "Добавить X-Content-Type-Options: nosniff."
+    },
+    {
+      "name": "Referrer-Policy",
+      "ok": false,
+      "weight": 8,
+      "value": "не найден",
+      "fix": "Добавить Referrer-Policy: strict-origin-when-cross-origin."
+    },
+    {
+      "name": "Permissions-Policy",
+      "ok": false,
+      "weight": 8,
+      "value": "не найден",
+      "fix": "Ограничить камеру, микрофон, геолокацию через Permissions-Policy."
+    },
+    {
+      "name": "Cross-Origin-Opener-Policy",
+      "ok": false,
+      "weight": 6,
+      "value": "не найден",
+      "fix": "Добавить Cross-Origin-Opener-Policy: same-origin."
+    },
+    {
+      "name": "Cross-Origin-Resource-Policy",
+      "ok": false,
+      "weight": 6,
+      "value": "не найден",
+      "fix": "Добавить Cross-Origin-Resource-Policy: same-origin."
+    },
+    {
+      "name": "HTTPS",
+      "ok": true,
+      "weight": 10,
+      "value": "https://example.com/",
+      "fix": "Настроить HTTPS и redirect с HTTP."
+    }
+  ],
+  "nginx": "add_header Strict-Transport-Security \"max-age=31536000; includeSubDomains; preload\" always;\nadd_header X-Content-Type-Options \"nosniff\" always;\nadd_header X-Frame-Options \"SAMEORIGIN\" always;\nadd_header Referrer-Policy \"strict-origin-when-cross-origin\" always;\nadd_header Permissions-Policy \"camera=(), microphone=(), geolocation=()\" always;\nadd_header Content-Security-Policy \"default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; script-src 'self'\" always;",
+  "apache": "Header always set Strict-Transport-Security \"max-age=31536000; includeSubDomains; preload\"\nHeader always set X-Content-Type-Options \"nosniff\"\nHeader always set X-Frame-Options \"SAMEORIGIN\"\nHeader always set Referrer-Policy \"strict-origin-when-cross-origin\"\nHeader always set Permissions-Policy \"camera=(), microphone=(), geolocation=()\"\nHeader always set Content-Security-Policy \"default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; script-src 'self'\"\n"
+}
