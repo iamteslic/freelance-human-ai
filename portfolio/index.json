@@ -15,7 +15,12 @@
       "аудит",
       "AI",
       "безопасность"
-    ]
+    ],
+    "cover": "images/case-audit.png",
+    "examples": [
+      "images/example-audit.png"
+    ],
+    "demo": "demo-audit.pdf"
   },
   {
     "id": "02-email-deliverability",
@@ -33,7 +38,12 @@
       "DKIM",
       "DMARC",
       "DNS"
-    ]
+    ],
+    "cover": "images/case-mail.png",
+    "examples": [
+      "images/example-mail.png"
+    ],
+    "demo": "demo-mail.pdf"
   },
   {
     "id": "03-accessibility-audit",
@@ -50,7 +60,12 @@
       "WCAG",
       "доступность",
       "EAA"
-    ]
+    ],
+    "cover": "images/case-access.png",
+    "examples": [
+      "images/example-access.png"
+    ],
+    "demo": "demo-access.pdf"
   },
   {
     "id": "04-python-data",
@@ -67,7 +82,12 @@
       "Python",
       "CSV",
       "Excel"
-    ]
+    ],
+    "cover": "images/case-python.png",
+    "examples": [
+      "images/example-python.png"
+    ],
+    "demo": "demo-python.pdf"
   },
   {
     "id": "05-ai-visibility",
@@ -84,7 +104,12 @@
       "AI",
       "llms.txt",
       "ChatGPT"
-    ]
+    ],
+    "cover": "images/case-ai.png",
+    "examples": [
+      "images/example-ai.png"
+    ],
+    "demo": "demo-ai.pdf"
   },
   {
     "id": "06-security-headers",
@@ -101,7 +126,12 @@
       "CSP",
       "HSTS",
       "безопасность"
-    ]
+    ],
+    "cover": "images/case-security.png",
+    "examples": [
+      "images/example-security.png"
+    ],
+    "demo": "demo-security.pdf"
   },
   {
     "id": "07-accessibility-statement",
@@ -118,7 +148,12 @@
       "WCAG",
       "EAA",
       "заявление"
-    ]
+    ],
+    "cover": "images/case-statement.png",
+    "examples": [
+      "images/example-statement.png"
+    ],
+    "demo": "demo-statement.pdf"
   },
   {
     "id": "08-hreflang",
@@ -135,7 +170,12 @@
       "hreflang",
       "SEO",
       "canonical"
-    ]
+    ],
+    "cover": "images/case-hreflang.png",
+    "examples": [
+      "images/example-hreflang.png"
+    ],
+    "demo": "demo-hreflang.pdf"
   },
   {
     "id": "09-iot-robotics",
@@ -153,7 +193,12 @@
       "Arduino",
       "MQTT",
       "роботы"
-    ]
+    ],
+    "cover": "images/case-iot.png",
+    "examples": [
+      "images/example-iot.png"
+    ],
+    "demo": "demo-iot.pdf"
   },
   {
     "id": "10-android-app",
@@ -170,7 +215,12 @@
       "Android",
       "Kotlin",
       "APK"
-    ]
+    ],
+    "cover": "images/case-android.png",
+    "examples": [
+      "images/example-android.png"
+    ],
+    "demo": "demo-android.pdf"
   },
   {
     "id": "11-linux-automation",
@@ -187,7 +237,12 @@
       "Linux",
       "bash",
       "systemd"
-    ]
+    ],
+    "cover": "images/case-linux.png",
+    "examples": [
+      "images/example-linux.png"
+    ],
+    "demo": "demo-linux.pdf"
   },
   {
     "id": "12-kompas3d",
