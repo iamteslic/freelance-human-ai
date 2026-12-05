@@ -127,9 +127,6 @@ def kompas_placeholder():
     im.save(os.path.join(OUT,"kompas_placeholder.png"),quality=95)
 if __name__=="__main__":
     case_iot(); case_android(); case_linux(); kompas_placeholder()
-    pcover("IoT и роботы","ESP32, Arduino, Raspberry Pi",["Прошивка и датчики","MQTT и Wi-Fi","Управление реле"],(8,30,28),(14,70,60),"#3DDC97","pcover-iot.png")
-    pcover("Android-приложение","Мобильная разработка",["Kotlin и Java","API и база","Сборка APK"],(18,18,40),(45,35,90),"#C4B5FF","pcover-android.png")
-    pcover("Linux-автоматизация","Bash и systemd",["Резервные копии","Деплой","Мониторинг"],(8,18,32),(20,40,70),"#6FA8FF","pcover-linux.png")
     pcover("IoT и роботы","Прошивка устройств",["ESP32 и Arduino","Датчики и реле","MQTT и Wi-Fi"],(8,30,28),(14,70,60),"#3DDC97","iot_ru.png")
     pcover("Android-приложение","Разработка под Android",["Экран и логика","API и база","Сборка APK"],(18,18,40),(45,35,90),"#C4B5FF","android_ru.png")
     pcover("Linux-автоматизация","Скрипты и сервисы",["Bash и systemd","Бэкапы и деплой","Мониторинг"],(8,18,32),(20,40,70),"#6FA8FF","linux_ru.png")

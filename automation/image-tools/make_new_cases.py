@@ -107,8 +107,4 @@ def pcover(title,sub,bullets,c1,c2,accent,out):
     im.save(os.path.join(OUT,out),quality=95)
 if __name__=="__main__":
     case_ai(); case_security(); case_statement(); case_hreflang()
-    pcover("Видимость в ИИ","Подготовка сайта",["llms.txt и robots.txt","Schema.org и FAQ","ChatGPT и Perplexity"],(12,18,40),(40,30,90),"#C4B5FF","pcover-ai.png")
-    pcover("Безопасность сайта","Заголовки безопасности",["CSP и HSTS","9 заголовков","Конфиги Nginx и Apache"],(8,20,38),(20,55,95),"#5B9DFF","pcover-security.png")
-    pcover("Доступность","Заявление по WCAG 2.2 AA",["Готовый HTML-документ","Раздел обратной связи","Порядок обжалования"],(22,18,50),(67,56,202),"#C4B5FF","pcover-statement.png")
-    pcover("Мультиязычный SEO","Проверка hreflang",["Языковые версии","Взаимные ссылки","План исправлений"],(9,20,36),(22,45,80),"#FFC65C","pcover-hreflang.png")
     print("ok")
