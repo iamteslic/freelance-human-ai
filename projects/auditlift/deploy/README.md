@@ -9,7 +9,7 @@ Three levels, from “demo in 2 minutes” to “public SaaS”.
 No account, no domain, no card.
 
 ```bash
-cd /home/iamteslic/Загрузки/bussines_idea_plan_solution/projects/auditlift
+cd /path/to/freelance-human-ai/projects/auditlift
 bash deploy/tunnel.sh
 ```
 

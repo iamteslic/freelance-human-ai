@@ -79,4 +79,4 @@ git push
 
 ## Абсолютные пути
 
-`python3 scripts/check-sensitive.py` покажет пути вида `/home/...` и `C:\...`.
+`python3 scripts/check-sensitive.py` покажет пути вида `/path/to/repo` и `C:\path\to\repo`.

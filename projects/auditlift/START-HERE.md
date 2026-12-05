@@ -13,7 +13,7 @@ Everything runs locally. No accounts, no APIs, no subscriptions, no push to GitH
 ## 1. See it work (2 minutes)
 
 ```bash
-cd "/home/iamteslic/Загрузки/bussines_idea_plan_solution/projects/auditlift"
+cd "/path/to/freelance-human-ai/projects/auditlift"
 
 # Environment check
 python3 -m auditlift doctor

@@ -4,7 +4,7 @@
 
 Корень репозитория — это и есть рабочая папка:
 
-`/home/iamteslic/Загрузки/bussines_idea_plan_solution`
+`/path/to/freelance-human-ai`
 
 Внутри больше нет вложенной копии `freelance-human-ai/` и нет отдельной рабочей папки `kwork/`. Всё лежит в одном месте и версионируется одним git-репозиторием.
 
@@ -29,7 +29,7 @@ https://github.com/iamteslic/freelance-human-ai
 ## Синхронизация
 
 ```bash
-cd /home/iamteslic/Загрузки/bussines_idea_plan_solution
+cd /path/to/freelance-human-ai
 git pull
 # изменения
 git add ...

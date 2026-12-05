@@ -43,7 +43,7 @@ Requirements: Python 3.10+, `requests`, `beautifulsoup4`, `lxml`, `matplotlib`, 
 LibreOffice (`soffice`) for PDF. All are already installed on this machine.
 
 ```bash
-cd /home/iamteslic/Загрузки/bussines_idea_plan_solution/projects/auditlift
+cd /path/to/freelance-human-ai/projects/auditlift
 
 # 1. Audit one site
 python3 -m auditlift audit https://example.com --company "Example Inc" --pages 15
