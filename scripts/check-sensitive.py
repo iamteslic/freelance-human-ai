@@ -15,6 +15,8 @@ for rel in tracked:
     if rel.endswith(('.png', '.jpg', '.jpeg', '.webp', '.gif', '.pdf')):
         continue
     p = ROOT / rel
+    if not p.exists():
+        continue
     try:
         text = p.read_text(encoding='utf-8', errors='ignore')
     except Exception:
@@ -61,6 +63,8 @@ for rel in tracked:
     if rel.endswith(('.png', '.jpg', '.jpeg', '.webp', '.gif', '.pdf')):
         continue
     p = ROOT / rel
+    if not p.exists():
+        continue
     text = p.read_text(encoding='utf-8', errors='ignore')
     for marker in markers:
         if marker in text:
@@ -73,6 +77,8 @@ for rel in tracked:
     if rel.endswith(('.png', '.jpg', '.jpeg', '.webp', '.gif', '.pdf')):
         continue
     p = ROOT / rel
+    if not p.exists():
+        continue
     text = p.read_text(encoding='utf-8', errors='ignore')
     for pat in ('BEGIN RSA PRIVATE KEY', 'BEGIN OPENSSH PRIVATE KEY'):
         if pat in text:
