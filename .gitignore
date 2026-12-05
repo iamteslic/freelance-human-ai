@@ -18,13 +18,15 @@ __pycache__/
 # Logs
 *.log
 
-# Product artifacts (not source)
-products/*/bin/
-products/*/dist/
-products/*/.cache/
-products/*/reports/
-products/*/samples/
-products/*/__pycache__/
-products/*/*.db
-products/*/*.sqlite
-products/*/*.pyc
+# Project artifacts (not source)
+projects/*/bin/
+projects/*/dist/
+projects/*/.cache/
+projects/*/reports/
+projects/*/__pycache__/
+projects/*/*.db
+projects/*/*.sqlite
+projects/*/*.pyc
+
+# Demo data with third-party sites/contacts: keep local, do not publish
+projects/*/samples/

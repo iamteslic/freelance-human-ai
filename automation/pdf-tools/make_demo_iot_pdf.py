@@ -43,5 +43,5 @@ doc.bullets([
     "Питание и нагрев компонентов",
 ], "BodyText")
 doc.p("Демонстрационный пример. Реальные данные и устройство не используются.", "TinyText")
-out=os.path.join(ROOT,"kwork","portfolio","demo-iot.pdf")
+out=os.path.join(ROOT,"portfolio","demo-iot.pdf")
 print(write_pdf(doc,out))

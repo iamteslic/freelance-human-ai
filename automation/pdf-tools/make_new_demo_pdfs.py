@@ -41,7 +41,7 @@ def make_ai():
     doc.h1("Отчёт + файлы + план")
     doc.bullets(["Оценка готовности к AI-поиску", "Проверка robots.txt и AI-краулеров", "Черновик llms.txt", "Рекомендации по schema.org и FAQ", "План внедрения по приоритетам"], "BodyText")
     doc.p("Демонстрационный пример. Оценка не гарантирует упоминания в ChatGPT или Perplexity.", "TinyText")
-    out = os.path.join(ROOT, "kwork", "portfolio", "demo-ai.pdf")
+    out = os.path.join(ROOT, "portfolio", "demo-ai.pdf")
     print(write_pdf(doc, out))
 
 
@@ -65,7 +65,7 @@ def make_security():
     doc.h1("Отчёт и готовые конфиги")
     doc.bullets(["Проверка 9 заголовков", "Оценка и приоритеты", "Конфиг Nginx", "Конфиг Apache", "План внедрения без поломки сайта"], "BodyText")
     doc.p("Перед внедрением проверьте конфиги на тестовом окружении.", "TinyText")
-    out = os.path.join(ROOT, "kwork", "portfolio", "demo-security.pdf")
+    out = os.path.join(ROOT, "portfolio", "demo-security.pdf")
     print(write_pdf(doc, out))
 
 
@@ -86,7 +86,7 @@ def make_statement():
     doc.h2("Порядок обжалования")
     doc.p("Если ответ вас не устроил, обратитесь в уполномоченный орган по вопросам доступности. Укажите название, сайт и порядок подачи жалобы.", "BodyText")
     doc.p("Демонстрационный шаблон. Не является сертификатом соответствия.", "TinyText")
-    out = os.path.join(ROOT, "kwork", "portfolio", "demo-statement.pdf")
+    out = os.path.join(ROOT, "portfolio", "demo-statement.pdf")
     print(write_pdf(doc, out))
 
 
@@ -107,7 +107,7 @@ def make_hreflang():
     doc.h1("Матрица и план исправлений")
     doc.bullets(["Проверка всех языковых версий", "Взаимные ссылки", "x-default", "Конфликты canonical", "Готовые HTML-фрагменты"], "BodyText")
     doc.p("Демонстрационный пример. Проверка без Google Search Console.", "TinyText")
-    out = os.path.join(ROOT, "kwork", "portfolio", "demo-hreflang.pdf")
+    out = os.path.join(ROOT, "portfolio", "demo-hreflang.pdf")
     print(write_pdf(doc, out))
 
 

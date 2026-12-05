@@ -70,5 +70,5 @@ doc.bullets([
     "Повторная проверка после правок",
 ], "BodyText")
 doc.p("Демонстрационный пример. Реальные данные клиента не используются. Это план работ, а не официальная сертификация.", "TinyText")
-out = os.path.join(ROOT, "kwork", "portfolio", "demo-access.pdf")
+out = os.path.join(ROOT, "portfolio", "demo-access.pdf")
 print(write_pdf(doc, out))

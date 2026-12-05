@@ -18,215 +18,44 @@
     "restore": "docs/restore.md",
     "security": "docs/security-and-privacy.md",
     "workspace": "WORKSPACE.md",
-    "products_index": "products/README.md"
+    "projects_index": "projects/README.md"
   },
   "projects": [
     {
-      "id": "01-website-audit",
-      "title": "Технический аудит сайта",
-      "status": "опубликовано",
-      "price": "1 000 ₽ / 800 ₽ нетто",
-      "term": "1–2 дня",
-      "kwork_url": "https://kwork.ru/audit/55708685/tekhnicheskiy-audit-sayta-seo-ai-vidimost-skorost-bezopasnost",
-      "path": "portfolio/01-website-audit/",
-      "card": "portfolio/01-website-audit/README.md",
-      "runbook": "portfolio/01-website-audit/runbook.md",
-      "automation": "automation/website-audit",
-      "tags": [
-        "SEO",
-        "аудит",
-        "AI",
-        "безопасность"
-      ]
+      "id": "auditlift",
+      "title": "AuditLift",
+      "path": "projects/auditlift/",
+      "description": "Технический аудит сайта: SEO, AI-видимость, скорость, безопасность, отчёты."
     },
     {
-      "id": "02-email-deliverability",
-      "title": "Настройка почты домена",
-      "status": "опубликовано",
-      "price": "1 000 ₽ / 800 ₽ нетто",
-      "term": "1 день",
-      "kwork_url": "https://kwork.ru/server-administration/55708734/nastroyu-spf-dkim-i-dmarc-dlya-domena-i-pochty",
-      "path": "portfolio/02-email-deliverability/",
-      "card": "portfolio/02-email-deliverability/README.md",
-      "runbook": "portfolio/02-email-deliverability/runbook.md",
-      "automation": "automation/email-deliverability",
-      "tags": [
-        "SPF",
-        "DKIM",
-        "DMARC",
-        "DNS"
-      ]
+      "id": "mailhealth",
+      "title": "MailHealth",
+      "path": "projects/mailhealth/",
+      "description": "Почтовая гигиена домена: SPF, DKIM, DMARC, чёрные списки."
     },
     {
-      "id": "03-accessibility-audit",
-      "title": "Аудит доступности сайта",
-      "status": "опубликовано",
-      "price": "1 500 ₽ / 1 200 ₽ нетто",
-      "term": "2 дня",
-      "kwork_url": "https://kwork.ru/usability-testing/55708762/audit-dostupnosti-sayta-po-wcag-2-2-i-zayavlenie",
-      "path": "portfolio/03-accessibility-audit/",
-      "card": "portfolio/03-accessibility-audit/README.md",
-      "runbook": "portfolio/03-accessibility-audit/runbook.md",
-      "automation": "automation/accessibility-audit",
-      "tags": [
-        "WCAG",
-        "доступность",
-        "EAA"
-      ]
+      "id": "accesscheck",
+      "title": "AccessCheck",
+      "path": "projects/accesscheck/",
+      "description": "Доступность по WCAG/EAA и заявление о доступности."
     },
     {
-      "id": "04-python-data",
-      "title": "Python-скрипт для данных",
-      "status": "портфолио, кворк не создан",
-      "price": "1 000–1 500 ₽ (план)",
-      "term": "1–2 дня",
-      "kwork_url": "",
-      "path": "portfolio/04-python-data/",
-      "card": "portfolio/04-python-data/README.md",
-      "runbook": "portfolio/04-python-data/runbook.md",
-      "automation": "automation/python-data",
-      "tags": [
-        "Python",
-        "CSV",
-        "Excel"
-      ]
+      "id": "uptimewatch",
+      "title": "UptimeWatch",
+      "path": "projects/uptimewatch/",
+      "description": "Мониторинг uptime, SSL и изменений контента."
     },
     {
-      "id": "05-ai-visibility",
-      "title": "Видимость в ИИ",
-      "status": "опубликовано",
-      "price": "1 500 ₽ / 1 200 ₽ нетто",
-      "term": "2 дня",
-      "kwork_url": "https://kwork.ru/audit/55709098/podgotovlyu-sayt-k-poisku-v-ii-llms-txt-i-chatgpt",
-      "path": "portfolio/05-ai-visibility/",
-      "card": "portfolio/05-ai-visibility/README.md",
-      "runbook": "portfolio/05-ai-visibility/runbook.md",
-      "automation": "automation/ai-visibility",
-      "tags": [
-        "AI",
-        "llms.txt",
-        "ChatGPT"
-      ]
+      "id": "leadforge",
+      "title": "LeadForge",
+      "path": "projects/leadforge/",
+      "description": "Подбор и скоринг локальных prospects."
     },
     {
-      "id": "06-security-headers",
-      "title": "Заголовки безопасности",
-      "status": "опубликовано",
-      "price": "1 500 ₽ / 1 200 ₽ нетто",
-      "term": "1 день",
-      "kwork_url": "https://kwork.ru/audit/55709215/audit-zagolovkov-bezopasnosti-sayta-csp-i-hsts",
-      "path": "portfolio/06-security-headers/",
-      "card": "portfolio/06-security-headers/README.md",
-      "runbook": "portfolio/06-security-headers/runbook.md",
-      "automation": "automation/security-headers",
-      "tags": [
-        "CSP",
-        "HSTS",
-        "безопасность"
-      ]
-    },
-    {
-      "id": "07-accessibility-statement",
-      "title": "Заявление о доступности",
-      "status": "опубликовано",
-      "price": "1 000 ₽ / 800 ₽ нетто",
-      "term": "1 день",
-      "kwork_url": "https://kwork.ru/usability-testing/55709140/sostavlyu-zayavlenie-o-dostupnosti-sayta-po-wcag-2-2",
-      "path": "portfolio/07-accessibility-statement/",
-      "card": "portfolio/07-accessibility-statement/README.md",
-      "runbook": "portfolio/07-accessibility-statement/runbook.md",
-      "automation": "automation/access-statement",
-      "tags": [
-        "WCAG",
-        "EAA",
-        "заявление"
-      ]
-    },
-    {
-      "id": "08-hreflang",
-      "title": "Hreflang для мультиязычного сайта",
-      "status": "опубликовано",
-      "price": "1 500 ₽ / 1 200 ₽ нетто",
-      "term": "2 дня",
-      "kwork_url": "https://kwork.ru/audit/55709154/nastroyu-hreflang-dlya-multiyazychnogo-sayta",
-      "path": "portfolio/08-hreflang/",
-      "card": "portfolio/08-hreflang/README.md",
-      "runbook": "portfolio/08-hreflang/runbook.md",
-      "automation": "automation/hreflang",
-      "tags": [
-        "hreflang",
-        "SEO",
-        "canonical"
-      ]
-    },
-    {
-      "id": "09-iot-robotics",
-      "title": "IoT и робототехника",
-      "status": "опубликовано в портфолио, кворк на публикации",
-      "price": "1 500 ₽ / 1 200 ₽ нетто",
-      "term": "2 дня",
-      "kwork_url": "https://kwork.ru/script-programming/55709698/programmiruyu-esp32-i-arduino-dlya-iot-i-robotov",
-      "path": "portfolio/09-iot-robotics/",
-      "card": "portfolio/09-iot-robotics/README.md",
-      "runbook": "portfolio/09-iot-robotics/runbook.md",
-      "automation": "automation/iot-robotics",
-      "tags": [
-        "ESP32",
-        "Arduino",
-        "MQTT",
-        "роботы"
-      ]
-    },
-    {
-      "id": "10-android-app",
-      "title": "Android-приложение",
-      "status": "портфолио, кворк в черновике",
-      "price": "1 500–3 000 ₽ (план)",
-      "term": "3–5 дней",
-      "kwork_url": "",
-      "path": "portfolio/10-android-app/",
-      "card": "portfolio/10-android-app/README.md",
-      "runbook": "portfolio/10-android-app/runbook.md",
-      "automation": "automation/android-app",
-      "tags": [
-        "Android",
-        "Kotlin",
-        "APK"
-      ]
-    },
-    {
-      "id": "11-linux-automation",
-      "title": "Linux-автоматизация",
-      "status": "портфолио, кворк в черновике",
-      "price": "1 000–2 000 ₽ (план)",
-      "term": "1–2 дня",
-      "kwork_url": "",
-      "path": "portfolio/11-linux-automation/",
-      "card": "portfolio/11-linux-automation/README.md",
-      "runbook": "portfolio/11-linux-automation/runbook.md",
-      "automation": "automation/linux-automation",
-      "tags": [
-        "Linux",
-        "bash",
-        "systemd"
-      ]
-    },
-    {
-      "id": "12-kompas3d",
-      "title": "КОМПАС-3D",
-      "status": "черновик, ждёт реальных примеров",
-      "price": "1 500–3 000 ₽ (план)",
-      "term": "2–3 дня",
-      "kwork_url": "",
-      "path": "portfolio/12-kompas3d/",
-      "card": "portfolio/12-kompas3d/README.md",
-      "runbook": "portfolio/12-kompas3d/runbook.md",
-      "automation": "kworks/drafts/kompas3d",
-      "tags": [
-        "КОМПАС-3D",
-        "3D",
-        "чертёж"
-      ]
+      "id": "site",
+      "title": "Sales site",
+      "path": "projects/site/",
+      "description": "Одностраничный sales-сайт."
     }
   ],
   "kworks": [
@@ -470,43 +299,5 @@
     "Демонстрационные примеры помечать как демонстрационные.",
     "Не обещать гарантий: «топ-1», «100% защита», «полная сертификация».",
     "Не обходить авторизацию, капчу и ограничения сайтов."
-  ],
-  "products": [
-    {
-      "id": "auditlift",
-      "title": "AuditLift",
-      "path": "products/auditlift/",
-      "description": "Технический аудит сайта: SEO, AI-видимость, скорость, безопасность, отчёты."
-    },
-    {
-      "id": "mailhealth",
-      "title": "MailHealth",
-      "path": "products/mailhealth/",
-      "description": "Почтовая гигиена домена: SPF, DKIM, DMARC, чёрные списки."
-    },
-    {
-      "id": "accesscheck",
-      "title": "AccessCheck",
-      "path": "products/accesscheck/",
-      "description": "Доступность по WCAG/EAA и заявление о доступности."
-    },
-    {
-      "id": "uptimewatch",
-      "title": "UptimeWatch",
-      "path": "products/uptimewatch/",
-      "description": "Мониторинг uptime, SSL и изменений контента."
-    },
-    {
-      "id": "leadforge",
-      "title": "LeadForge",
-      "path": "products/leadforge/",
-      "description": "Подбор и скоринг локальных prospects."
-    },
-    {
-      "id": "site",
-      "title": "Sales site",
-      "path": "products/site/",
-      "description": "Одностраничный sales-сайт."
-    }
   ]
 }

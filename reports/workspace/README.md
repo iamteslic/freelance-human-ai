@@ -1,5 +1,7 @@
 # IT Studio — autonomous product portfolio
 
+> Исторический снимок на 2026-12-05. Актуальная структура — в корне репозитория (`projects/`, `portfolio/`, `kworks/`).
+
 This workspace contains revenue-ready software products built and validated on this machine.
 Each product lives in its own folder under `projects/`, with its own README, tests, sales kit
 and deployment notes.
@@ -28,7 +30,7 @@ The one-page sales site is `site/index.html`; drag `site/` into Netlify Drop to 
 ## Rules of the workspace
 
 - Each project is self-contained: code, tests, docs, sales material, deployment.
-- GitHub backup: `freelance-human-ai/` in the same workspace.
+- GitHub backup: this repository.
 - No paid APIs or accounts are required to build or run an MVP.
 - Disk budget: 30 GB across the workspace.
 - Legal: public data only, respect robots.txt and rate limits, no exploitation, no spam.

@@ -37,11 +37,11 @@ bash scripts/smoke-test.sh
 4. `automation/README.md`
 5. `docs/automation.md`
 6. `WORKSPACE.md` — где репозиторий лежит локально
-7. `products/README.md` — полные движки продуктов
+7. `projects/README.md` — полные движки продуктов
 
 ## 5. Продукты
 
-В `products/` лежат исходники AuditLift, MailHealth, AccessCheck, UptimeWatch, LeadForge и sales-сайта. Бинарники, сборки, демо-базы и отчёты исключены. Если нужен конкретный sample, добавьте его вручную после проверки на персональные данные.
+В `projects/` лежат исходники AuditLift, MailHealth, AccessCheck, UptimeWatch, LeadForge и sales-сайта. Бинарники, сборки, демо-базы и отчёты исключены. Если нужен конкретный sample, добавьте его вручную после проверки на персональные данные.
 
 ## 6. Если чего-то не хватает
 

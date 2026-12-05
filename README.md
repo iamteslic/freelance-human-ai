@@ -41,7 +41,7 @@ bash scripts/smoke-test.sh
 ├── portfolio/                # карточки проектов и примеры
 ├── kworks/                   # опубликованные кворки и черновики
 ├── automation/               # пилоты, монитор, генераторы изображений
-├── products/                 # исходники полных движков
+├── projects/                 # исходники полных движков
 ├── research/                 # аудит ниш и рынка
 ├── reports/                  # снимки состояния и отчёты
 ├── templates/                # шаблоны для новых задач
@@ -80,7 +80,7 @@ bash scripts/smoke-test.sh
 | `portfolio/` | 12 карточек: аудит, почта, доступность, данные, ИИ, безопасность, заявление, hreflang, IoT, Android, Linux, КОМПАС-3D |
 | `kworks/` | 9 опубликованных кворков и черновики |
 | `automation/` | 8 рабочих проверялок, шаблоны прошивок, bash-скрипты, Android-каркас, монитор |
-| `products/` | исходники AuditLift, MailHealth, AccessCheck, UptimeWatch, LeadForge и sales-сайта |
+| `projects/` | исходники AuditLift, MailHealth, AccessCheck, UptimeWatch, LeadForge и sales-сайта |
 | `research/` | аудит ~140 запросов Kwork и рынка |
 | `reports/` | снимки аккаунта, журнал, отчёты по дням |
 

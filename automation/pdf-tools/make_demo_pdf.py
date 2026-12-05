@@ -56,5 +56,5 @@ doc.bullets([
     "Разбор отчёта в чате",
 ], "BodyText")
 doc.p("Демонстрационный пример. Реальные данные клиента не используются.", "TinyText")
-out = os.path.join(ROOT, "kwork", "portfolio", "demo-audit.pdf")
+out = os.path.join(ROOT, "portfolio", "demo-audit.pdf")
 print(write_pdf(doc, out))

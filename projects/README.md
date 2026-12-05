@@ -28,9 +28,11 @@
 - `dist/` — сборки;
 - `.cache/` — кэш;
 - `reports/` — сгенерированные отчёты;
-- `samples/` — демо-данные и базы;
+- `samples/` — демо-примеры с данными сторонних сайтов; остаются локально и не публикуются;
 - `__pycache__/`, `*.pyc`;
-- `*.db`, `*.sqlite`.
+- `*.db`, `*.sqlite`, `*.log`.
+
+Почему `samples/` не в GitHub: в них могут быть телефоны, email и адреса реальных организаций. Для публичного репозитория это лишний риск. Примеры работ для портфолио лежат в `portfolio/`.
 
 Если для задачи нужен конкретный sample, его можно добавить вручную, проверив на отсутствие персональных данных.
 
@@ -41,7 +43,7 @@
 Пример для AuditLift:
 
 ```bash
-cd products/auditlift
+cd projects/auditlift
 python3 -m pip install -r requirements.txt
 python3 -m auditlift doctor
 python3 -m auditlift audit https://example.com --pages 1 --company "Demo Client"
