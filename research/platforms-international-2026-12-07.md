@@ -204,6 +204,18 @@
 4. **После платёжного плеча:** тестировать PeoplePerHour, Guru, Workana, Freelancermap, Braintrust. Начать с 1–2 площадок, не распыляться.
 5. **Не делать:** VPN-маскировку резидентства, чужие аккаунты, crypto-схемы «в обход», работу через родственников за рубежом без оформления.
 
+## Ссылки
+
+- Upwork suspension: https://support.upwork.com/hc/en-us/sections/6506947584787-Ceasing-Operations-in-Russia-and-Belarus
+- Fiverr suspension: https://community.fiverr.com/public/forum/boards/from-the-fiverr-team-cd2/posts/277420-fiverr-suspends-business-in-russia
+- Freelancer.com restricted countries: https://www.freelancer.com/support/general/restrictions-in-some-countries
+- Freelancer.com Russia: https://www.freelancer.com/support/freelancer/general/in-relation-to-recent-events-in-eastern-europe
+- PeoplePerHour withdrawal: https://support.peopleperhour.com/hc/en-us/articles/205218447
+- Guru withdrawal: https://guru.com/how-it-works-freelancer
+- Workana withdrawal: https://help.workana.com/hc/en-us/articles/360041937573
+- Freelancermap registration: https://www.freelancermap.com/registration
+- Braintrust terms: https://usebraintrust.com/terms
+
 ## Ограничения
 
 - Публичные правила меняются; перед регистрацией проверяйте актуальные terms и payout-методы.

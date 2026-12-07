@@ -125,6 +125,20 @@
 - 259-ФЗ «О цифровых финансовых активах» — ст. 14 (ограничение приёма цифровой валюты).
 - 173-ФЗ «О валютном регулировании и валютном контроле» — счета/отчётность.
 - НПД: 6% с организаций, лимит 2,4 млн ₽.
-- Solar Staff, Gtpaid, Moneyport, 4dev, Arbonum — публичные тарифы и help-центры.
-- Payoneer: прекратил обслуживание клиентов из России (отчётность 2022–2026).
-- Wise/PayPal: не обслуживают резидентов РФ.
+- Solar Staff: https://solarstaff.ru/pricing
+- Gtpaid (Т-Банк): https://tbank.ru/business/account/it-companies/ved
+- Moneyport: https://moneyport.co/
+- 4dev: https://4dev.com/ru/contractors
+- Arbonum: https://arbonum.ru
+- Deel: https://help.letsdeel.com/hc/en-gb/articles/30874539492753
+- Payoneer: прекратил обслуживание клиентов из России (отчётность 2022–2026): https://investor.payoneer.com/
+- Wise: https://wise.com/ru/help/articles/1BiZug47g2xLksV6BoaO4I/
+- PayPal: https://www.paypal.com/ru/legalhub/paypal/upcoming-policies-full
+- Upwork: https://support.upwork.com/hc/en-us/sections/6506947584787-Ceasing-Operations-in-Russia-and-Belarus
+- Fiverr: https://community.fiverr.com/public/forum/boards/from-the-fiverr-team-cd2/posts/277420-fiverr-suspends-business-in-russia
+- Freelancer.com: https://www.freelancer.com/support/general/restrictions-in-some-countries
+- Freelancer.com (РФ): https://www.freelancer.com/support/freelancer/general/in-relation-to-recent-events-in-eastern-europe
+- Workana: https://help.workana.com/hc/en-us/articles/360041937573
+- PeoplePerHour: https://support.peopleperhour.com/hc/en-us/articles/205218447
+- Guru: https://guru.com/how-it-works-freelancer
+- Braintrust: https://usebraintrust.com/terms
