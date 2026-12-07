@@ -117,6 +117,7 @@ git clone https://github.com/iamteslic/freelance-human-ai.git
 | Файл | О чём |
 |---|---|
 | `docs/living-repo.md` | как пополнять репозиторий после каждой задачи |
+| `docs/platforms-and-payments.md` | площадки РФ/мира и платёжные маршруты |
 | `docs/how-to-use.md` | как пользоваться репозиторием |
 | `docs/human-ai-workflow.md` | человек + AI-агент |
 | `docs/automation.md` | установка и команды |

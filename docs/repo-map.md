@@ -89,6 +89,7 @@
 | Файл | О чём |
 |---|---|
 | `living-repo.md` | правило пополнения репозитория после каждой задачи |
+| `platforms-and-payments.md` | площадки и платёжные маршруты |
 | `how-to-use.md` | как пользоваться |
 | `human-ai-workflow.md` | человек + AI |
 | `automation.md` | команды |
