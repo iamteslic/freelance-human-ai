@@ -35,7 +35,8 @@
     "quality_checklist": "docs/quality-checklist.md",
     "living_repo": "docs/living-repo.md",
     "index_schema": "docs/index-schema.md",
-    "platform_strategy_final": "docs/platform-strategy-final.md"
+    "platform_strategy_final": "docs/platform-strategy-final.md",
+    "agent_assisted_workflow": "docs/agent-assisted-workflow.md"
   },
   "projects": [
     {

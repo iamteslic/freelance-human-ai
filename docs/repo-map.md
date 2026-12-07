@@ -90,6 +90,7 @@
 |---|---|
 | `living-repo.md` | правило пополнения репозитория после каждой задачи |
 | `platform-strategy-final.md` | итоговая стратегия площадок и платежей |
+| `agent-assisted-workflow.md` | регистрация с агентом |
 | `how-to-use.md` | как пользоваться |
 | `human-ai-workflow.md` | человек + AI |
 | `automation.md` | команды |
