@@ -5,7 +5,7 @@
 1. Где мы можем разместить профиль и получать заказы.
 2. Как легально получить деньги, если заказ иностранный.
 
-Полные исследования: `research/platforms-russia-2026-12-07.md`, `research/platforms-international-2026-12-07.md`, `research/payments-cross-border-2026-12-07.md`.
+Полные исследования: `research/platforms-russia-2026-12-07.md`, `research/platforms-international-2026-12-07.md`, `research/payments-cross-border-2026-12-07.md`, `research/country-matrix-2026-12-07.md`.
 
 ## 1. Российские площадки
 
