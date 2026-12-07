@@ -31,6 +31,7 @@ for rel in tracked:
         allowed = (
             low.endswith('.example') or low.endswith('example.com') or low.endswith('example.org')
             or low.endswith('example.net') or low == 'git@github.com'
+            or low in ('support@freelancermap.com', 'support@freelancermap.de', 'help@easystaff.io')
         )
         if not allowed:
             issues.append((rel, 'email', email))
