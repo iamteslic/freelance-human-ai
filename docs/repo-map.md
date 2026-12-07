@@ -90,6 +90,7 @@
 |---|---|
 | `living-repo.md` | правило пополнения репозитория после каждой задачи |
 | `platforms-and-payments.md` | площадки и платёжные маршруты |
+| `platform-onboarding.md` | онбординг новой площадки |
 | `how-to-use.md` | как пользоваться |
 | `human-ai-workflow.md` | человек + AI |
 | `automation.md` | команды |

@@ -35,7 +35,8 @@
     "quality_checklist": "docs/quality-checklist.md",
     "living_repo": "docs/living-repo.md",
     "index_schema": "docs/index-schema.md",
-    "platforms_and_payments": "docs/platforms-and-payments.md"
+    "platforms_and_payments": "docs/platforms-and-payments.md",
+    "platform_onboarding": "docs/platform-onboarding.md"
   },
   "projects": [
     {
