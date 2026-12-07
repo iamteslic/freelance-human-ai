@@ -123,6 +123,7 @@ git clone https://github.com/iamteslic/freelance-human-ai.git
 | `docs/payment-strategy.md` | стратегия легальных иностранных платежей |
 | `docs/payment-intermediaries.md` | посредники и их комиссии |
 | `docs/platform-payment-flows.md` | как устроены выплаты на зарубежных биржах |
+| `docs/platform-payment-pairs.md` | рабочие связки биржа + вывод |
 | `docs/how-to-use.md` | как пользоваться репозиторием |
 | `docs/human-ai-workflow.md` | человек + AI-агент |
 | `docs/automation.md` | установка и команды |

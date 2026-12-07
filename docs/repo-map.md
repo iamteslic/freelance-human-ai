@@ -95,6 +95,7 @@
 | `payment-strategy.md` | стратегия платежей |
 | `payment-intermediaries.md` | посредники и комиссии |
 | `platform-payment-flows.md` | потоки денег на зарубежных биржах |
+| `platform-payment-pairs.md` | связки биржа + вывод |
 | `how-to-use.md` | как пользоваться |
 | `human-ai-workflow.md` | человек + AI |
 | `automation.md` | команды |

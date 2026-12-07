@@ -40,7 +40,8 @@
     "international_first_order": "docs/international-first-order.md",
     "payment_strategy": "docs/payment-strategy.md",
     "payment_intermediaries": "docs/payment-intermediaries.md",
-    "platform_payment_flows": "docs/platform-payment-flows.md"
+    "platform_payment_flows": "docs/platform-payment-flows.md",
+    "platform_payment_pairs": "docs/platform-payment-pairs.md"
   },
   "projects": [
     {
