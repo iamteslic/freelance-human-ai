@@ -37,7 +37,8 @@
     "index_schema": "docs/index-schema.md",
     "platforms_and_payments": "docs/platforms-and-payments.md",
     "platform_onboarding": "docs/platform-onboarding.md",
-    "international_first_order": "docs/international-first-order.md"
+    "international_first_order": "docs/international-first-order.md",
+    "payment_strategy": "docs/payment-strategy.md"
   },
   "projects": [
     {
