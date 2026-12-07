@@ -96,6 +96,8 @@ git clone https://github.com/iamteslic/freelance-human-ai.git
 - `docs/expansion-playbook.md` — как добавлять новые направления.
 - `docs/agent-handoff.md` — как передать задачу новому агенту.
 - `docs/living-repo.md` — как пополнять репозиторий после каждой задачи.
-- `docs/platform-strategy-final.md` — итоговая стратегия площадок для разработчика + EasyStaff.
+- `docs/platform-strategy-final.md` — итоговая стратегия: фокус на EasyStaff Connect.
+- `docs/easystaff-connect.md` — как устроены категории, профиль, отклики и комиссии.
+- `reports/platform-analysis-2026.md` — полный разбор всех площадок и направлений.
 - `docs/quality-checklist.md` — чек-листы до и после сдачи.
 - `docs/troubleshooting.md` — если что-то не работает.

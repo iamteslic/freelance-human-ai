@@ -31,6 +31,7 @@
 - «КОМПАС-3D» → `portfolio/12-kompas3d/runbook.md` и `kworks/drafts/kompas3d/checklist.md` (нужны реальные примеры).
 - «Новая площадка/страна/иностранный заказ» → `docs/platform-strategy-final.md`.
 - «Регистрация на площадке» → `docs/agent-assisted-workflow.md` и `reports/platform-tracker.md`.
+- «EasyStaff / EasyStaff Connect» → `docs/easystaff-connect.md` и `docs/platform-strategy-final.md`.
 
 ## 3. Выполнение
 

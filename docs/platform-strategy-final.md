@@ -1,96 +1,36 @@
-# Итоговая стратегия: площадки для разработчика + EasyStaff
+# Итоговая стратегия: фокус на EasyStaff Connect
 
 Дата: 2026-12-07.
 
 ## Решение
 
-Freelancermap исключён: регистрация не активируется, письма не приходят, площадка не даёт предсказуемого старта.
+Активный фокус — **EasyStaff Connect**. Остальные направления рассмотрены и отложены.
 
 Рабочая схема:
 
 ```text
 EasyStaff Connect (эскроу) ──────────────► выплата на карту РФ
-Jobbers.io / Hubstaff Talent (клиент) ───► EasyStaff Invoice ──► карта РФ
+Прямой клиент ───► EasyStaff Invoice ────► карта РФ
 ```
 
-Три площадки на старт:
+Почему EasyStaff Connect:
 
-1. **EasyStaff Connect** — маркетплейс с эскроу и выплатами EasyStaff. Регистрация из РФ, Gmail/Google, без VPN.
-2. **Jobbers.io** — международная биржа прямых заказов. 0% комиссии, клиент платит напрямую, есть разделы «Systems and electronics», «Mobile development», «Web development», страницы по России.
-3. **Hubstaff Talent** — бесплатный международный каталог/борд. 0% комиссии, клиент выходит напрямую, оплата через EasyStaff Invoice.
+- это единственная площадка, где маркетплейс, эскроу и выплаты на РФ сходятся в одном сервисе;
+- регистрация из РФ, Gmail/Google, без VPN;
+- 40+ направлений, включая Development & IT;
+- бесплатная регистрация и отсутствие абонплаты;
+- комиссии только с входящего платежа и вывода.
 
-Почему так:
+Что отложено:
 
-- Профиль — разработчик: Python-скрипты, ESP32/Arduino/Raspberry Pi, Android/Kotlin, Linux-автоматизация. Поэтому нужны площадки с категориями разработки и электроники, а не дизайна.
-- Крупные developer-сети (Arc.dev, Gun.io, Lemon.io, Toptal, Braintrust) либо прямо исключают РФ, либо не платят на российские реквизиты. Их нельзя рекомендовать как основной канал.
-- Jobbers и Hubstaff не держат деньги: клиент платит напрямую, а EasyStaff Invoice принимает платёж и выводит рубли.
-- EasyStaff Connect даёт эскроу там, где клиент не хочет платить напрямую.
+- **Jobbers.io** — 0% комиссии и direct-pay, но отклики за кредиты и нет эскроу.
+- **Hubstaff Talent** — 0%, но мало заказов и US-компания.
+- **Remote OK / We Work Remotely / Remotive / Wellfound / LinkedIn** — источники прямых клиентов, не биржи с эскроу.
 
-## Выбор площадок для разработчика (2026)
+Полный разбор всех направлений: [reports/platform-analysis-2026.md](../reports/platform-analysis-2026.md).
+Практический гид по Connect: [docs/easystaff-connect.md](easystaff-connect.md).
 
-### 1. EasyStaff Connect
-
-- URL: https://connect.easystaff.io/
-- Тип: маркетплейс с эскроу.
-- Регистрация: РФ, Gmail/Google, без VPN.
-- Комиссия исполнителя: от 1,5% + 0,5 EUR/USD, зависит от способа оплаты и вывода.
-- Заказчик платит 3% в DAO Benefit Fund.
-- Оплата: карта РФ, банк, USDT и другие методы.
-- Подходит: Python, Android, Linux, IoT/embedded, аудит, автоматизация.
-- Старт: создать профиль, заполнить категории IT/developers, добавить 3 кейса, откликаться на задачи.
-
-### 2. Jobbers.io
-
-- URL: https://www.jobbers.io/
-- Тип: международная биржа прямых заказов, без эскроу.
-- Регистрация: бесплатная, Gmail, страна Россия.
-- Комиссия: 0% с заработка; отправка откликов — платные кредиты (connects), профиль и просмотр вакансий бесплатны.
-- Оплата: клиент платит напрямую; удобно через EasyStaff Invoice.
-- Категории: Systems and electronics, Mobile development, Web development, Python, computer assistance.
-- Подходит: ESP32/Arduino/Raspberry Pi, Android, Python, Linux, автоматизация.
-- Риск: нет эскроу; брать предоплату/этапы; проверять клиента.
-- Доступ: сайт за Cloudflare, может требовать обычный браузер; страницы по России и русские профили есть.
-- Старт: профиль → 5–10 точечных откликов, не покупать кредиты заранее.
-
-### 3. Hubstaff Talent
-
-- URL: https://hubstafftalent.net/
-- Тип: бесплатный каталог/борд, без эскроу.
-- Регистрация: бесплатная, Gmail.
-- Комиссия: 0%.
-- Оплата: клиент платит напрямую; EasyStaff Invoice.
-- Категории: Development, Database & IT, mobile/web/software.
-- Подходит: Python, Android, Linux, автоматизация, аудит.
-- Риск: меньше заказов, чем на биржах; нет защиты сделки.
-- Доступ: Hubstaff — US-компания. Если регистрация или доступ из РФ блокируется, не обходить ограничение, а заменить площадку на Remote OK / We Work Remotely.
-- Старт: заполнить профиль, выставить услуги, искать Development/IT, писать напрямую.
-
-### Почему не остальные
-
-| Площадка | Причина |
-|---|---|
-| Freelancermap | регистрация не активируется, письма не приходят |
-| Upwork, Fiverr, Freelancer.com | закрыты для РФ |
-| Arc.dev | terms запрещают резидентов санкционных регионов; РФ под санкциями США |
-| Gun.io | US-компания, санкционные ограничения и платёжные рельсы; РФ блокируется на верификации |
-| Lemon.io | прямо исключает РФ |
-| Toptal | регистрация возможна, но выплаты на РФ не работают |
-| Braintrust | payout через Stripe/Wise, РФ не поддерживается; обход платежей запрещён |
-| Guru | РФ не поддерживается |
-| PeoplePerHour | оплата только через платформу, payout name match |
-| Workana | только PayPal/Payoneer, РФ недоступны |
-| Codeable | только WordPress, PayPal/Wise |
-| 99designs | Hyperwallet, дизайн |
-
-### Что это значит
-
-Это не «одна площадка». Это три разных канала:
-
-- **EasyStaff Connect** — где есть эскроу и нативные выплаты.
-- **Jobbers.io** — где можно найти международного клиента и договориться напрямую.
-- **Hubstaff Talent** — где можно бесплатно разместить профиль и получать прямые обращения.
-
-Основные деньги всё равно приходят от **прямых клиентов + EasyStaff Invoice**. Площадки нужны, чтобы этих клиентов найти.
+Freelancermap исключён: регистрация не активируется, письма не приходят.
 
 ## Что подготовить до регистрации
 
@@ -105,9 +45,9 @@ Jobbers.io / Hubstaff Talent (клиент) ───► EasyStaff Invoice ─�
 
 Пароли, коды и паспортные данные в репозиторий не попадают.
 
-## История: Freelancermap
+## История анализа
 
-Ниже сохранён разбор Freelancermap как исторический материал. В активной стратегии он не используется.
+Ниже сохранены разборы Freelancermap и других площадок как исторический материал. В активной стратегии они не используются. Тарифы и условия в исторических разделах могут быть устаревшими: актуальные — в [docs/easystaff-connect.md](easystaff-connect.md). Полный сводный отчёт — [reports/platform-analysis-2026.md](../reports/platform-analysis-2026.md).
 
 ## Как устроены Freelancermap и EasyStaff
 
@@ -445,42 +385,42 @@ VPN и страна:
 
 ## План старта
 
-1. Зарегистрировать **EasyStaff Invoice**, пройти KYC — это платёжный слой для всех прямых клиентов.
-2. Зарегистрировать **EasyStaff Connect** через Gmail/Google, заполнить профиль, добавить 3 кейса: Python-скрипт, ESP32/MQTT, Android-приложение.
-3. Зарегистрировать **Jobbers.io**: страна Россия, Gmail, бесплатный профиль. Не покупать кредиты, пока профиль не заполнен.
-4. Зарегистрировать **Hubstaff Talent**: бесплатный профиль, категории Development / Database & IT.
-5. Откликнуться на 5–10 задач на каждой площадке, где есть релевантные проекты.
-6. Первому клиенту выставить инвойс через EasyStaff Invoice; предоплата 30–50% или этапы.
-7. Получить рубли на карту РФ, оплатить НПД 6%.
-8. Записать результат в `reports/journal.md`, обновить `reports/platform-tracker.md`.
+1. Зарегистрировать **EasyStaff Invoice**, пройти KYC — это платёжный слой.
+2. Зарегистрировать **EasyStaff Connect**: https://connect.easystaff.io/signup, роль **I’m a Freelancer**, подтвердить Gmail.
+3. Заполнить приватный профиль: реальные данные, телефон, адрес.
+4. Настроить публичный профиль: `Development & IT`, описание, навыки, персональная ссылка, валюта EUR/USD.
+5. Добавить 3 кейса: Python-скрипт, ESP32/MQTT, Android-приложение.
+6. Добавить 3 услуги: Python-автоматизация, ESP32/Arduino, Android/Linux.
+7. Пройти верификацию: документ + селфи, до 24 часов в рабочие дни.
+8. Добавить способ вывода: `Settings → Payout details`.
+9. Откликнуться на 5–10 задач в `Development & IT`.
+10. Первую задачу провести через эскроу: Accept → работа → Upload the result → Send to customer → клиент Accept.
+11. Вывести деньги, оплатить НПД 6%.
+12. Записать результат в `reports/journal.md`, обновить `reports/platform-tracker.md`.
 
 ## Ограничения
 
-- Jobbers и Hubstaff — не escrow: оплата и договор с клиентом на вас. Нужна предоплата или этапы.
-- Jobbers берёт 0% с заработка, но отправка откликов — платные кредиты. Это не «полностью бесплатно» для активного поиска.
-- Hubstaff Talent — каталог/борд, заказов может быть меньше, чем на биржах.
 - EasyStaff Connect — молодая площадка, задач меньше, чем на крупных биржах.
-- EasyStaff берёт комиссию с транзакции; лимиты и способы вывода уточнять в поддержке.
+- Верификация обязательна для выплат.
+- Договор Connect — с SKILBIL LP, не с российским юрлицом.
+- Комиссия входящего платежа: 3% банк, 6,25% EUR карта/PayPal, 7,25% USD карта, 8,25% USD PayPal.
+- Вывод: карта 1,5% + 0,5; SEPA 0%; SWIFT 15; USDT 2%.
+- Лимит 5 000 EUR/USD за платёж.
+- Полного публичного списка 40+ категорий нет — видно в форме профиля.
+- Нет гарантии заказов: профиль и отклики не равны продажам.
 - Это не юридическая консультация.
 
 ## Источники
 
+- Практический гид: `docs/easystaff-connect.md`
+- Полный анализ: `reports/platform-analysis-2026.md`
 - EasyStaff Connect: https://easystaff.io/connect
-- EasyStaff Connect (кабинет): https://connect.easystaff.io/
-- EasyStaff Invoice: https://easystaff.io/invoice
-- EasyStaff withdrawal: https://easystaff.io/help-center/withdrawal-of-funds-from-the-platform
-- EasyStaff available platforms: https://easystaff.io/help-center/possibilities-of-output-from-stocks
-- Jobbers: https://www.jobbers.io/
-- Jobbers Russia: https://www.jobbers.io/russia
-- Hubstaff Talent: https://hubstafftalent.net/
-- Arc.dev terms: https://arc.dev/terms
-- Gun.io: https://gun.io/find-work/
-- Lemon.io: https://lemon.io/
-- Braintrust terms: https://www.usebraintrust.com/terms
-- PeoplePerHour withdrawal: https://support.peopleperhour.com/hc/en-us/articles/205218447
-- PeoplePerHour fees: https://support.peopleperhour.com/hc/en-us/articles/205218337
-- Guru pricing: https://www.guru.com/pricing-freelancer/
-- Workana withdrawal: https://help.workana.com/hc/en-us/articles/360041937573
-- Braintrust payout: https://support.usebraintrust.com/hc/en-us/articles/41239692662807
-- 99designs payments: https://support.99designs.com/hc/en-us/articles/204108829
-- Codeable fees: https://help.codeable.io/en/?q=payment
+- EasyStaff Connect для фрилансеров: https://easystaff.io/connect/for-freelancers
+- Регистрация: https://connect.easystaff.io/signup
+- Help Center: https://easystaff.io/help-center/connect
+- Как начать: https://easystaff.io/help-center/how-to-start
+- Публичный профиль: https://easystaff.io/help-center/public-profile
+- Как получить оплату: https://easystaff.io/help-center/how-to-get-paid
+- Вывод: https://easystaff.io/help-center/withdrawals-connect
+- Правила и комиссии: https://easystaff.io/help-center/rules-and-terms-connect
+- Договор: https://easystaff.io/terms-and-conditions-for-freelancer-connect

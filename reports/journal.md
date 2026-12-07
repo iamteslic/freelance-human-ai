@@ -101,3 +101,12 @@
 - Выбраны три канала: EasyStaff Connect (эскроу + выплаты), Jobbers.io (0% комиссии, direct-pay, категории Systems and electronics / Mobile / Web), Hubstaff Talent (бесплатный каталог, direct-pay).
 - Jobbers: профиль бесплатный, но отклики за кредиты; нет эскроу. Hubstaff: 0% комиссии, нет эскроу; US-компания, при блокировке не обходить.
 - Обновлены `docs/platform-strategy-final.md`, `docs/agent-assisted-workflow.md`, `reports/platform-tracker.md`, `README.md`, `START-HERE.md`, `docs/README.md`.
+
+## 2026-12-07 — фокус на EasyStaff Connect
+
+- Все рассмотренные направления сведены в `reports/platform-analysis-2026.md`: российские биржи, зарубежные общие, developer-сети, дизайн, тексты, стоки, bounties, job boards, платёжные посредники.
+- Решение: не распыляться; активный канал — EasyStaff Connect + EasyStaff Invoice.
+- Создан `docs/easystaff-connect.md`: категории, регистрация, публикация профиля, верификация, портфолио, услуги, отклики, эскроу, комиссии, лимиты, вывод, риски.
+- Ключевые факты: регистрация бесплатная, абонплаты нет; входящий платёж 3% банк / 6,25% EUR карта/PayPal / 7,25% USD карта / 8,25% USD PayPal; вывод карта 1,5% + 0,5, SEPA 0%, SWIFT 15, USDT 2%; лимит 5000 EUR/USD за платёж.
+- Важный нюанс: договор Connect — с SKILBIL LP, не с российским юрлицом; налоги платит исполнитель.
+- Обновлены `docs/platform-strategy-final.md`, `docs/agent-assisted-workflow.md`, `reports/platform-tracker.md`, `README.md`, `START-HERE.md`, `docs/README.md`, `docs/repo-map.md`, `AGENTS.md`, `ai-manifest.json`.

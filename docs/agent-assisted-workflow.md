@@ -41,16 +41,21 @@
 
 ## Стартовый набор площадок
 
-1. **EasyStaff Connect** — нативный маркетплейс с эскроу и выплатами.
-2. **Jobbers.io** — международная биржа прямых заказов, 0% комиссии, оплата через EasyStaff Invoice.
-3. **Hubstaff Talent** — бесплатный международный каталог/борд, клиент платит напрямую.
+Сейчас активный фокус — только **EasyStaff Connect**:
 
-Дополнительно, когда появится время:
+1. **EasyStaff Invoice** — регистрация, KYC, способ вывода.
+2. **EasyStaff Connect** — профиль, категория Development & IT, 3 кейса, 3 услуги.
+3. **EasyStaff Connect: отклики** — 5–10 задач, без распыления на другие биржи.
 
-4. **Remote OK / We Work Remotely / Remotive** — remote-контракты.
-5. **LinkedIn Services / Reddit r/forhire** — прямые клиенты.
+Подробный гид: `docs/easystaff-connect.md`.
 
-Не начинайте сразу с 10 площадок. Сначала 2–3, потом расширяйте.
+Отложено до первых результатов:
+
+- Jobbers.io, Hubstaff Talent;
+- Remote OK / We Work Remotely / Remotive;
+- LinkedIn Services / Reddit r/forhire.
+
+Не начинайте сразу с 10 площадок. Сначала один канал, потом расширяйте.
 
 ## Данные для профиля
 

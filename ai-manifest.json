@@ -36,7 +36,9 @@
     "living_repo": "docs/living-repo.md",
     "index_schema": "docs/index-schema.md",
     "platform_strategy_final": "docs/platform-strategy-final.md",
-    "agent_assisted_workflow": "docs/agent-assisted-workflow.md"
+    "agent_assisted_workflow": "docs/agent-assisted-workflow.md",
+    "easystaff_connect": "docs/easystaff-connect.md",
+    "platform_analysis_2026": "reports/platform-analysis-2026.md"
   },
   "projects": [
     {

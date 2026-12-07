@@ -82,6 +82,8 @@
 - `research/market.md` — рынок и стратегия.
 - `reports/account-state.md` — снимок аккаунта (не живые данные).
 - `reports/journal.md` — журнал.
+- `reports/platform-analysis-2026.md` — итоги анализа площадок.
+- `reports/platform-tracker.md` — трекер площадок без паролей.
 - `reports/day-*.md` — отчёты по этапам.
 
 ## docs/
@@ -89,7 +91,8 @@
 | Файл | О чём |
 |---|---|
 | `living-repo.md` | правило пополнения репозитория после каждой задачи |
-| `platform-strategy-final.md` | итоговая стратегия площадок и платежей |
+| `platform-strategy-final.md` | итоговая стратегия: EasyStaff Connect |
+| `easystaff-connect.md` | практический гид по EasyStaff Connect |
 | `agent-assisted-workflow.md` | регистрация с агентом |
 | `how-to-use.md` | как пользоваться |
 | `human-ai-workflow.md` | человек + AI |
