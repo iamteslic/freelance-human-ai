@@ -36,7 +36,8 @@
     "living_repo": "docs/living-repo.md",
     "index_schema": "docs/index-schema.md",
     "platforms_and_payments": "docs/platforms-and-payments.md",
-    "platform_onboarding": "docs/platform-onboarding.md"
+    "platform_onboarding": "docs/platform-onboarding.md",
+    "international_first_order": "docs/international-first-order.md"
   },
   "projects": [
     {
