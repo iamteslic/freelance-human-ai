@@ -53,7 +53,7 @@ https://github.com/iamteslic/freelance-human-ai
 | `kworks/` | опубликованные кворки, тексты, чек-листы, черновики |
 | `automation/` | проверялки, шаблоны, монитор, генераторы |
 | `projects/` | исходники продуктов AuditLift, MailHealth, AccessCheck, UptimeWatch, LeadForge и sales-сайта |
-| `research/` | аудит ниш и рынка |
+| `research/` | аудит ниш, рынка, площадок и платежей |
 | `reports/` | снимки аккаунта, журнал, отчёты |
 | `docs/` | playbook по Kwork, GitHub, портфолио, исследованиям, расширению |
 | `templates/` | шаблоны для новых карточек |

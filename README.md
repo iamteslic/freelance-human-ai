@@ -89,7 +89,7 @@ git clone https://github.com/iamteslic/freelance-human-ai.git
 | `kworks/` | 9 кворков и черновики |
 | `automation/` | 8 проверялок, шаблоны прошивок, bash-скрипты, Android-каркас, монитор |
 | `projects/` | исходники AuditLift, MailHealth, AccessCheck, UptimeWatch, LeadForge и sales-сайта |
-| `research/` | аудит запросов Kwork и рынка |
+| `research/` | аудит ниш, рынка, зарубежных площадок и платежей |
 | `reports/` | снимки аккаунта, журнал, отчёты по дням |
 | `docs/` | Kwork, GitHub, портфолио, исследования, расширение, troubleshooting |
 
