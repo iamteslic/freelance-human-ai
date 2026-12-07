@@ -27,7 +27,7 @@ Python-автоматизацию, Android/Linux-заготовки и друг�
 - Открой portfolio/<slug>/README.md и portfolio/<slug>/runbook.md.
 - Если для задачи есть автоматизация, используй automation/<tool>/.
 - Если автоматизации нет, работай по runbook вручную.
-- Если задача про новую площадку, страну или иностранный заказ — сначала прочитай docs/platforms-and-payments.md, docs/platform-onboarding.md, docs/international-first-order.md и docs/payment-strategy.md.
+- Если задача про новую площадку, страну или иностранный заказ — сначала прочитай docs/platforms-and-payments.md, docs/platform-onboarding.md, docs/international-first-order.md, docs/payment-strategy.md и docs/payment-intermediaries.md.
 
 Как выполнять:
 1. Проверь входные данные. Если чего-то не хватает — задай человеку конкретный вопрос.

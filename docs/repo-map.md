@@ -93,6 +93,7 @@
 | `platform-onboarding.md` | онбординг новой площадки |
 | `international-first-order.md` | первый иностранный заказ |
 | `payment-strategy.md` | стратегия платежей |
+| `payment-intermediaries.md` | посредники и комиссии |
 | `how-to-use.md` | как пользоваться |
 | `human-ai-workflow.md` | человек + AI |
 | `automation.md` | команды |

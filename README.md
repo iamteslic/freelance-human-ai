@@ -121,6 +121,7 @@ git clone https://github.com/iamteslic/freelance-human-ai.git
 | `docs/platform-onboarding.md` | как добавить новую площадку |
 | `docs/international-first-order.md` | первый иностранный заказ |
 | `docs/payment-strategy.md` | стратегия легальных иностранных платежей |
+| `docs/payment-intermediaries.md` | посредники и их комиссии |
 | `docs/how-to-use.md` | как пользоваться репозиторием |
 | `docs/human-ai-workflow.md` | человек + AI-агент |
 | `docs/automation.md` | установка и команды |
