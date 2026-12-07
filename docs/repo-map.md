@@ -94,6 +94,7 @@
 | `international-first-order.md` | первый иностранный заказ |
 | `payment-strategy.md` | стратегия платежей |
 | `payment-intermediaries.md` | посредники и комиссии |
+| `platform-payment-flows.md` | потоки денег на зарубежных биржах |
 | `how-to-use.md` | как пользоваться |
 | `human-ai-workflow.md` | человек + AI |
 | `automation.md` | команды |

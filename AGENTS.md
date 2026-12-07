@@ -29,7 +29,7 @@
 - «Android» → `portfolio/10-android-app/runbook.md` (черновик).
 - «Linux» → `portfolio/11-linux-automation/runbook.md` (черновик).
 - «КОМПАС-3D» → `portfolio/12-kompas3d/runbook.md` и `kworks/drafts/kompas3d/checklist.md` (нужны реальные примеры).
-- «Новая площадка/страна/иностранный заказ» → `docs/platforms-and-payments.md`, `docs/platform-onboarding.md`, `docs/international-first-order.md`, `docs/payment-strategy.md`, `docs/payment-intermediaries.md`, затем `research/platforms-*.md` и `research/payments-cross-border-*.md`.
+- «Новая площадка/страна/иностранный заказ» → `docs/platforms-and-payments.md`, `docs/platform-onboarding.md`, `docs/international-first-order.md`, `docs/payment-strategy.md`, `docs/payment-intermediaries.md`, `docs/platform-payment-flows.md`, затем `research/platforms-*.md` и `research/payments-cross-border-*.md`.
 
 ## 3. Выполнение
 
