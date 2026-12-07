@@ -3,7 +3,7 @@
 | Файл | О чём |
 |---|---|
 | `living-repo.md` | почему репозиторий обязан пополняться после каждой задачи |
-| `platform-strategy-final.md` | итоговая стратегия Freelancermap + EasyStaff |
+| `platform-strategy-final.md` | итоговая стратегия площадок для разработчика + EasyStaff |
 | `agent-assisted-workflow.md` | регистрация и работа с площадками при участии агента |
 | `how-to-use.md` | как пользоваться репозиторием |
 | `human-ai-workflow.md` | как работать человеку и AI-агенту |

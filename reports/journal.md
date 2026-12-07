@@ -92,3 +92,12 @@
 - Итоговая стратегия и таблица сведены в `docs/platform-strategy-final.md`; промежуточные research-файлы удалены.
 - Проверен VPN AdGuard в SOCKS-режиме (New York, Berlin, London); браузер и curl работают через прокси. VPN использовался только для чтения, не для маскировки резидентства.
 - Итог: основной канал — РФ; иностранные — только после платёжного плеча и юридической проверки.
+
+## 2026-12-07 — площадки под профиль разработчика
+
+- Freelancermap исключён: регистрация не активируется, письма не приходят.
+- Прочитан профиль репозитория: Python-скрипты, ESP32/Arduino/Raspberry Pi, Android/Kotlin, Linux-автоматизация, аудит.
+- Проверены developer-сети: Arc.dev (terms запрещают санкционные регионы), Gun.io (US-компания, РФ блокируется), Lemon.io (прямо исключает РФ), Toptal (payout), Braintrust (Stripe/Wise, РФ нет), Guru (РФ нет), PeoplePerHour (нельзя платить вне платформы), Workana (PayPal/Payoneer).
+- Выбраны три канала: EasyStaff Connect (эскроу + выплаты), Jobbers.io (0% комиссии, direct-pay, категории Systems and electronics / Mobile / Web), Hubstaff Talent (бесплатный каталог, direct-pay).
+- Jobbers: профиль бесплатный, но отклики за кредиты; нет эскроу. Hubstaff: 0% комиссии, нет эскроу; US-компания, при блокировке не обходить.
+- Обновлены `docs/platform-strategy-final.md`, `docs/agent-assisted-workflow.md`, `reports/platform-tracker.md`, `README.md`, `START-HERE.md`, `docs/README.md`.

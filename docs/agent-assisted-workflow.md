@@ -41,9 +41,12 @@
 
 ## Стартовый набор площадок
 
-1. **EasyStaff Connect** — нативный маркетплейс и выплаты.
-2. **Freelancermap** — DACH/IT, прямой клиент + EasyStaff Invoice.
-3. **Braintrust** — direct-pay, высокий отбор.
+1. **EasyStaff Connect** — нативный маркетплейс с эскроу и выплатами.
+2. **Jobbers.io** — международная биржа прямых заказов, 0% комиссии, оплата через EasyStaff Invoice.
+3. **Hubstaff Talent** — бесплатный международный каталог/борд, клиент платит напрямую.
+
+Дополнительно, когда появится время:
+
 4. **Remote OK / We Work Remotely / Remotive** — remote-контракты.
 5. **LinkedIn Services / Reddit r/forhire** — прямые клиенты.
 
