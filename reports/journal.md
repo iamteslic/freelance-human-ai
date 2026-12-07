@@ -110,3 +110,10 @@
 - Ключевые факты: регистрация бесплатная, абонплаты нет; входящий платёж 3% банк / 6,25% EUR карта/PayPal / 7,25% USD карта / 8,25% USD PayPal; вывод карта 1,5% + 0,5, SEPA 0%, SWIFT 15, USDT 2%; лимит 5000 EUR/USD за платёж.
 - Важный нюанс: договор Connect — с SKILBIL LP, не с российским юрлицом; налоги платит исполнитель.
 - Обновлены `docs/platform-strategy-final.md`, `docs/agent-assisted-workflow.md`, `reports/platform-tracker.md`, `README.md`, `START-HERE.md`, `docs/README.md`, `docs/repo-map.md`, `AGENTS.md`, `ai-manifest.json`.
+
+## 2026-12-07 — уточнение по аккаунту EasyStaff и VPN
+
+- Уточнено: для фрилансера базовый аккаунт — EasyStaff Invoice; Connect использует тот же аккаунт и добавляет публичный профиль/биржу; Payroll — кабинет компании, не нужен.
+- В `docs/easystaff-connect.md` добавлен раздел «Что регистрировать».
+- Разобрана причина пропажи интернета после отключения AdGuard VPN: CLI работает в SOCKS-режиме на 127.0.0.1:1080, а GNOME system proxy стоит в manual и указывает на этот SOCKS. При выключенном VPN порт мёртв, приложения не идут напрямую.
+- Исправление: `gsettings set org.gnome.system.proxy mode 'none'`. Добавлена инструкция в `docs/troubleshooting.md`.

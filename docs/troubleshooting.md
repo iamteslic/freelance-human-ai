@@ -96,3 +96,47 @@ git push
 ## Абсолютные пути
 
 `python3 scripts/check-sensitive.py` покажет пути вида `/path/to/repo` и `C:\path\to\repo`.
+
+## VPN AdGuard: после отключения пропал интернет
+
+Симптом: отключаешь AdGuard VPN, и браузер/приложения теряют интернет, хотя `curl` напрямую работает.
+
+Причина: AdGuard VPN CLI работает в **SOCKS-режиме** на `127.0.0.1:1080`, а системный прокси GNOME стоит в `manual` и указывает на этот SOCKS. Когда VPN выключен, порт `1080` никто не слушает — приложения не идут напрямую.
+
+Проверка:
+
+```bash
+gsettings get org.gnome.system.proxy mode
+gsettings get org.gnome.system.proxy.socks host
+gsettings get org.gnome.system.proxy.socks port
+adguardvpn-cli status
+curl --noproxy '*' -I https://example.com
+```
+
+Если `mode` = `manual`, а `socks host` = `127.0.0.1`, то это оно.
+
+Выключить прокси и вернуть прямой интернет:
+
+```bash
+gsettings set org.gnome.system.proxy mode 'none'
+```
+
+Включить VPN для браузера обратно:
+
+```bash
+adguardvpn-cli connect -l DE
+gsettings set org.gnome.system.proxy mode 'manual'
+gsettings set org.gnome.system.proxy.socks host '127.0.0.1'
+gsettings set org.gnome.system.proxy.socks port 1080
+```
+
+Выключить VPN правильно:
+
+```bash
+gsettings set org.gnome.system.proxy mode 'none'
+adguardvpn-cli disconnect
+```
+
+Не закрывай вкладку терминала с `--no-fork` и не жми Ctrl+C: лучше использовать `adguardvpn-cli disconnect`.
+
+Примечание: в SOCKS-режиме AdGuard может предупреждать, что системный DNS не настроен. Это не ломает прямой интернет, но DNS может идти мимо VPN.
