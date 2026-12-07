@@ -81,3 +81,14 @@
 - Обновлены `AGENTS.md`, `README.md`, `SECURITY.md`, `docs/security-and-privacy.md`, `docs/delivery-checklist.md`, `docs/kwork-workspace.md`, `docs/automation.md`, `docs/restore.md`, `docs/troubleshooting.md`.
 - Навигация Android/КОМПАС теперь ведёт в runbook, а не только в README/чек-лист.
 - Итог: `make check` — 0 битых ссылок, 0 чувствительных данных, smoke-test OK; GitHub синхронизирован.
+
+## 2026-12-07 — международные площадки и платежи
+
+- Проверены российские площадки: Kwork, FL.ru, Workzilla, Freelance.ru, Weblancer, YouDo, Profi, Avito, Яндекс Услуги, HH, Хабр Карьера, 1Clancer, Freten, Advego, ETXT, Text.ru, Turbotext, QComment, TaskPay, Яндекс Задания и др.
+- Проверены зарубежные площадки: Upwork, Fiverr, Freelancer.com, Toptal, Malt, Contra, YunoJuno, PeoplePerHour, Guru, Workana, Freelancermap, Twago, Braintrust, Codeable, 99designs, DesignCrowd, Reedsy, Contently, Textbroker, Truelancer и региональные.
+- Upwork, Fiverr, Freelancer.com, Toptal, Malt, Contra, YunoJuno — закрыты/ограничены для РФ.
+- Условно доступны PeoplePerHour, Guru, Workana, Freelancermap, Twago, Braintrust, Codeable, 99designs, DesignCrowd, Reedsy, Contently, Textbroker, Truelancer — но нужен иностранный счёт/посредник.
+- Разобраны платёжные маршруты: российские площадки, Solar Staff, Gtpaid, Moneyport, 4dev, Arbonum, Deel, иностранное ИП (Армения/Грузия/Казахстан/Кыргызстан/ОАЭ), SWIFT, EAEU-банк, криптовалюта (не рекомендуется), переводы физлицам.
+- Добавлены: `research/platforms-russia-2026-12-07.md`, `research/platforms-international-2026-12-07.md`, `research/payments-cross-border-2026-12-07.md`, `research/country-matrix-2026-12-07.md`, `docs/platforms-and-payments.md`, `docs/platform-onboarding.md`, `docs/international-first-order.md`, `templates/platform-card.md`.
+- Проверен VPN AdGuard в SOCKS-режиме (New York, Berlin, London); браузер и curl работают через прокси. VPN использовался только для чтения, не для маскировки резидентства.
+- Итог: основной канал — РФ; иностранные — только после платёжного плеча и юридической проверки.
