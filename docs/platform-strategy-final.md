@@ -110,6 +110,78 @@ Freelancermap — немецкая платформа (Nürnberg, Германи
 
 Это единственная связка, где **биржа и платежи — один сервис**, без внешнего посредника и без зарубежной карты.
 
+## Расширенный список площадок (2026)
+
+Важно: «площадка + EasyStaff» может работать двумя способами:
+
+1. **Нативно** — платформа принимает реквизиты EasyStaff как payout.
+2. **Через прямого клиента** — площадка только приводит клиента, а оплата идёт напрямую через EasyStaff Invoice.
+
+Второй способ сильно расширяет список.
+
+### Уровень 1. Нативно с EasyStaff
+
+| Площадка | Что это | Регистрация | Комиссия | Вердикт |
+|---|---|---|---|---|
+| **EasyStaff Connect** | маркетплейс с escrow | РФ, без VPN | 3–8,25% + вывод | **основной** |
+| Shutterstock | фотосток | глобально | по стоку | только изображения |
+| iStock | фотосток | глобально | по стоку | только изображения |
+
+### Уровень 2. Прямые клиенты + EasyStaff Invoice
+
+Это не обязательно escrow-биржи. Часто это job boards/портфолио, где клиент платит напрямую.
+
+| Площадка | Тип | Регион | Бесплатно | Вердикт |
+|---|---|---|---|---|
+| **Freelancermap** | IT-проекты | DACH/ЕС | Basic бесплатно | **основной** |
+| **Braintrust** | talent network | США/мир | да | direct-pay для РФ |
+| **The Work Crowd** | маркетинг/PR | UK/мир | профиль | вторичный |
+| **Dribbble Jobs** | дизайн-вакансии | мир | да | дизайн/лендинги |
+| **Krop** | дизайн-вакансии | США/мир | да | дизайн |
+| **Coroflot** | дизайн-вакансии | США/мир | да | дизайн, доступ нестабилен |
+| **Behance Jobs** | дизайн-вакансии | мир | да | дизайн |
+| **Awwwards Jobs** | web-дизайн | мир | да | дизайн |
+| **Smashing Magazine Jobs** | web-разработка | мир | да | разработка |
+| **Remote OK** | remote-вакансии | мир | да | контракты/remote |
+| **We Work Remotely** | remote-вакансии | мир | да | контракты/remote |
+| **Remotive** | remote-вакансии | мир | да | контракты/remote |
+| **Jobspresso** | remote-вакансии | мир | да | контракты/remote |
+| **Working Nomads** | remote-вакансии | мир | да | контракты/remote |
+| **Remote.co** | remote-вакансии | мир | да | контракты/remote |
+| **Himalayas** | remote-вакансии | мир | да | контракты/remote |
+| **Wellfound** | стартапы | мир | да | контракты/remote |
+| **YC Work at a Startup** | стартапы | США/мир | да | контракты/remote |
+| **LinkedIn Services** | услуги | мир | профиль | прямые клиенты |
+| **Reddit r/forhire** | сообщество | мир | да | прямые клиенты |
+| **Hacker News** | сообщество | мир | да | прямые клиенты |
+
+Это каналы, где вы сами откликаетесь/пишете, а клиент платит напрямую. EasyStaff Invoice нужен для приёма денег.
+
+### Уровень 3. Биржи с собственным payout (не EasyStaff)
+
+| Площадка | Проблема |
+|---|---|
+| Guru | payout на счёт на своё имя |
+| PeoplePerHour | payout name match |
+| Workana | PayPal/Payoneer |
+| Codeable | PayPal/Wise/bank, 17,5% |
+| 99designs | Hyperwallet |
+| DesignCrowd | PayPal/Payoneer |
+| Crowdspring | конкурсы, PayPal |
+| LogoMyWay | конкурсы, PayPal |
+| Insolvo | платная подписка, PayPal |
+| Truelancer | Payoneer/PayPal |
+
+### Уровень 4. Закрыты для РФ
+
+Upwork, Fiverr, Freelancer.com, Toptal, Malt, Contra, YunoJuno, IFreelance, FreelanceWebmarket.
+
+### Вывод по расширенному списку
+
+- Если требовать **нативную** интеграцию с EasyStaff — остаётся EasyStaff Connect.
+- Если разрешить **прямого клиента + EasyStaff Invoice** — появляется 15+ каналов: Freelancermap, Braintrust, Dribbble/Krop, remote job boards, LinkedIn, Reddit, Hacker News.
+- Это не «одна площадка», а два разных типа связки.
+
 ## Сводный обзор Pikabu (2024) + Habr (2018)
 
 Два обзора:
