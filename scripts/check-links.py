@@ -11,6 +11,8 @@ for rel in files:
     if rel.startswith('templates/'):
         continue
     p = ROOT / rel
+    if not p.exists():
+        continue
     text = p.read_text(encoding='utf-8', errors='ignore')
     for m in re.finditer(r'\]\(([^)]+)\)', text):
         target = m.group(1).strip()

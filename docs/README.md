@@ -3,13 +3,7 @@
 | Файл | О чём |
 |---|---|
 | `living-repo.md` | почему репозиторий обязан пополняться после каждой задачи |
-| `platforms-and-payments.md` | площадки РФ/мира и маршруты получения денег |
-| `platform-onboarding.md` | чек-лист добавления новой площадки |
-| `international-first-order.md` | первый иностранный заказ: площадка, оплата, налоги |
-| `payment-strategy.md` | стратегия легального получения иностранных платежей |
-| `payment-intermediaries.md` | посредники, комиссии, GGSel/Playerok |
-| `platform-payment-flows.md` | как деньги идут на зарубежных биржах |
-| `platform-payment-pairs.md` | рабочие связки биржа + способ вывода в РФ |
+| `platform-strategy-final.md` | итоговая стратегия Freelancermap + EasyStaff |
 | `how-to-use.md` | как пользоваться репозиторием |
 | `human-ai-workflow.md` | как работать человеку и AI-агенту |
 | `automation.md` | установка и команды |

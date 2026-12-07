@@ -89,6 +89,6 @@
 - Upwork, Fiverr, Freelancer.com, Toptal, Malt, Contra, YunoJuno — закрыты/ограничены для РФ.
 - Условно доступны PeoplePerHour, Guru, Workana, Freelancermap, Twago, Braintrust, Codeable, 99designs, DesignCrowd, Reedsy, Contently, Textbroker, Truelancer — но нужен иностранный счёт/посредник.
 - Разобраны платёжные маршруты: российские площадки, Solar Staff, Gtpaid, Moneyport, 4dev, Arbonum, Deel, иностранное ИП (Армения/Грузия/Казахстан/Кыргызстан/ОАЭ), SWIFT, EAEU-банк, криптовалюта (не рекомендуется), переводы физлицам.
-- Добавлены: `research/platforms-russia-2026-12-07.md`, `research/platforms-international-2026-12-07.md`, `research/payments-cross-border-2026-12-07.md`, `research/country-matrix-2026-12-07.md`, `docs/platforms-and-payments.md`, `docs/platform-onboarding.md`, `docs/international-first-order.md`, `templates/platform-card.md`.
+- Итоговая стратегия и таблица сведены в `docs/platform-strategy-final.md`; промежуточные research-файлы удалены.
 - Проверен VPN AdGuard в SOCKS-режиме (New York, Berlin, London); браузер и curl работают через прокси. VPN использовался только для чтения, не для маскировки резидентства.
 - Итог: основной канал — РФ; иностранные — только после платёжного плеча и юридической проверки.

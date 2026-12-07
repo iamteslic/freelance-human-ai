@@ -35,13 +35,7 @@
     "quality_checklist": "docs/quality-checklist.md",
     "living_repo": "docs/living-repo.md",
     "index_schema": "docs/index-schema.md",
-    "platforms_and_payments": "docs/platforms-and-payments.md",
-    "platform_onboarding": "docs/platform-onboarding.md",
-    "international_first_order": "docs/international-first-order.md",
-    "payment_strategy": "docs/payment-strategy.md",
-    "payment_intermediaries": "docs/payment-intermediaries.md",
-    "platform_payment_flows": "docs/platform-payment-flows.md",
-    "platform_payment_pairs": "docs/platform-payment-pairs.md"
+    "platform_strategy_final": "docs/platform-strategy-final.md"
   },
   "projects": [
     {

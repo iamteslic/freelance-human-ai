@@ -89,13 +89,7 @@
 | Файл | О чём |
 |---|---|
 | `living-repo.md` | правило пополнения репозитория после каждой задачи |
-| `platforms-and-payments.md` | площадки и платёжные маршруты |
-| `platform-onboarding.md` | онбординг новой площадки |
-| `international-first-order.md` | первый иностранный заказ |
-| `payment-strategy.md` | стратегия платежей |
-| `payment-intermediaries.md` | посредники и комиссии |
-| `platform-payment-flows.md` | потоки денег на зарубежных биржах |
-| `platform-payment-pairs.md` | связки биржа + вывод |
+| `platform-strategy-final.md` | итоговая стратегия площадок и платежей |
 | `how-to-use.md` | как пользоваться |
 | `human-ai-workflow.md` | человек + AI |
 | `automation.md` | команды |
